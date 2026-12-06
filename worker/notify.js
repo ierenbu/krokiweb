@@ -1,6 +1,6 @@
-// Cloudflare Pages Function: POST /api/notify
-// "Çıkınca haber ver" formundaki e-posta adresini NOTIFY adlı KV alanına yazar (anahtar: adres, değer: dil ve tarih).
-// KV bağlanmamışsa 503 döner; sayfa o zaman ziyaretçiye e-posta adresimizi gösterir. Kurulum: README.md.
+// "Çıkınca haber ver" formu: POST /api/notify
+// E-posta adresini NOTIFY adlı KV alanına yazar (anahtar: adres, değer: dil ve tarih).
+// KV bağlı değilse 503 döner; sayfa o zaman ziyaretçiye e-posta adresimizi gösterir. Kurulum: README.md.
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -13,7 +13,8 @@ const page = (lang, key, status) => { const t = TEXT[lang]; return new Response(
 <body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#EEEEE8;color:#17181C;font:18px/1.5 system-ui,sans-serif"><main style="max-width:28em;padding:32px"><p style="font-size:24px;font-weight:700;line-height:1.25">${t[key] || t.not_configured}</p><p><a style="color:inherit" href="${t.home}">${t.back}</a></p></main></body></html>`,
   { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } }); };
 
-export async function onRequestPost({ request, env }) {
+export async function notify(request, env) {
+  if (request.method !== 'POST') return json({ ok: false, error: 'method_not_allowed' }, 405);
   let data, form = false;
   try {
     const type = request.headers.get('Content-Type') || '';
@@ -29,4 +30,3 @@ export async function onRequestPost({ request, env }) {
   await env.NOTIFY.put(email, JSON.stringify({ lang, at: new Date().toISOString() }));
   return reply(true, '', 200);
 }
-export const onRequest = () => json({ ok: false, error: 'method_not_allowed' }, 405);
