@@ -30,7 +30,7 @@ Depo Cloudflare'e **Workers Builds** ile bağlı (Worker'ın adı `krokiweb`). `
 | `main` | `worker/index.js` | Dosyası olmayan adresleri karşılar; `/api/notify` formu kaydeder. |
 | `kv_namespaces` | `NOTIFY` | Formdaki adreslerin yazıldığı yer. `id` verilmediği için Cloudflare ilk yayında kendisi açar. |
 
-Paneldeki varsayılanlar yeterlidir (Workers & Pages › `krokiweb` › Settings › Build): Build command **boş**, Deploy command **`npx wrangler deploy`**, Root directory **boş**. Node sürümü depodaki `.node-version` dosyasından okunur (22).
+Paneldeki varsayılanlar yeterlidir (Workers & Pages › `krokiweb` › Settings › Build): Build command **boş**, Deploy command **`npx wrangler deploy`**, Root directory **boş**. Cloudflare'in varsayılan Node sürümü (22) yeterlidir; derleyici Node 20 ve üstünde çalışır.
 
 Derleme şunları da üretir: `_headers` (güvenlik başlıkları, uzun önbellek), `_redirects` (kısa adresler), `sitemap.xml`, `robots.txt`, `404.html`, iki dilde `rss.xml`.
 
