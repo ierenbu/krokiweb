@@ -7,7 +7,7 @@ date: 2026-12-05
 thumb: kitchen
 ---
 
-Ana sayfadaki ilk canlı derste senden bir gözünü kapatıp ekrana yaklaşmanı istiyoruz. Belli bir uzaklıkta sağdaki nokta kayboluyor. O ekran bir dakikadan kısa sürüyor. Arkasındaki iş biraz daha uzun.
+Ana sayfadaki ilk canlı derste senden bir gözünü kapatıp ekrana yaklaşmanı istiyoruz. Belli bir uzaklıkta sağdaki nokta kayboluyor. O ekran bir dakikadan kısa sürüyor. Arkasındaki iş biraz daha uzun sürdü.
 
 Her kurs aynı altı duraktan geçer.
 
@@ -21,7 +21,7 @@ Soru iki işe yarar. Kursun nerede biteceğini belirler, çünkü soru cevaplan�
 
 ## 2. Plan
 
-Yazmaya başlamadan önce üç liste çıkar: bu kurs neyi bilmek zorunda, hangi soruya cevap vermek zorunda, hangi isimleri anmak zorunda. Listenin ölçüsü basit. Konuyu bilen biri kursa baktığında “bu neden yok?” dememeli.
+Yazmaya başlamadan önce üç liste çıkarılır: okur bu kurstan neyi öğrenmeli, kurs hangi sorulara cevap vermeli, hangi isimleri anmalı. Listenin ölçüsü basit. Konuyu bilen biri kursa baktığında “bu neden yok?” dememeli.
 
 Sonra bölümler sıralanır. Sıra, konuyu ilk kez gören birinin sorularını izler: bu ne, nereden çıktı, nasıl işliyor, bozulunca ne oluyor. Algı kursu kör noktayla başlar, çünkü soyut bir tanımdan önce okurun kendi gözüyle bir şey görmesi gerekir.
 
@@ -29,7 +29,7 @@ Sonra bölümler sıralanır. Sıra, konuyu ilk kez gören birinin sorularını 
 
 Plandaki her iddia için kaynak aranır: ders kitapları, hakemli makaleler, kurumların kendi verileri. Kör nokta ekranındaki bilgiler bir sinirbilim ders kitabından ve tıp kaynaklarından geliyor. Kaynağı bulunamayan cümle kursa girmez.
 
-Bu aşamada sayılar da çıkar. Kör nokta, baktığın yerin yaklaşık 15 derece dış yanındadır. Yani artı ile nokta arasındaki mesafe, ekrana uzaklığının dörtte birinden biraz fazla olduğunda nokta kaybolur. “Kolunu uzat, sonra yavaşça yaklaş” cümlesi bu hesaptan çıktı: yaklaşırken o uzaklıktan mutlaka geçersin.
+Sayılar da bu aşamada ortaya çıkar. Kör nokta, baktığın yerin yaklaşık 15 derece dış yanındadır. Yani artı ile nokta arasındaki mesafe, ekrana uzaklığının dörtte birinden biraz fazla olduğunda nokta kaybolur. “Bir kol boyu uzaktan bak, sonra yavaşça yaklaş” tarifi bu hesaptan çıktı: yaklaşırken o uzaklıktan mutlaka geçersin.
 
 ## 4. Metin
 
@@ -45,10 +45,10 @@ Her çizimde tek bir fikir ve tek bir hareket olur. Bir ekranda iki şey birden 
 
 ## 6. Kontrol
 
-Bitmiş kurs birkaç kez okunur. Bir okuma yalnızca bilgilere bakar ve her cümleyi kaynağıyla karşılaştırır. Bir okuma Türkçeye bakar. Son okumada kurs, parasını ödeyen bir abonenin gözüyle baştan sona okunur.
+Bitmiş kurs birkaç kez okunur. Bir okumada yalnızca bilgilere bakılır, her cümle kaynağıyla karşılaştırılır. Bir başka okumada Türkçesine bakılır. Son okumada kurs, parasını ödemiş bir abonenin gözüyle baştan sona okunur.
 
 En sonda her ekran uygulamanın içinde tek tek oynatılır. Bir çizim taşıyorsa, bir etiket başka bir etiketin üstüne biniyorsa, bir soru cevabını bir önceki ekranda ele veriyorsa kurs geri döner.
 
 ## Bir dakikanın arkasındaki iş
 
-Kör nokta ekranı bu altı duraktan geçtikten sonra üç cümle, bir artı ve bir noktadan ibaret kaldı. Sade görünmesi tesadüf değil. Kısa bir dersin arkasındaki emeğin büyük kısmı, okurun görmeyeceği şeyleri ayıklamaya gider.
+Kör nokta ekranı bu altı duraktan geçtikten sonra üç adım, bir artı ve bir noktadan ibaret kaldı. Sade görünmesi tesadüf değil. Kısa bir dersin arkasındaki emeğin büyük kısmı, okurun görmeyeceği şeyleri ayıklamaya gider.

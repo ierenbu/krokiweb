@@ -42,7 +42,7 @@ Three things we do not touch when we cut.
 
 **The core concepts.** A course on inflation cannot say “prices go up” and move on. It has to explain what the basket is and what the rate measures.
 
-**How it works.** The difference between knowing a name and understanding the thing is in the mechanism. The step that shows why interest compounds, or why an aircraft stays up, is never cut.
+**How it works.** The difference between knowing a name and understanding the thing is in the mechanism. The step that shows why interest compounds, or how an arch carries its load, is never cut.
 
 **Why.** The answer to the first “but why?” that will cross the reader's mind has to be inside the course.
 

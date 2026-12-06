@@ -2,13 +2,13 @@
 key: support
 title: Destek
 lead: Bir sorun mu var, bir şey mi soracaksın? Önce aşağıya bak; cevabı yoksa bize yaz.
-description: Kroki destek sayfası: abonelik, ücretsiz deneme, iptal, hesap ve veri silme hakkında sık sorulanlar ve iletişim adresi.
+description: Kroki'de abonelik, ücretsiz deneme, iptal, hesap ve veri silme hakkında sık sorulanlar ve bize ulaşacağın adres.
 faq: true
 ---
 
 ## Bize yaz
 
-[{email}](mailto:{email}) adresine yazabilirsin. Bir derste hata gördüysen kursun adını ve hangi ekranda olduğunu da eklersen daha çabuk düzeltiriz.
+[{email}](mailto:{email}) adresine yazabilirsin. Bir derste hata gördüysen kursun adını ve hatanın hangi ekranda olduğunu da yazarsan daha çabuk düzeltiriz.
 
 ## Sık sorulanlar
 
@@ -20,7 +20,7 @@ Kroki önce iPhone için App Store'da yayınlanacak. Ana sayfadan e-posta adresi
 
 ### Kroki hangi cihazlarda çalışıyor?
 
-Şimdilik yalnızca iPhone'da. Android sürümü planımızda; henüz bir tarih veremiyoruz.
+Şimdilik yalnızca iPhone'da çalışıyor. Android sürümü de planımızda, ama henüz tarih veremiyoruz.
 
 ### Kroki ücretli mi?
 
@@ -32,11 +32,11 @@ Abonelik Apple üzerinden yürür. iPhone'da Ayarlar'ı aç, en üstte adına do
 
 ### İade alabilir miyim?
 
-Ödemeyi Apple aldığı için iadeye de Apple karar verir. [reportaproblem.apple.com](https://reportaproblem.apple.com) adresinden talepte bulunabilirsin.
+Ödemeyi Apple aldığı için iadeye de Apple karar verir. [reportaproblem.apple.com](https://reportaproblem.apple.com) adresinden iade isteyebilirsin.
 
 ### Kurslar hangi dillerde?
 
-Türkçe ve İngilizce. Katalogdaki her kurs iki dilde de var.
+Kurslar Türkçe ve İngilizce. Katalogdaki her kurs iki dilde de var.
 
 ### Bir derste hata buldum. Ne yapmalıyım?
 
@@ -44,8 +44,8 @@ Bize yaz. Uygulamada Profil › Bize yaz'ı kullanabilir ya da [{email}](mailto:
 
 ### Derslerdeki bilgiler nereden geliyor?
 
-Her kursun kaynakları dersin içinde açık durur: ders kitapları, hakemli makaleler, kurumların kendi verileri. Finans kursları yatırım tavsiyesi değildir; sağlık kursları doktorunun yerini tutmaz.
+Her kursun kaynaklarını dersin içinde görürsün: ders kitapları, hakemli makaleler, kurumların kendi verileri. Finans kursları yatırım tavsiyesi değildir; sağlık kursları doktorunun yerini tutmaz.
 
 ### Hesabımı ve verilerimi nasıl silerim?
 
-Uygulamada Profil'den hesabını silebilirsin. Sildiğinde ilerlemen, notların ve kayıtların 30 gün içinde kalıcı olarak silinir. Uygulamaya giremiyorsan bize e-posta yaz, biz silelim. Ayrıntılar [Gizlilik Politikası](/gizlilik/)'nda.
+Uygulamada Profil'den hesabını silebilirsin. Sildiğinde ilerlemen, notların ve kayıtların 30 gün içinde kalıcı olarak silinir. Uygulamaya giremiyorsan bize e-posta yaz, biz silelim. Ayrıntıları [Gizlilik Politikası](/gizlilik/) sayfasında bulursun.

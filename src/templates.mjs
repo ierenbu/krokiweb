@@ -236,7 +236,7 @@ const endBand = (lang, h2, lead) => { const h = T[lang].home; return `
 const postCard = (lang, p) => `<a class="post-card reveal" href="${R.post(lang, p.slug)}"><div class="post-fig" aria-hidden="true">${p.thumb || ''}</div><div class="post-card-txt"><p class="eyebrow">${date(p.date, lang)} · ${fill(T[lang].blog.read, { m: p.minutes })}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
 
 /* ---------- katalog ---------- */
-const crumbs = (lang, items) => `<nav class="crumbs" aria-label="breadcrumb"><ol>${items.map(([u, l], i) => `<li>${u && i < items.length - 1 ? `<a href="${u}">${esc(l)}</a>` : `<span aria-current="page">${esc(l)}</span>`}</li>`).join('')}</ol></nav>`;
+const crumbs = (lang, items) => `<nav class="crumbs" aria-label="${lang === 'tr' ? 'Sayfa yolu' : 'Breadcrumb'}"><ol>${items.map(([u, l], i) => `<li>${u && i < items.length - 1 ? `<a href="${u}">${esc(l)}</a>` : `<span aria-current="page">${esc(l)}</span>`}</li>`).join('')}</ol></nav>`;
 const crumbLd = items => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([u, l], i) => ({ '@type': 'ListItem', position: i + 1, name: l, ...(u ? { item: abs(u) } : {}) })) });
 
 export function catalog(ctx, lang) {
@@ -314,7 +314,7 @@ ${disc && t.catalog.disclaimer[disc] ? `<p class="disclaimer">${t.catalog.discla
 ${related.length ? `<section class="wrap related"><h2>${k.more}</h2><div class="cgrid">${related.map(x => courseCard(ctx, lang, x, cat)).join('')}</div><a class="more" href="${R.area(a)[lang]}">${fill(k.moreArea, { area: esc(a.name[lang]) })}${arrow}</a></section>` : ''}
 </article>`;
   const title = (hasQ ? `${d.question} · ${d.title}` : d.title) + ' · Kroki';
-  const desc = `${d.promise} ${fill(k.chaptersLead, { n: d.chapters.length, m: d.minutes })}`;
+  const desc = `${d.promise} ${fill(k.metaTail, { n: d.chapters.length, m: d.minutes })}`;
   const alt = R.course(c)[t.other];
   return layout(ctx, { lang, path: R.course(c)[lang], alt: alt && c[t.other] ? { [t.other]: alt } : {}, title, desc, body, cls: 'page-course',
     jsonld: [crumbLd(items), { '@context': 'https://schema.org', '@type': 'Course', name: d.title, description: d.promise, inLanguage: lang, url: abs(R.course(c)[lang]), timeRequired: `PT${d.minutes}M`, about: a.name[lang], provider: { '@type': 'Organization', name: 'Kroki', url: cfg.origin } }] });
@@ -360,7 +360,7 @@ export function staticPage(ctx, lang, pg) {
 }
 
 export function notFound(ctx) {
-  // Cloudflare Pages tek 404.html sunar: iki dil aynı sayfada
+  // Cloudflare tek 404.html sunar: iki dil aynı sayfada
   const blocks = ['tr', 'en'].map(l => { const n = T[l].notFound; return `<div lang="${l}"><h1>${n.h1}</h1><p class="lead">${n.lead}</p><p class="nf-actions"><a class="btn" href="${R.home[l]}">${n.home}</a><a class="btn btn--secondary" href="${R.catalog[l]}">${n.catalog}</a></p></div>`; });
   const body = `<section class="nf"><div class="wrap">${art.whyDraw()}${blocks.join('<hr>')}</div></section>`;
   return layout(ctx, { lang: 'tr', path: '/404.html', title: T.tr.notFound.title, desc: T.tr.notFound.lead, body, cls: 'page-404', noindex: true });
