@@ -12,7 +12,5 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  },
-  // "Çıkınca haber ver" formunun adresleri buraya yazılır. id verilmediği için Cloudflare ilk yayında kendisi açar.
-  "kv_namespaces": [{ "binding": "NOTIFY" }]
+  }
 }
