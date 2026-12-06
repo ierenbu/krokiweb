@@ -18,40 +18,51 @@ node scripts/dev.mjs
 
 Üçüncüsü siteyi `http://localhost:8788` adresinde açar, dosya değişince yeniden derler ve "haber ver" formunu bellekteki sahte bir kayıtla çalıştırır.
 
-## Cloudflare Pages ayarı
+## Cloudflare'de yayın
 
-Proje: **Workers & Pages › Create › Pages › Connect to Git** › `ierenbu/krokiweb`.
+Depo Cloudflare'e **Workers Builds** ile bağlı (Worker'ın adı `krokiweb`). `main` dalına her gönderimde Cloudflare kendiliğinden `npx wrangler deploy` çalıştırır. Gerisi depodaki `wrangler.jsonc` dosyasında yazılıdır; panelde ayrıca ayar gerekmez:
 
-| Ayar | Değer |
-|---|---|
-| Production branch | `main` |
-| Framework preset | None |
-| Build command | `node build.mjs` |
-| Build output directory | `dist` |
-| Root directory | boş (deponun kökü) |
-| Node sürümü | depodaki `.node-version` dosyasından okunur (22). Okunmazsa ortam değişkeni: `NODE_VERSION=22` |
+| Ayar (`wrangler.jsonc`) | Değer | Ne yapar |
+|---|---|---|
+| `build.command` | `node build.mjs` | Yayından önce siteyi `dist/` klasörüne derler. |
+| `assets.directory` | `./dist` | Hazır sayfalar buradan sunulur. |
+| `assets.not_found_handling` | `404-page` | Olmayan adreste `404.html` gösterilir. |
+| `main` | `worker/index.js` | Dosyası olmayan adresleri karşılar; `/api/notify` formu kaydeder. |
+| `kv_namespaces` | `NOTIFY` | Formdaki adreslerin yazıldığı yer. `id` verilmediği için Cloudflare ilk yayında kendisi açar. |
 
-Derleme şunları da üretir, ayrıca ayar gerekmez: `_headers` (güvenlik başlıkları, uzun önbellek), `_redirects` (kısa adresler), `sitemap.xml`, `robots.txt`, `404.html`, iki dilde `rss.xml`.
+Paneldeki varsayılanlar yeterlidir (Workers & Pages › `krokiweb` › Settings › Build): Build command **boş**, Deploy command **`npx wrangler deploy`**, Root directory **boş**. Cloudflare'in varsayılan Node sürümü (22) yeterlidir; derleyici Node 20 ve üstünde çalışır.
 
-**Alan adı:** Pages projesi › Custom domains › `learnwithkroki.com` (ve istenirse `www`).
+Derleme şunları da üretir: `_headers` (güvenlik başlıkları, uzun önbellek), `_redirects` (kısa adresler), `sitemap.xml`, `robots.txt`, `404.html`, iki dilde `rss.xml`.
 
-### "Çıkınca haber ver" formu (bir kez yapılır)
-
-Form adresleri `functions/api/notify.js` üzerinden bir Cloudflare KV alanına yazar. Bu bağ kurulmazsa site yine çalışır; form ziyaretçiye "şu an kaydedemedik" der ve `info@learnwithkroki.com` adresini gösterir.
-
-1. **Storage & Databases › KV › Create namespace**: adı örneğin `kroki-notify`.
-2. Pages projesi › **Settings › Bindings › Add › KV namespace**: Variable name **`NOTIFY`**, namespace `kroki-notify`. Production ve Preview için ayrı ayrı eklenir.
-3. Yeniden yayınla (Deployments › Retry deployment).
-
-Toplanan adresleri görmek için: KV alanının sayfasında anahtarlar adreslerdir, değer dil ve tarihtir (`{"lang":"tr","at":"…"}`). Komut satırından:
+Yayını göndermeden denemek için:
 
 ```bash
-npx wrangler kv key list --namespace-id <KV_ID>
+npx wrangler deploy --dry-run
+```
+
+Siteyi Cloudflare'in kendi çalışma ortamında yerelde açmak için:
+
+```bash
+npx wrangler dev
+```
+
+**Alan adı:** Workers & Pages › `krokiweb` › Settings › Domains & Routes › `learnwithkroki.com`.
+
+Bir yayın başarısız olursa eski sürüm yayında kalır; nedenini Workers & Pages › `krokiweb` › Deployments › Builds altındaki kayıtta görürsün. GitHub'da da her gönderimin yanında "Workers Builds: krokiweb" denetimi görünür.
+
+### "Çıkınca haber ver" formu
+
+Form adresleri `worker/notify.js` üzerinden `NOTIFY` adlı KV alanına yazar. Alan bağlı değilse site yine çalışır; form ziyaretçiye "şu an kaydedemedik" der ve `info@learnwithkroki.com` adresini gösterir.
+
+Toplanan adresleri görmek için: Storage & Databases › KV altında `NOTIFY` alanını aç. Anahtarlar adreslerdir, değer dil ve tarihtir (`{"lang":"tr","at":"…"}`). Komut satırından:
+
+```bash
+npx wrangler kv key list --binding NOTIFY --remote
 ```
 
 ### Uygulama App Store'a çıkınca
 
-Pages projesi › Settings › Variables and Secrets › `APP_STORE_URL` = mağaza bağlantısı (ya da `src/site.config.mjs` içindeki `appStoreUrl`). Yeniden yayınlanınca bütün "Haber ver" formları kalkar, düğmeler "App Store'dan indir" olur, "Yakında" etiketi değişir. Düz sayfalardaki `<!-- soon -->…<!-- /soon -->` blokları kaybolur, `<!-- live -->…<!-- /live -->` blokları görünür.
+`src/site.config.mjs` içindeki `appStoreUrl` alanına mağaza bağlantısını yaz ve `main` dalına gönder. (Workers & Pages › `krokiweb` › Settings › Build › Variables altında `APP_STORE_URL` olarak da verilebilir.) Yeniden yayınlanınca bütün "Haber ver" formları kalkar, düğmeler "App Store'dan indir" olur, "Yakında" etiketi değişir. Düz sayfalardaki `<!-- soon -->…<!-- /soon -->` blokları kaybolur, `<!-- live -->…<!-- /live -->` blokları görünür.
 
 ## Klasörler
 
@@ -66,13 +77,14 @@ Pages projesi › Settings › Variables and Secrets › `APP_STORE_URL` = mağa
 | `content/blog/tr`, `content/blog/en` | Yazılar (Markdown). `content/blog/figures/` yazıların çizimleri. |
 | `content/pages/tr`, `content/pages/en` | Hakkında, Destek, Gizlilik, Koşullar, Aydınlatma Metni. |
 | `data/catalog.json` | Kataloğun anlık kopyası (aşağıya bak). |
-| `functions/api/notify.js` | Formun sunucu tarafı (Cloudflare Pages Function). |
+| `wrangler.jsonc` | Cloudflare yayın ayarı. |
+| `worker/` | Sitenin tek sunucu parçası: `index.js` (Worker), `notify.js` (formun kaydı). |
 | `scripts/` | `sync-catalog` (katalog), `og` (paylaşım görselleri), `check` (denetim), `dev` (yerel önizleme). |
 | `static/` | Varsa içindekiler `dist/` köküne olduğu gibi kopyalanır (ör. doğrulama dosyaları). |
 
 ## Kataloğu güncellemek
 
-Sitedeki alan, konu ve kurs bilgileri uydurma değildir; `ierenbu/kroki` deposundan okunur ve `data/catalog.json` dosyasına yazılır. Cloudflare derlemesi `kroki` deposuna erişmez, bu dosyayı kullanır. Yeni kurs yayına girince:
+Sitedeki alan, konu ve kurs bilgileri uydurma değildir; `ierenbu/kroki` deposundan okunur ve `data/catalog.json` dosyasına yazılır. Cloudflare'deki derleme `kroki` deposuna erişmez, bu dosyayı kullanır. Yeni kurs yayına girince:
 
 ```bash
 node scripts/sync-catalog.mjs ../kroki

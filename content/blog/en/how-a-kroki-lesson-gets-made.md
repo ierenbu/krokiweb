@@ -29,7 +29,7 @@ Then the chapters are put in order. The order follows the questions of someone w
 
 Every claim in the plan needs a source: textbooks, peer-reviewed papers, institutions' own data. The facts on the blind-spot screen come from a neuroscience textbook and from medical references. A sentence with no source does not go in.
 
-The numbers come out at this stage too. The blind spot sits about 15 degrees to the outer side of where you are looking. So the dot disappears when the gap between the cross and the dot is a little over a quarter of your distance from the screen. The line “hold it at arm's length, then move slowly closer” comes from that sum: on the way in, you are certain to pass through the right distance.
+The numbers come out at this stage too. The blind spot sits about 15 degrees to the outer side of where you are looking. So the dot disappears when the gap between the cross and the dot is a little over a quarter of your distance from the screen. The instruction to look from arm's length and then move slowly closer comes from that sum: on the way in, you are certain to pass through the right distance.
 
 ## 4. The text
 
@@ -51,4 +51,4 @@ At the very end every screen is played inside the app, one by one. If a drawing 
 
 ## The work behind one minute
 
-After those six stops, the blind-spot screen came down to three sentences, a cross and a dot. It does not look plain by accident. Most of the work behind a short lesson goes into clearing away what the reader will never see.
+After those six stops, the blind-spot screen came down to three steps, a cross and a dot. It does not look plain by accident. Most of the work behind a short lesson goes into clearing away what the reader will never see.

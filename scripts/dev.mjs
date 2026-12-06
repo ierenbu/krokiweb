@@ -7,7 +7,7 @@ import { watch } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join, extname, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { onRequestPost } from '../functions/api/notify.js';
+import { notify } from '../worker/notify.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..'), DIST = join(ROOT, 'dist'), PORT = +process.argv[2] || 8788;
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json' };
@@ -20,7 +20,7 @@ createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   if (url.pathname === '/api/notify') {
     const chunks = []; for await (const c of req) chunks.push(c);
-    const r = req.method === 'POST' ? await onRequestPost({ request: new Request('http://x/api/notify', { method: 'POST', headers: req.headers, body: Buffer.concat(chunks) }), env: { NOTIFY } }) : new Response('{}', { status: 405 });
+    const r = await notify(new Request('http://x/api/notify', { method: req.method, headers: req.headers, body: req.method === 'POST' ? Buffer.concat(chunks) : undefined }), { NOTIFY });
     res.writeHead(r.status, Object.fromEntries(r.headers)); return res.end(await r.text());
   }
   let p = join(DIST, decodeURIComponent(url.pathname));
