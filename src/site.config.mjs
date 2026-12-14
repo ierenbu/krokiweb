@@ -1,12 +1,11 @@
 // Sitenin tek ayar dosyası. Değiştirdikten sonra: node build.mjs
 export default {
   origin: 'https://learnwithkroki.com',
-  // Uygulama App Store'a çıkınca buraya mağaza bağlantısını yaz (https://apps.apple.com/app/id…).
-  // Boşken bütün indirme düğmeleri "Çıkınca haber ver" formuna döner; doluyken form kalkar, düğmeler mağazaya gider.
-  // Cloudflare'de derleme değişkeni APP_STORE_URL olarak da verilebilir (kod değiştirmeden).
+  // Mağaza bağlantıları yayında buradan ya da Cloudflare derleme değişkenlerinden verilir.
+  // Boşken her iki düğme de erişilebilir “Yakında” / “Coming soon” mesajı gösterir.
   appStoreUrl: process.env.APP_STORE_URL || '',
+  playStoreUrl: process.env.PLAY_STORE_URL || '',
   contactEmail: 'info@learnwithkroki.com',
-  notifyEndpoint: '/api/notify', // worker/notify.js (Cloudflare Worker, KV: NOTIFY)
-  // Ana sayfa girişinde adı geçen kurslar ("Enflasyondan kara deliklere"). Biri katalogdan çıkarsa derleme durur; o zaman cümleyi de değiştir.
-  heroExamples: ['enflasyon', 'karadelik'],
+  // Ana sahnedeki üç soru ve seçkideki kitapların bağlı olduğu kurslar katalogda olmalı.
+  heroExamples: ['kemer-kubbe', 'gunes-sistemi', 'film-dili'],
 };

@@ -1,7 +1,7 @@
 ---
 key: yedi-dakika
 order: 2
-title: Depth in seven minutes: what we cut and what we keep
+title: How to keep a short lesson meaningful
 description: A short lesson and a shallow lesson are different things. Here is how we decide what can go and what has to stay when a topic is cut down to a few minutes.
 date: 2026-12-05
 thumb: segments
@@ -9,7 +9,7 @@ thumb: segments
 
 There are two ways to make a topic short. The first is the easy one: drop the hard parts and keep a few lines that sound good. The reader feels they learned something. The next day someone asks “but why?” and they have no answer.
 
-The second takes more work. You find the part of the topic that carries the weight, leave it where it is, and clear away everything around it. That is what we try to do when a Kroki course is written.
+The second takes more work. You find the part of the topic that carries the weight, leave it where it is, and clear away everything around it. That is what we try to do when a kroki course is written.
 
 ## The mind has a small desk
 
@@ -25,7 +25,7 @@ Richard Mayer's segmenting principle says the same thing from another side: peop
 
 [[figure segments | Above, a lesson that runs from start to end without a break. Below, the same road with stops. At each stop the reader decides when to go on.]]
 
-That is the job of the Continue button under every Kroki screen. The lesson does not set the pace. You do. You can look at a drawing for ten seconds or for a minute.
+That is the job of the Continue button under every kroki screen. The lesson does not set the pace. You do. You can look at a drawing for ten seconds or for a minute.
 
 ## What goes
 
@@ -48,7 +48,7 @@ Three things we do not touch when we cut.
 
 ## When it does not fit, we split
 
-A course aims for 6–7 minutes. Some topics cannot be told that fast. Then we split the course in two instead of stretching it. The vaccines course explains how a vaccine works. How we know that a vaccine works and is safe is a separate course.
+A lesson on how a vaccine works leaves a separate question for another course. How do we know it works safely?
 
 Two short courses that are split well teach more than one long course squeezed tight. And each of them has an end, which is a good thing to reach.
 

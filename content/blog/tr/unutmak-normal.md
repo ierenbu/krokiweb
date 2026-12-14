@@ -31,9 +31,9 @@ Daha şaşırtıcı bir bulgu da var. 2009'da Lindsey Richland, Nate Kornell ve 
 
 Yanlış bir tahmin akılda bir soru işareti bırakır. Doğru cevap geldiğinde gidip oraya oturur.
 
-## Kroki'de bunun karşılığı
+## kroki'de bunun karşılığı
 
-Bir Kroki dersinde açıklamadan önce sık sık soru gelir. “Nokta nereye gitti?” sorusunu, kör noktanın ne olduğunu anlatmadan önce soruyoruz. Yanlış seçeneği işaretleyebilirsin. Hiç önemi yok; soruyu zaten bunun için soruyoruz.
+Bir kroki dersinde açıklamadan önce sık sık soru gelir. “Nokta nereye gitti?” sorusunu, kör noktanın ne olduğunu anlatmadan önce soruyoruz. Yanlış seçeneği işaretleyebilirsin. Hiç önemi yok; soruyu zaten bunun için soruyoruz.
 
 Yanlış seçeneğin altında “yanlış” yazıp geçmiyoruz. O seçeneğin neden akla yattığını ve nerede tökezlediğini yazıyoruz. Yanıldığın an, dersin en çok işe yaradığı an olabilir.
 

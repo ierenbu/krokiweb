@@ -31,9 +31,9 @@ There is a more surprising finding. In 2009 Lindsey Richland, Nate Kornell and L
 
 A wrong guess leaves a question mark in the mind. When the right answer arrives, it has somewhere to sit.
 
-## What this looks like in Kroki
+## What this looks like in kroki
 
-In a Kroki lesson the question often comes before the explanation. We ask “Where did the dot go?” before we explain what the blind spot is. You may well pick a wrong option. That is fine; it is what the question is for.
+In a kroki lesson the question often comes before the explanation. We ask “Where did the dot go?” before we explain what the blind spot is. You may well pick a wrong option. That is fine; it is what the question is for.
 
 Under a wrong option we do not write “wrong” and move on. We write why that option sounds plausible and where it trips. The moment you are wrong may be the moment the lesson does the most for you.
 

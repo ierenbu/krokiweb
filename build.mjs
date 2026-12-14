@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// Kroki web sitesinin derleyicisi. Bağımlılık yok: `node build.mjs` → dist/
+// kroki web sitesinin derleyicisi. Bağımlılık yok: `node build.mjs` → dist/
 // Girdi: data/catalog.json (katalog anlık kopyası), content/ (yazılar ve düz sayfalar, Markdown), src/ (şablon, stil, betik).
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, cpSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { join, dirname, resolve } from 'node:path';
+import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import cfg from './src/site.config.mjs';
 import { T, fill } from './src/i18n.mjs';
@@ -37,7 +37,6 @@ const emit = (src, dir) => {
 };
 assets.css = emit('src/assets/css/site.css', 'css');
 assets.js = emit('src/assets/js/site.js', 'js');
-assets.lessonJs = emit('src/assets/js/lesson.js', 'js');
 assets.catalogJs = emit('src/assets/js/catalog.js', 'js');
 writeFileSync(join(DIST, 'favicon.svg'), read('src/assets/icons/app-icon-ios.svg'));
 
@@ -66,15 +65,14 @@ for (const lang of ['tr', 'en']) {
     const html = markdown(body, { figure: figure(lang) });
     return { ...meta, slug: meta.slug || f.replace(/\.md$/, ''), html, minutes: Math.max(1, Math.round(words(html) / (lang === 'tr' ? 180 : 220))),
       thumb: meta.thumb ? read(`content/blog/figures/${meta.thumb}.svg`) : '',
-      // yazıya özel paylaşım görseli (scripts/og.mjs üretir); yoksa sitenin genel görseli kullanılır
-      og: existsSync(join(ROOT, `src/assets/og/${meta.key}-${lang}.png`)) ? `/assets/og/${meta.key}-${lang}.png` : '' };
+      og: existsSync(join(ROOT, `src/assets/og/${meta.key}-${lang}.jpg`)) ? `/assets/og/${meta.key}-${lang}.jpg` : '' };
   }).sort((a, b) => b.date.localeCompare(a.date) || (+a.order || 99) - (+b.order || 99) || a.slug.localeCompare(b.slug));
 }
 const pages = {};
 for (const lang of ['tr', 'en']) {
   pages[lang] = readdirSync(join(ROOT, 'content/pages', lang)).filter(f => f.endsWith('.md')).map(f => {
     const { meta, body } = frontMatter(read(`content/pages/${lang}/${f}`));
-    const live = !!cfg.appStoreUrl; // <!-- soon -->…<!-- /soon --> yalnızca çıkış öncesi, <!-- live -->…<!-- /live --> yalnızca mağazadayken
+    const live = !!cfg.appStoreUrl;
     const cut = body.replace(new RegExp(`<!-- ${live ? 'soon' : 'live'} -->[\\s\\S]*?<!-- /${live ? 'soon' : 'live'} -->\\n?`, 'g'), '').replace(/<!-- \/?(soon|live) -->\n?/g, '');
     const html = markdown(fill(cut, { ...vars(lang), email: cfg.contactEmail }));
     const faq = meta.faq ? [...html.matchAll(/<h3[^>]*>(.*?)<\/h3>\n<p>([\s\S]*?)<\/p>/g)].map(m => [m[1], m[2]].map(s => s.replace(/<[^>]+>/g, ''))) : null;
@@ -91,6 +89,10 @@ const logo = read('src/assets/logo/kroki-wordmark-current.svg').replace(/<title>
 const ctx = { cat, byArea, posts, assets, logo, vars, year: new Date().getUTCFullYear(),
   courseById: index(cat.courses), catById: index(cat.categories), areaById: index(cat.areas) };
 for (const id of cfg.heroExamples) if (!ctx.courseById[id]) throw new Error(`site.config heroExamples: "${id}" katalogda yok`);
+for (const col of tpl.COLLECTIONS) for (const id of col.courses) {
+  if (!ctx.courseById[id]) throw new Error(`collections: "${id}" katalogda yok`);
+  if (!existsSync(join(ROOT, `src/assets/photos/books/${id}.webp`))) throw new Error(`collections: "${id}" kapak görseli eksik`);
+}
 
 /* ---------- sayfalar ---------- */
 const urls = []; // sitemap: {loc, alt:{tr,en}, lastmod}
@@ -111,7 +113,7 @@ for (const lang of ['tr', 'en']) {
   // RSS
   out(`${R.blog[lang]}rss.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Kroki · ${T[lang].blog.h1}</title><link>${cfg.origin}${R.blog[lang]}</link><description>${esc(T[lang].blog.desc)}</description><language>${lang}</language>
+<title>kroki · ${T[lang].blog.h1}</title><link>${cfg.origin}${R.blog[lang]}</link><description>${esc(T[lang].blog.desc)}</description><language>${lang}</language>
 <atom:link href="${cfg.origin}${R.blog[lang]}rss.xml" rel="self" type="application/rss+xml"/>
 ${posts[lang].map(p => `<item><title>${esc(p.title)}</title><link>${cfg.origin}${R.post(lang, p.slug)}</link><guid>${cfg.origin}${R.post(lang, p.slug)}</guid><pubDate>${new Date(p.date).toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('\n')}
 </channel></rss>\n`);
@@ -136,11 +138,16 @@ out('/_headers', `/*
   Cache-Control: public, max-age=31536000, immutable
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
+/assets/photos/*
+  Cache-Control: public, max-age=604800
 /assets/og/*
   Cache-Control: public, max-age=86400
 `);
 // Kısa adresler (App Store Connect alanları ve elle yazanlar için) ve eski adresler
-out('/_redirects', `/privacy /en/privacy/ 301
+out('/_redirects', `/privacy.html /gizlilik/ 301
+/terms.html /kosullar/ 301
+/support.html /destek/ 301
+/privacy /en/privacy/ 301
 /terms /en/terms/ 301
 /support /en/support/ 301
 /about /en/about/ 301
