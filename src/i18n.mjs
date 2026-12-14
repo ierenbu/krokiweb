@@ -5,7 +5,7 @@ export const T = {
     lang: 'tr', locale: 'tr_TR', other: 'en', otherLabel: 'English', otherShort: 'EN', thisShort: 'TR',
     siteName: 'kroki',
     tagline: 'Zor konuları kolayca kavra',
-    metaDesc: 'kroki, kısa, görsel ve etkileşimli kurslarla 20 alanı keşfetmeni sağlayan öğrenme uygulamasıdır. Türkçe ve İngilizce.',
+    metaDesc: 'kroki, özenle seçilmiş konularda iyi yapılandırılmış kurslarla derinlemesine kavrayış sunar. Görsel ve etkileşimli öğrenmeyle akıllıca öğren.',
     nav: { courses: 'Kurslar', catalog: 'Katalog', blog: 'Yazılar', about: 'Hakkında', support: 'Destek', menu: 'Menü', close: 'Kapat', skip: 'İçeriğe geç' },
     stores: {
       appStore: 'App Store',
@@ -17,7 +17,8 @@ export const T = {
     home: {
       title: 'kroki - learn wisely · Zor konuları kolayca kavra',
       h1: 'Zor konuları kolayca kavra.',
-      sub: 'Kısa, görsel ve etkileşimli kurslarla {areas} alanı keşfet.',
+      sub: 'Finanstan psikolojiye, satrançtan astronomiye.',
+      sign: 'Akıllıca öğren.',
       sceneLabel: 'Aynı sahneye üç farklı alandan bakış',
       openQuestion: 'Açıklamayı aç',
       closeQuestion: 'Açıklamayı kapat',
@@ -71,7 +72,7 @@ export const T = {
     lang: 'en', locale: 'en_GB', other: 'tr', otherLabel: 'Türkçe', otherShort: 'TR', thisShort: 'EN',
     siteName: 'kroki',
     tagline: 'Hard topics, made clear',
-    metaDesc: 'kroki helps you explore 20 fields through short, interactive visual courses. Available in English and Turkish.',
+    metaDesc: 'kroki offers curated topics and well-structured courses built for deep understanding, through visual and interactive learning. Learn wisely.',
     nav: { courses: 'Courses', catalog: 'Catalog', blog: 'Blog', about: 'About', support: 'Support', menu: 'Menu', close: 'Close', skip: 'Skip to content' },
     stores: {
       appStore: 'App Store',
@@ -83,7 +84,8 @@ export const T = {
     home: {
       title: 'kroki - learn wisely · Hard topics, made clear',
       h1: 'Hard topics, made clear.',
-      sub: 'Explore {areas} fields through short, interactive visual courses.',
+      sub: 'From finance to psychology, from chess to astronomy.',
+      sign: 'Learn wisely.',
       sceneLabel: 'Looking at the same scene through three disciplines',
       openQuestion: 'Open explanation',
       closeQuestion: 'Close explanation',

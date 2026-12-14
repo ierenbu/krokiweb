@@ -302,7 +302,7 @@ export function home(ctx, lang) {
 <section class="hero-portal" id="ilk-bakis" aria-labelledby="hero-h1">
   <div class="wrap hero-head">
     <h1 id="hero-h1">${esc(h.h1)}</h1>
-    <p class="hero-sub">${esc(fill(h.sub, v))}</p>
+    <p class="hero-sub">${esc(h.sub)} <span class="hero-sign">${esc(h.sign)}</span></p>
   </div>
   <div class="portal-wrap">
     <div class="portal-stage" data-portal role="region" aria-label="${esc(h.sceneLabel)}">

@@ -180,7 +180,8 @@ p { text-wrap: pretty; }
 .hero-portal { padding-top: clamp(20px, 2.8vh, 28px); padding-bottom: 0; }
 .hero-head { text-align: center; }
 .hero-head h1 { font-family: var(--display); font-weight: 800; font-size: clamp(36px, 5.65vw, 82px); line-height: 1.02; letter-spacing: -.03em; color: var(--ink); text-wrap: balance; }
-.hero-sub { margin: 10px auto 0; font: 500 clamp(16px, 1.58vw, 22.5px)/1.35 var(--text); color: var(--ink); max-width: 56ch; }
+.hero-sub { margin: 10px auto 0; font: 500 clamp(16px, 1.52vw, 22px)/1.38 var(--text); color: var(--ink); max-width: 72ch; text-wrap: balance; }
+.hero-sign { font-weight: 700; white-space: nowrap; }
 .portal-wrap { width: 100%; max-width: 1440px; margin: 2px auto 0; }
 .portal-stage { position: relative; width: min(100%, 1396px, calc((100svh - 210px) * 2)); margin-inline: auto; }
 .portal-canvas { position: relative; width: 100%; aspect-ratio: 1774 / 887; }

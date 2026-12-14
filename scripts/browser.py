@@ -76,6 +76,27 @@ with sync_playwright() as pw:
                 assert img_ok, f"broken image on {key}"
 
                 if k == "index":
+                    # Verify hero subtitle & non-breaking brand signature typography
+                    sig = page.evaluate("""() => {
+                      const sub = document.querySelector('.hero-sub');
+                      const sign = document.querySelector('.hero-sign');
+                      const subCs = getComputedStyle(sub);
+                      const signCs = getComputedStyle(sign);
+                      const subRect = sub.getBoundingClientRect();
+                      const signRects = sign.getClientRects();
+                      return {
+                        subWeight: parseFloat(subCs.fontWeight),
+                        signWeight: parseFloat(signCs.fontWeight),
+                        subLines: Math.round(subRect.height / parseFloat(subCs.lineHeight)),
+                        signRects: signRects.length,
+                        subText: sub.innerText.trim(),
+                      };
+                    }""")
+                    assert sig["signWeight"] > sig["subWeight"], f"signature weight {sig} on {key}"
+                    assert sig["signRects"] == 1, f"signature wrapped {sig} on {key}"
+                    if w >= 1200:
+                        assert sig["subLines"] == 1, f"desktop subtitle wrapped ({sig['subLines']} lines) on {key}: {sig['subText']}"
+
                     # Move mouse to neutral top-left corner so hover does not distort rest shots
                     page.mouse.move(2, 2)
                     page.wait_for_timeout(120)
@@ -164,7 +185,7 @@ with sync_playwright() as pw:
                     page.wait_for_url(url + loc[1 - i])
 
                 elif k in ("privacy", "terms", "support", "about"):
-                    page.screenshot(path=str(out / f"{key}.png"), full_page=True, animations="disabled")
+                    page.screenshot(path=str(out / f"{key}.png"), full_page=True)
                     if k == "support":
                         page.locator("summary").first.click()
                         assert page.locator("details[open]").count() >= 1
