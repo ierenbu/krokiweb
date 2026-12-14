@@ -29,9 +29,9 @@ Eğitim psikoloğu Richard Mayer'in çoklu ortam ilkesi dediği şey de aynı ye
 
 Burada önemli olan “ve” kelimesi. Resim sözün yerine geçmiyor, yanında duruyor. Tek başına bir çizim çoğu zaman bilmece gibidir. Tek başına bir paragraf da insanı kafasında çizim yapmaya zorlar. İkisi yan yana gelince biri ötekinin açığını kapatır.
 
-## Krokinin eksik bıraktıkları
+## krokinin eksik bıraktıkları
 
-Türkçede bunun için güzel bir kelime var. Kroki, Fransızca *croquis* kelimesinden gelir. Türk Dil Kurumu sözlüğündeki anlamlarından biri, bir yere nasıl gidileceğini tarif etmek için çizilen ölçeksiz haritadır.
+Türkçede bunun için güzel bir kelime var. kroki, Fransızca *croquis* kelimesinden gelir. Türk Dil Kurumu sözlüğündeki anlamlarından biri, bir yere nasıl gidileceğini tarif etmek için çizilen ölçeksiz haritadır.
 
 Ölçeksiz, yani bilerek eksik. Düğün davetiyesinin arkasındaki krokide ağaçlar, binaların rengi, sokakların gerçek uzunluğu yoktur. Köşedeki eczane vardır, çünkü oradan döneceksin.
 

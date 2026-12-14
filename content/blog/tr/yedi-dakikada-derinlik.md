@@ -1,7 +1,7 @@
 ---
 key: yedi-dakika
 order: 2
-title: Yedi dakikada derinlik: neyi atarız, neyi atmayız
+title: Kısa bir derste neyi tutar, neyi çıkarırız?
 description: Kısa ders ile sığ ders aynı şey değil. Bir konuyu birkaç dakikaya indirirken neyin gidebileceğini ve neyin kalmak zorunda olduğunu nasıl ayırdığımızı anlatıyoruz.
 date: 2026-12-05
 thumb: segments
@@ -9,7 +9,7 @@ thumb: segments
 
 Bir konuyu kısaltmanın iki yolu var. Birincisi kolaydır: zor kısımları atarsın, geriye akılda kalıcı birkaç cümle kalır. Okuyan kişi bir şey öğrendiğini sanar, ama ertesi gün biri “peki neden?” diye sorduğunda cevap veremez.
 
-İkincisi daha zahmetlidir. Konuyu ayakta tutan kısmı bulur, onu yerinde bırakır, çevresindeki her şeyi atarsın. Kroki'de bir kurs yazarken uğraştığımız şey budur.
+İkincisi daha zahmetlidir. Konuyu ayakta tutan kısmı bulur, onu yerinde bırakır, çevresindeki her şeyi atarsın. kroki'de bir kurs yazarken uğraştığımız şey budur.
 
 ## Aklın masası küçük
 
@@ -25,7 +25,7 @@ Richard Mayer'in deneylerinden çıkan bölümleme ilkesi de aynı şeyi başka 
 
 [[figure segments | Üstte baştan sona durmadan akan bir anlatım var. Altta aynı yol duraklara bölünmüş. Her durakta devam etmeye okur karar verir.]]
 
-Kroki'de her ekranın altındaki “Devam” düğmesi bu işe yarar. Dersin hızını ders belirlemez, sen belirlersin. Bir çizime on saniye de bakabilirsin, bir dakika da.
+kroki'de her ekranın altındaki “Devam” düğmesi bu işe yarar. Dersin hızını ders belirlemez, sen belirlersin. Bir çizime on saniye de bakabilirsin, bir dakika da.
 
 ## Neler gider
 
@@ -48,7 +48,7 @@ Kısaltırken dokunmadığımız üç şey var.
 
 ## Sığmıyorsa bölüyoruz
 
-Bir kursu 6–7 dakikada anlatmayı hedefliyoruz. Bazı konular bu kadar kısa anlatılamıyor. O zaman kursu uzatmak yerine ikiye bölüyoruz. Aşı kursu aşının nasıl çalıştığını anlatır. Aşının işe yaradığını ve güvenli olduğunu nereden bildiğimiz ayrı bir kurstur.
+Aşı kursu aşının nasıl çalıştığını anlatır. Aşının işe yaradığını ve güvenli olduğunu nereden bildiğimiz ayrı bir kurstur.
 
 İyi bölünmüş iki kısa kurs, sıkıştırılmış tek uzun kurstan daha çok şey öğretir. Üstelik ikisinin de bir sonu vardır; bir şeyi bitirmiş olmak insana iyi gelir.
 

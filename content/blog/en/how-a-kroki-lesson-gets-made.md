@@ -1,8 +1,8 @@
 ---
 key: mutfak
 order: 3
-title: How a Kroki lesson gets made
-description: A Kroki course starts from one question and is not finished until every screen has been played. Here is how the blind-spot test in our Perception course came about, step by step.
+title: How a kroki lesson gets made
+description: A kroki course starts from one question and is not finished until every screen has been played. Here is how the blind-spot test in our Perception course came about, step by step.
 date: 2026-12-05
 thumb: kitchen
 ---

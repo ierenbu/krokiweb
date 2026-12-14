@@ -2,7 +2,7 @@
 key: mutfak
 order: 3
 title: Bir krokinin mutfağı
-description: Bir Kroki kursu tek bir soruyla başlar ve her ekranı tek tek oynatılmadan bitmiş sayılmaz. Algı kursundaki kör nokta testinin nasıl ortaya çıktığını adım adım anlatıyoruz.
+description: Bir kroki kursu tek bir soruyla başlar ve her ekranı tek tek oynatılmadan bitmiş sayılmaz. Algı kursundaki kör nokta testinin nasıl ortaya çıktığını adım adım anlatıyoruz.
 date: 2026-12-05
 thumb: kitchen
 ---

@@ -31,7 +31,7 @@ The word to notice is “and”. The picture does not replace the words. It stan
 
 ## What a kroki leaves out
 
-Turkish has a good word for this. *Kroki* comes from the French *croquis*. One of its meanings in the Turkish Language Association's dictionary is a map without scale, drawn to tell someone how to get somewhere.
+Turkish has a good word for this. *kroki* comes from the French *croquis*. One of its meanings in the Turkish Language Association's dictionary is a map without scale, drawn to tell someone how to get somewhere.
 
 Without scale means incomplete on purpose. The kroki on the back of a wedding invitation has no trees, no building colours, no true street lengths. It has the pharmacy on the corner, because that is where you turn.
 

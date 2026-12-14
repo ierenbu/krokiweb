@@ -1,51 +1,41 @@
 ---
 key: support
-title: Destek
-lead: Bir sorun mu var, bir şey mi soracaksın? Önce aşağıya bak; cevabı yoksa bize yaz.
-description: Kroki'de abonelik, ücretsiz deneme, iptal, hesap ve veri silme hakkında sık sorulanlar ve bize ulaşacağın adres.
-faq: true
+title: Destek ve hesap silme
+description: kroki'de abonelik, ücretsiz deneme, iptal, hesap ve veri silme hakkında sık sorulanlar ve bize ulaşacağın adres.
+updated: 2026-12-13
 ---
 
-## Bize yaz
 
-[{email}](mailto:{email}) adresine yazabilirsin. Bir derste hata gördüysen kursun adını ve hatanın hangi ekranda olduğunu da yazarsan daha çabuk düzeltiriz.
-
-## Sık sorulanlar
-
-<!-- soon -->
-### Kroki ne zaman çıkıyor?
-
-Kroki önce iPhone için App Store'da yayınlanacak. Ana sayfadan e-posta adresini bırakırsan çıktığı gün sana haber veririz.
-<!-- /soon -->
-
-### Kroki hangi cihazlarda çalışıyor?
-
-Şimdilik yalnızca iPhone'da çalışıyor. Android sürümü de planımızda, ama henüz tarih veremiyoruz.
-
-### Kroki ücretli mi?
-
-Kroki abonelikle çalışır. Yıllık planda ilk 7 gün ücretsizdir; deneme bitmeden iptal edersen ücret alınmaz. Aylık planda deneme yoktur. Güncel fiyatları uygulamada ve App Store sayfasında görürsün.
-
-### Aboneliğimi nasıl iptal ederim?
-
-Abonelik Apple üzerinden yürür. iPhone'da Ayarlar'ı aç, en üstte adına dokun, Abonelikler'e gir ve Kroki'yi seç. Aynı sayfaya [apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions) adresinden de ulaşırsın. İptal ettiğinde ödediğin dönemin sonuna kadar kursları kullanmaya devam edersin.
-
-### İade alabilir miyim?
-
-Ödemeyi Apple aldığı için iadeye de Apple karar verir. [reportaproblem.apple.com](https://reportaproblem.apple.com) adresinden iade isteyebilirsin.
-
-### Kurslar hangi dillerde?
-
-Kurslar Türkçe ve İngilizce. Katalogdaki her kurs iki dilde de var.
-
-### Bir derste hata buldum. Ne yapmalıyım?
-
-Bize yaz. Uygulamada Profil › Bize yaz'ı kullanabilir ya da [{email}](mailto:{email}) adresine e-posta gönderebilirsin. Her bildirimi okuyor, doğruysa düzeltiyoruz.
-
-### Derslerdeki bilgiler nereden geliyor?
-
-Her kursun kaynaklarını dersin içinde görürsün: ders kitapları, hakemli makaleler, kurumların kendi verileri. Finans kursları yatırım tavsiyesi değildir; sağlık kursları doktorunun yerini tutmaz.
-
-### Hesabımı ve verilerimi nasıl silerim?
-
-Uygulamada Profil'den hesabını silebilirsin. Sildiğinde ilerlemen, notların ve kayıtların 30 gün içinde kalıcı olarak silinir. Uygulamaya giremiyorsan bize e-posta yaz, biz silelim. Ayrıntıları [Gizlilik Politikası](/gizlilik/) sayfasında bulursun.
+<p>Bir sorun mu var, bir şey mi soracaksın? Önce aşağıya bak; cevabı yoksa bize yaz.</p>
+<div class="contact">
+<p> <strong>Bize yaz:</strong> <a href="mailto:info@learnwithkroki.com">info@learnwithkroki.com</a> </p>
+<p> Uygulamada Profil › Bize yaz’ı da kullanabilirsin. Bir derste hata gördüysen kursun adını ve hatanın hangi ekranda olduğunu da yazarsan daha çabuk düzeltiriz. </p> </div>
+<h2 id="hesap-silme">Hesabımı ve verilerimi nasıl silerim?</h2>
+<p>Hesabını uygulamanın içinden, bize yazmana gerek kalmadan silebilirsin.</p>
+<ol class="steps"> <li>kroki’yi aç ve alttaki <strong>Profil</strong> sekmesine geç.</li> <li> Sayfanın en altındaki <strong>Hesabı sil</strong>’e dokun. (Bu satır yalnızca giriş yaptıysan görünür.) </li> <li><strong>Hesabı kalıcı olarak sil</strong> ile onayla.</li> </ol>
+<h3>Neler silinir?</h3>
+<p> Hesabın (e-posta adresin ve adın), ilerlemen, altını çizdiğin satırlar, notların, tekrar kartların, listen ve abonelik kaydın sunucularımızdan; uygulamadaki kayıtların telefonundan silinir. Apple ile giriş yaptıysan Apple bağlantın da iptal edilir. Silme işlemi onayladığın anda başlar, en geç 30 gün içinde tamamlanır ve geri alınamaz. </p>
+<h3>Neler silinmez?</h3>
+<ul> <li> <strong>Aboneliğin iptal olmaz.</strong> Abonelik Apple üzerinden yürür ve sen iptal edene kadar faturalanmaya devam eder. Hesabını silmeden önce ya da sildikten sonra aşağıdaki adımlarla iptal et. </li> <li>Daha önce gönderdiğin geri bildirimler. Silinmesini istersen bize yaz.</li> <li>Yasanın saklamamızı istediği kayıtlar (fatura gibi), süresi kadar.</li> </ul>
+<h3>Uygulamaya giremiyorsan</h3>
+<p> Hesabının e-posta adresinden <a href="mailto:info@learnwithkroki.com">info@learnwithkroki.com</a> adresine “Hesabımı sil” yaz; hesabını biz silelim. Hesap açmadan kullandıysan silinecek bir hesabın yoktur; uygulamayı sildiğinde telefonundaki kayıtlar da silinir. </p>
+<h2 id="iptal">Aboneliğimi nasıl iptal ederim?</h2>
+<ol class="steps"> <li>iPhone’da <strong>Ayarlar</strong>’ı aç ve en üstte adına dokun.</li> <li><strong>Abonelikler</strong>’e gir ve kroki’yi seç.</li> <li><strong>Aboneliği İptal Et</strong>’e dokun.</li> </ol>
+<p> Aynı sayfaya <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a> adresinden de ulaşırsın. İptal ettiğinde ödediğin dönemin sonuna kadar kursları kullanmaya devam edersin. </p>
+<h2>Sık sorulanlar</h2>
+<details> <summary>kroki ücretli mi?</summary>
+<p> kroki abonelikle çalışır. Yıllık planda uygun kullanıcılar için ilk 7 gün ücretsizdir; deneme bitmeden en az 24 saat önce iptal edersen ücret alınmaz. Aylık planda deneme yoktur, hemen başlar. Güncel fiyatları uygulamada ve App Store sayfasında görürsün. </p> </details>
+<details> <summary>İade alabilir miyim?</summary>
+<p> Ödemeyi Apple aldığı için iadeye de Apple karar verir. <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresinden iade isteyebilirsin. </p> </details>
+<details> <summary>Satın aldım ama kurslar açılmadı. Ne yapmalıyım?</summary>
+<p> Satın alırken kullandığın Apple hesabıyla giriş yaptığından emin ol, sonra abonelik ekranındaki <strong>Satın Alımları Geri Yükle</strong>’ye dokun. Düzelmezse bize yaz. </p> </details>
+<details> <summary>kroki hangi cihazlarda çalışıyor?</summary>
+<p>Önce iPhone, ardından Android sürümü çıkacak.</p> </details>
+<details> <summary>Kurslar hangi dillerde?</summary>
+<p>Türkçe ve İngilizce.</p> </details>
+<details> <summary>Bir derste hata buldum. Ne yapmalıyım?</summary>
+<p>Bize yaz. Her bildirimi okuyor, doğruysa düzeltiyoruz.</p> </details>
+<details> <summary>Kurslardaki bilgiler nereden geliyor?</summary>
+<p> Her dersin menüsünde kaynaklar yer alır. Kurslar ders kitaplarına, kurum yayınlarına ve bilimsel çalışmalara dayanır. Finans kursları yatırım tavsiyesi değildir; sağlık kursları doktorunun yerini tutmaz. </p> </details>
+<details> <summary>Verilerimle ne yapıyorsunuz?</summary>
+<p>Ayrıntıları <a href="/gizlilik/">Gizlilik Politikası</a>’nda bulursun.</p> </details>

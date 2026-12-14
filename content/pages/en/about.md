@@ -1,38 +1,29 @@
 ---
 key: about
 title: About
-lead: Kroki makes short, illustrated, interactive lessons for curious adults.
-description: What Kroki is, where its name comes from and how it builds a lesson. The thinking behind short, illustrated, interactive courses.
+lead: Have you ever stood beneath a stone arch, looked up, and wondered what keeps all that weight in place?
+description: What kroki is, where its name comes from, and how each short, interactive visual course is built.
 band: true
 ---
 
-## The gap in between
+## A second glance at the everyday
 
-When you get curious about something, you usually have two options. One is a book or a course that wants hours of your time. The other is a video that says it will explain everything in thirty seconds. The first is hard to make time for. The second leaves you with very little once it is over.
+Once you see how the keystone at the crown pushes every stone against the next, you start noticing arches on the next street too. A building, a cut in a film, a chart in the news, or a price tag stops being background noise and turns into a mechanism you can actually read.
 
-Kroki is for the gap between the two. We explain how inflation eats your money, what a black hole is, or why memory gets things wrong, in a few minutes. We keep it short, and we do not skip how the thing works.
+That second glance is what we want to stay with you after a kroki course. Instead of condensing someone else’s book, each course teaches the subject itself from first principles, with no background needed.
+
+## Inside a course
+
+Every course starts from one clear question. You open on a visual map of the whole topic, then move through interactive drawings step by step—adjusting a piece, testing your intuition, and seeing what happens right on screen.
+
+Every lesson keeps its textbooks, institutional publications, and peer-reviewed studies open in its Sources sheet. Courses read in English and Turkish, completely ad-free.
 
 ## Where the name comes from
 
-*Kroki* is a Turkish word, borrowed from the French *croquis*. It is the simple map you draw on a scrap of paper when you give someone directions. It has no scale and it does not show every street. You still get there, because the corners where you turn are on it.
+*kroki* is the Turkish word for a quick sketch map—borrowed from the French *croquis*. It has no scale and leaves out the side streets, yet it gets you where you are going because every turn that matters is right there. Understanding a complex subject works the same way: see the whole sketch first, and the details fall into place.
 
-Understanding a topic starts the same way. You see the sketch first, and the detail comes after. In the app every course has its own kroki: a road with the chapters set along it as stops.
-
-## What we hold to when we build a lesson
-
-1. **We do not talk down to the reader.** If a topic is hard, we do not pretend it is easy. We go step by step.
-2. **One course, one question.** Each course answers a single question. When the question is answered, the course is over.
-3. **We draw the thing itself.** If the lesson is about the eye, the eye gets drawn in cross-section. The drawing is not decoration; the lesson moves across it.
-4. **You guess first.** We ask before we tell. When you are wrong, we write why.
-5. **We show our sources.** Each course keeps its sources open inside the lesson.
-6. **English reads like English.** And Turkish like Turkish. We work so that neither one smells of translation.
-
-## The catalog
-
-Today the catalog holds {courses} courses across {areas} fields: finance, psychology, science, history, architecture, philosophy and more. Each field is planned like a curriculum. Our test: someone who knows the field should not look at the catalog and ask “why is this missing?”
-
-The catalog keeps growing. [Browse the catalog](/en/catalog/).
+[Browse all courses](/en/catalog/) or [read our essays on learning](/en/blog/).
 
 ## Get in touch
 
-If you have a suggestion, a correction or a problem, write to [{email}](mailto:{email}). We read it.
+If you have a suggestion, a correction, or a question, write to [{email}](mailto:{email}).

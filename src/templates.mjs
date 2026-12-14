@@ -1,10 +1,9 @@
 // Sayfa şablonları. Her fonksiyon HTML metni döndürür; build.mjs bunları dist/ altına yazar.
 import cfg from './site.config.mjs';
 import { T, fill } from './i18n.mjs';
-import { DEMOS } from './demos.mjs';
 import { art } from './art.mjs';
 import { krokiList } from './lib/kroki.mjs';
-import { esc, cardLight, cardDark, markDark, num, date, clip } from './lib/util.mjs';
+import { esc, cardLight, cardDark, markDark, date, clip } from './lib/util.mjs';
 
 export const R = {
   home: { tr: '/', en: '/en/' },
@@ -19,23 +18,93 @@ export const R = {
   course: c => ({ tr: `/kurs/${c.slug.tr}/`, en: c.en ? `/en/course/${c.slug.en}/` : undefined }),
   post: (lang, slug) => (lang === 'tr' ? `/blog/${slug}/` : `/en/blog/${slug}/`),
 };
-const LIVE = !!cfg.appStoreUrl;
+
+/* ---------- onaylı seçki grupları (tüm kurslar data/catalog.json'dan çözülür) ---------- */
+export const COLLECTIONS = [
+  {
+    id: 'gormek',
+    title: { tr: 'Görmek ve algılamak', en: 'Seeing and perceiving' },
+    courses: ['film-dili', 'gunes-sistemi', 'algi', 'kemer-kubbe', 'yildizlar'],
+  },
+  {
+    id: 'gokyuzu',
+    title: { tr: 'Gökyüzüne bakmak', en: 'Looking at the sky' },
+    courses: ['yerkure', 'karadelik', 'evren', 'gunes-sistemi', 'kuvvet-hareket'],
+  },
+  {
+    id: 'sehir',
+    title: { tr: 'Şehri okumak', en: 'Reading the city' },
+    courses: ['plan-kesit-cephe', 'antik-mimari', 'mimar-sinan', 'modernizm-mimari', 'bina'],
+  },
+  {
+    id: 'karar',
+    title: { tr: 'Karar anı', en: 'Moments of decision' },
+    courses: ['firsat-maliyeti', 'yanilgi', 'ozgur-irade', 'bilincdisi', 'aliskanlik'],
+  },
+  {
+    id: 'ses',
+    title: { tr: 'Sesin peşinde', en: 'Following sound and story' },
+    courses: ['sinema-dogdu', 'dil-nedir', 'muzik-temelleri', 'edebiyat-nedir', 'sanat-tarihi'],
+  },
+];
+
+// Kapak fotoğraflarında konuyu koruyan odaklar (object-position)
+const COVER_POS = {
+  'film-dili': '50% 62%',
+  'gunes-sistemi': '50% 56%',
+  'algi': '50% 54%',
+  'kemer-kubbe': '50% 62%',
+  'yildizlar': '50% 54%',
+};
+
+// Kitap seçkisi alt çubuğunda ilk satırda öne çıkan gerçek alanlar (katalog kimlikleri)
+const FEATURED_AREAS = ['bilim', 'mimari', 'psikoloji', 'sanat', 'dusunce', 'tarih', 'para'];
+
 const abs = u => cfg.origin + u;
 const tone = c => `--c:${cardLight(c)};--cd:${cardDark(c)};--m:${c};--md:${markDark(c)}`;
 const arrow = '<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+const diagArrow = '<svg class="arr-diag" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6"/></svg>';
+const thinArrow = '<svg class="thin-arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg>';
+const appleSvg = '<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M17.4 1c.2 2.8-2.3 5.9-5.4 5.8C11.8 4.2 14.4 1.2 17.4 1M21.9 9.7c-4.2 2.5-3.9 8 .7 10-1.2 3.5-3.6 7.2-5.8 7.2-1.7 0-2.5-1.1-4.6-1.1s-3.2 1.1-4.7 1.1C5 26.9 1 20.8 1 15.2 1 10.5 4 7.3 7.6 7.3c1.8 0 3.4 1.2 4.6 1.2 1.1 0 3.4-1.4 5.1-1.3 2 .1 3.5.9 4.6 2.5"/></svg>';
+const playSvg = '<svg viewBox="0 0 26 28" aria-hidden="true"><path d="M2 2.2L15.2 14 2 25.8c-.4-.4-.6-1-.6-1.7V3.9c0-.7.2-1.3.6-1.7zM16.6 12.7L4.4 1.4l15 8.5-2.8 2.8zM18.1 14l2.9-2.8 3.6 2c1 .6 1 1.6 0 2.2l-3.6 2L18.1 14zM4.4 26.6l12.2-11.3 2.8 2.8-15 8.5z"/></svg>';
 
-/* ---------- parçalar ---------- */
+/* ---------- mağaza düğmeleri (App Store & Google Play ayrı) ---------- */
+function storeButtons(lang, variant = 'default') {
+  const s = T[lang].stores;
+  const stores = [
+    [s.appStore, appleSvg, cfg.appStoreUrl],
+    [s.playStore, playSvg, cfg.playStoreUrl],
+  ];
+  const compact = variant === 'header';
+  return `<div class="stores${compact ? ' stores--head' : ''}" role="group" aria-label="${esc(s.groupLabel)}">${stores.map(([name, icon, url]) => {
+    const label = compact ? `${icon}<span>${name}</span>` : `${icon}<span><small>${s.downloadPrefix}</small>${name}</span>`;
+    return url
+      ? `<a class="store-btn" href="${esc(url)}" rel="noopener">${label}</a>`
+      : `<button class="store-btn" type="button" data-store="${esc(name)}" data-soon="${esc(s.soon)}">${label}</button>`;
+  }).join('')}<output class="store-status" role="status" aria-live="polite"></output></div>`;
+}
+
+export function cta(lang) {
+  return storeButtons(lang, 'default');
+}
+
+/* ---------- genel sayfa iskeleti ---------- */
 export function layout(ctx, { lang, path, alt = {}, title, desc, body, og, type = 'website', jsonld = [], cls = '', scripts = [], noindex = false }) {
   const t = T[lang]; const A = ctx.assets;
   const other = alt[t.other] || R.home[t.other];
   desc = clip(desc);
-  const ogImg = abs(og || `/assets/og/default-${lang}.png`);
-  const ld = [{ '@context': 'https://schema.org', '@type': 'Organization', name: 'Kroki', url: cfg.origin, logo: abs('/assets/icons/icon-512.png'), email: cfg.contactEmail }, ...jsonld];
-  const nav = [[R.catalog[lang], t.nav.catalog], [R.blog[lang], t.nav.blog], [R.about[lang], t.nav.about]];
+  const ogImg = abs(og || `/assets/og/default-${lang}.jpg`);
+  const ld = [{ '@context': 'https://schema.org', '@type': 'Organization', name: 'kroki', url: cfg.origin, logo: abs('/assets/icons/icon-512.png'), email: cfg.contactEmail }, ...jsonld];
+  const nav = [
+    [R.catalog[lang], t.nav.courses],
+    [R.blog[lang], t.nav.blog],
+    [R.about[lang], t.nav.about],
+  ];
   const cur = u => (path.startsWith(u) && u !== R.home[lang] ? ' aria-current="page"' : '');
-  const ctaBtn = LIVE
-    ? `<a class="btn btn--sm" href="${cfg.appStoreUrl}" rel="noopener">${t.cta.downloadShort}</a>`
-    : `<a class="btn btn--sm" href="${path === R.home[lang] ? '' : R.home[lang]}#haber">${t.cta.notifyShort}</a>`;
+  const langToggle = lang === 'tr'
+    ? `<a class="lang-switch" href="${other}" hreflang="en" lang="en" aria-label="${t.otherLabel}"><b>TR</b><i>/</i><span>EN</span></a>`
+    : `<a class="lang-switch" href="${other}" hreflang="tr" lang="tr" aria-label="${t.otherLabel}"><span>TR</span><i>/</i><b>EN</b></a>`;
+
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -48,7 +117,7 @@ ${noindex ? '' : Object.entries({ [lang]: path, ...alt }).map(([l, u]) => `<link
 ${noindex ? '' : `<link rel="alternate" hreflang="x-default" href="${abs(lang === 'en' ? path : alt.en || path)}">`}
 <meta name="theme-color" content="#EEEEE8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141518" media="(prefers-color-scheme: dark)">
-<meta property="og:site_name" content="Kroki">
+<meta property="og:site_name" content="kroki">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -60,7 +129,7 @@ ${noindex ? '' : `<link rel="alternate" hreflang="x-default" href="${abs(lang ==
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/icons/icon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
-<link rel="alternate" type="application/rss+xml" title="Kroki · ${t.nav.blog}" href="${R.blog[lang]}rss.xml">
+<link rel="alternate" type="application/rss+xml" title="kroki · ${t.nav.blog}" href="${R.blog[lang]}rss.xml">
 <link rel="preload" href="${A.fontDisplay}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${A.fontText}" as="font" type="font/woff2" crossorigin>
 <script>(function(){try{var t=localStorage.getItem('kroki-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')})()</script>
@@ -69,17 +138,19 @@ ${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/<
 </head>
 <body class="${cls}">
 <a class="skip" href="#icerik">${t.nav.skip}</a>
-<div class="langbar" data-langbar hidden><p><span lang="${t.other}">${t.langBar.text}</span> <a href="${other}" lang="${t.other}" hreflang="${t.other}" data-lang-go>${t.langBar.go}</a></p><button type="button" data-lang-stay>${t.langBar.stay}</button></div>
 <header class="site-head">
-<div class="wrap head-row">
-<a class="logo" href="${R.home[lang]}" aria-label="Kroki">${ctx.logo}</a>
+<div class="wrap head-inner">
+<div class="head-row">
+<a class="logo" href="${R.home[lang]}" aria-label="kroki">${ctx.logo}</a>
 <nav class="nav" id="nav" aria-label="${t.nav.menu}">
 ${nav.map(([u, l]) => `<a href="${u}"${cur(u)}>${l}</a>`).join('')}
+<div class="nav-stores">${storeButtons(lang, 'header')}</div>
 </nav>
 <div class="head-end">
-<a class="lang" href="${other}" hreflang="${t.other}" lang="${t.other}" title="${t.otherLabel}" data-lang-switch="${t.other}"><b>${t.thisShort}</b><span>${t.otherShort}</span></a>
-${ctaBtn}
+${langToggle}
+<div class="head-stores">${storeButtons(lang, 'header')}</div>
 <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" data-menu><span class="vh">${t.nav.menu}</span><i></i><i></i></button>
+</div>
 </div>
 </div>
 </header>
@@ -88,9 +159,9 @@ ${body}
 </main>
 <footer class="site-foot">
 <div class="wrap foot-grid">
-<div class="foot-brand"><p>${t.footer.line}</p><p><a href="mailto:${cfg.contactEmail}">${cfg.contactEmail}</a></p></div>
-<nav aria-label="${t.footer.explore}"><h2>${t.footer.explore}</h2><a href="${R.catalog[lang]}">${t.nav.catalog}</a><a href="${R.blog[lang]}">${t.nav.blog}</a><a href="${R.home[lang]}#dene">${t.home.demoEyebrow}</a></nav>
-<nav aria-label="${t.footer.company}"><h2>${t.footer.company}</h2><a href="${R.about[lang]}">${t.nav.about}</a><a href="${R.support[lang]}">${t.nav.support}</a><a href="${other}" hreflang="${t.other}" lang="${t.other}" data-lang-switch="${t.other}">${t.otherLabel}</a></nav>
+<div class="foot-brand"><a class="logo logo--foot" href="${R.home[lang]}" aria-label="kroki">${ctx.logo}</a><p>${t.footer.line}</p><p><a href="mailto:${cfg.contactEmail}">${cfg.contactEmail}</a></p></div>
+<nav aria-label="${t.footer.explore}"><h2>${t.footer.explore}</h2><a href="${R.catalog[lang]}">${t.nav.courses}</a><a href="${R.blog[lang]}">${t.nav.blog}</a><a href="${R.home[lang]}#secki">${t.home.booksEyebrow}</a></nav>
+<nav aria-label="${t.footer.company}"><h2>${t.footer.company}</h2><a href="${R.about[lang]}">${t.nav.about}</a><a href="${R.support[lang]}">${t.nav.support}</a><a href="${other}" hreflang="${t.other}" lang="${t.other}">${t.otherLabel}</a></nav>
 <nav aria-label="${t.footer.legal}"><h2>${t.footer.legal}</h2><a href="${R.privacy[lang]}">${t.footer.privacy}</a><a href="${R.terms[lang]}">${t.footer.terms}</a><a href="${R.kvkk[lang]}">${t.footer.kvkk}</a></nav>
 </div>
 <div class="wrap foot-end"><p>${fill(t.footer.rights, { year: ctx.year })}</p>
@@ -102,138 +173,298 @@ ${scripts.map(s => `<script src="${s}" defer></script>`).join('\n')}
 </html>`;
 }
 
-const station = (n, label) => `<p class="station reveal"><span class="station-n">${String(n).padStart(2, '0')}</span><svg viewBox="0 0 64 8" aria-hidden="true"><path class="draw" pathLength="1" d="M2,4 H62"/></svg><span>${label}</span></p>`;
-
-/** "Çıkınca haber ver" formu ya da mağaza düğmesi */
-let ctaSeq = 0; // sayfadaki birden çok form için sıra numarası (derleme her seferinde aynı çıktıyı verir)
-export function cta(lang, { id = '', compact = false } = {}) {
-  const t = T[lang].cta;
-  if (LIVE) return `<div class="cta-live"${id ? ` id="${id}"` : ''}><a class="btn btn--lg" href="${cfg.appStoreUrl}" rel="noopener">${t.download}</a></div>`;
-  const uid = id || 'n' + (++ctaSeq);
-  return `<form class="notify${compact ? ' notify--compact' : ''}"${id ? ` id="${id}"` : ''} action="${cfg.notifyEndpoint}" method="post" data-notify data-lang="${lang}" novalidate>
-<div class="notify-row"><label class="vh" for="e-${uid}">${t.emailLabel}</label>
-<input id="e-${uid}" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="${t.emailPlaceholder}" required>
-<input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="lang" value="${lang}">
-<button class="btn" type="submit">${t.submit}</button></div>
-<p class="notify-note" data-note>${t.note}</p>
-<p class="notify-msg" role="status" aria-live="polite" data-msg data-ok="${esc(t.ok)}" data-invalid="${esc(t.invalid)}" data-fail="${esc(t.fail)}" data-mail="${cfg.contactEmail}"></p>
-</form>`;
-}
-
 const courseCard = (ctx, lang, c, cat) => {
-  const d = c[lang]; const t = T[lang];
+  const d = c[lang];
   const q = d.question !== d.title ? d.question : d.title;
   return `<a class="ccard" href="${R.course(c)[lang]}" style="${tone((cat || ctx.catById[c.categories[0]]).color)}" data-q="${esc((d.title + ' ' + d.question).toLocaleLowerCase(lang))}">
-<h3>${esc(q)}</h3><p><span>${esc(d.title)}</span><span class="tnum">${fill(t.minutesShort, { m: d.minutes })}</span></p></a>`;
+<h3>${esc(q)}</h3><p><span>${esc(d.title)}</span></p></a>`;
 };
 
-/* ---------- canlı ders ---------- */
-function lessonScreen(lang, s, demo) {
-  const t = T[lang].demo;
-  const head = (s.eyebrow ? `<p class="eyebrow">${esc(s.eyebrow)}</p>` : '') + (s.headline ? `<h3 class="ls-h">${esc(s.headline)}</h3>` : '');
-  const body = (s.body || []).map(x => `<p>${esc(x)}</p>`).join('');
-  if (s.type === 'hook') return `<section class="ls" data-type="hook">${head}<div class="ls-art">${art.room()}</div>${body}</section>`;
-  if (s.type === 'build') return `<section class="ls" data-type="build" data-beats="${s.beats.length}">${head}
-<div class="ls-art ls-art--bleed bs">${art.blindspot()}</div>
-<ol class="beats">${s.beats.map((b, i) => `<li${i ? '' : ' class="is-on"'}><span class="beat-n">${i + 1}</span><p>${esc(b)}</p></li>`).join('')}</ol>
-<details class="hint"><summary>${t.hint}</summary><p>${esc(s.hint)}</p></details></section>`;
-  if (s.type === 'mc') return `<section class="ls" data-type="mc" data-need="${esc(t.pickFirst)}"><h3 class="ls-q">${esc(s.q)}</h3>
-<div class="opts" role="group" aria-label="${esc(s.q)}">${s.options.map((o, i) => `<button type="button" class="opt" data-i="${i}"${o.ok ? ' data-ok' : ''}><span>${esc(o.t)}</span><i class="opt-mark" aria-hidden="true"></i></button>`).join('')}</div>
-<div class="fb" role="status" aria-live="polite">${s.options.map((o, i) => `<p data-i="${i}" hidden><b>${o.ok ? t.right : t.wrong}.</b> ${esc(o.ok ? o.fb.replace(/^(Doğru|Right)\.\s*/, '') : o.fb)}</p>`).join('')}</div></section>`;
-  if (s.type === 'story') return `<section class="ls" data-type="story">${head}<div class="ls-art">${art.eye()}</div>
-<ol class="parts">${s.labels.map(l => `<li>${esc(l)}</li>`).join('')}</ol>${body}</section>`;
-  if (s.type === 'slider') return `<section class="ls" data-type="slider" data-target="${s.target}" data-need="${esc(t.slideFirst)}">${head}
-<p class="ls-task">${esc(s.q)}</p><div class="ls-art">${art.bars(s.bars)}</div>
-<div class="slider"><label for="sl-${demo.id}">${esc(s.varLabel)} <output class="tnum" data-in>${s.start}</output></label>
-<input id="sl-${demo.id}" type="range" min="${s.min}" max="${s.max}" step="1" value="${s.start}">
-<p class="slider-out"><span>${esc(s.outLabel)}</span><b class="tnum" data-out>1,04</b></p></div>
-<p class="hit" role="status" aria-live="polite" hidden>${esc(s.hit)}</p></section>`;
-  return '';
-}
-function lesson(ctx, lang) {
-  const t = T[lang]; const demos = DEMOS[lang];
-  return `<div class="lesson" data-lesson data-step="${esc(t.demo.step)}">
-<div class="lesson-tabs" role="tablist" aria-label="${t.home.demoTabs}">${demos.map((d, i) => `<button type="button" role="tab" id="tab-${d.id}" aria-controls="demo-${d.id}" aria-selected="${!i}"${i ? ' tabindex="-1"' : ''}>${esc(d.tab)}</button>`).join('')}</div>
-<div class="lesson-card">
-${demos.map((d, i) => {
-    const c = ctx.courseById[d.course]; const n = d.screens.length + 1;
-    const end = `<section class="ls ls-end" data-type="end"><p class="eyebrow">${esc(c[lang].title)}</p><h3 class="ls-h">${t.demo.endTitle}</h3>
-<p>${fill(t.demo.endBody, { course: esc(c[lang].title), chapter: d.chapter, n: c[lang].chapters.length })}</p>
-<div class="ls-end-actions"><a class="btn" href="${R.course(c)[lang]}">${t.demo.course}</a><button type="button" class="btn btn--secondary" data-other>${t.demo.other}</button><button type="button" class="btn btn--text" data-again>${t.demo.again}</button></div></section>`;
-    return `<article class="demo" id="demo-${d.id}" role="tabpanel" aria-labelledby="tab-${d.id}"${i ? ' hidden' : ''}>
-<header class="demo-top"><p class="eyebrow">${esc(d.eyebrow)}</p><div class="demo-prog" aria-hidden="true">${'<i></i>'.repeat(n)}</div><p class="vh" data-pos aria-live="polite"></p></header>
-<div class="demo-body">${d.screens.map(s => lessonScreen(lang, s, d)).join('\n')}${end}</div>
-<footer class="demo-foot"><button type="button" class="btn btn--text demo-back" data-back>${t.demo.back}</button><p class="nudge" data-nudge role="status" aria-live="polite"></p><button type="button" class="btn demo-next" data-next>${t.demo.next}</button></footer>
-</article>`;
-  }).join('\n')}
-</div></div>`;
+/* ---------- ana sayfa · 01 İlk bakış + 02 Kitaplar ---------- */
+function moonOrbitDiagram(lang) {
+  const earth = lang === 'tr' ? 'Dünya' : 'Earth';
+  const moon = lang === 'tr' ? 'Ay' : 'Moon';
+  return `<svg class="orbit-svg" viewBox="0 0 220 120" role="img" aria-label="${lang === 'tr' ? 'Ayın eşzamanlı dönüş yörüngesi' : 'Tidal locking orbit of the Moon'}">
+    <circle class="orbit-path" cx="110" cy="60" r="44"/>
+    <circle class="orbit-earth" cx="110" cy="60" r="17"/>
+    <text class="orbit-lbl" x="110" y="63.5" text-anchor="middle">${earth}</text>
+    <g class="orbit-static">
+      <g transform="translate(154 60)"><circle class="orbit-m" r="6"/><line class="orbit-face" x1="0" y1="0" x2="-6" y2="0"/><circle class="orbit-dot" cx="-5" cy="0" r="2"/></g>
+      <g transform="translate(110 16)"><circle class="orbit-m" r="6"/><line class="orbit-face" x1="0" y1="0" x2="0" y2="6"/><circle class="orbit-dot" cx="0" cy="5" r="2"/></g>
+      <g transform="translate(66 60)"><circle class="orbit-m" r="6"/><line class="orbit-face" x1="0" y1="0" x2="6" y2="0"/><circle class="orbit-dot" cx="5" cy="0" r="2"/></g>
+      <g transform="translate(110 104)"><circle class="orbit-m" r="6"/><line class="orbit-face" x1="0" y1="0" x2="0" y2="-6"/><circle class="orbit-dot" cx="0" cy="-5" r="2"/></g>
+    </g>
+    <g class="orbit-live">
+      <g class="orbit-spinner">
+        <line class="orbit-ray" x1="110" y1="60" x2="154" y2="60"/>
+        <g transform="translate(154 60)">
+          <circle class="orbit-m" r="7.5"/>
+          <circle class="orbit-dot" cx="-5.5" cy="0" r="2.6"/>
+        </g>
+      </g>
+    </g>
+    <text class="orbit-lbl orbit-lbl--m" x="184" y="64">${moon}</text>
+  </svg>`;
 }
 
-/* ---------- ana sayfa ---------- */
+function bookItem(ctx, lang, courseId, slotIndex) {
+  const c = ctx.courseById[courseId];
+  const title = c[lang].title;
+  const href = R.course(c)[lang];
+  const pos = COVER_POS[courseId] || '50% 54%';
+  return `<a class="book" data-slot="${slotIndex}" data-course="${courseId}" href="${href}">
+    <span class="book-body">
+      <img class="book-art" src="/assets/photos/books/${courseId}.webp" width="600" height="600" alt="" style="object-position:${pos}" loading="lazy">
+      <span class="book-shade" aria-hidden="true"></span>
+      <span class="book-linen" aria-hidden="true"></span>
+      <span class="book-spine" aria-hidden="true"></span>
+      <span class="book-sheen" aria-hidden="true"></span>
+      <span class="book-title">${esc(title)}</span>
+      <span class="book-mark" aria-hidden="true">${ctx.logo}</span>
+    </span>
+    <span class="book-pages" aria-hidden="true"></span>
+  </a>`;
+}
+
 export function home(ctx, lang) {
-  const t = T[lang]; const h = t.home; const v = ctx.vars(lang);
-  const whyArt = [art.whyDraw, art.whyTime, art.whyTouch, art.whySource];
-  const areas = ctx.cat.areas;
+  const tr = lang === 'tr';
+  const t = T[lang];
+  const h = t.home;
+  const v = ctx.vars(lang);
+
+  const hotspots = [
+    {
+      id: 'arch',
+      num: '01',
+      field: tr ? 'Mimari' : 'Architecture',
+      q: tr ? 'Bu kemer nasıl ayakta duruyor?' : 'What holds this arch up?',
+      answer: tr
+        ? 'Taşlar birbirini sıkıştırır. Kemer, yükü iki yandaki ayaklara aktarır.'
+        : 'Each stone presses against the next. The arch carries the load down into the piers on both sides.',
+      courseId: 'kemer-kubbe',
+      x: 620,
+      y: 210,
+      line: 'M 338 156 H 492 L 620 210',
+      side: 'left-top',
+    },
+    {
+      id: 'moon',
+      num: '02',
+      field: tr ? 'Astronomi' : 'Astronomy',
+      q: tr ? 'Ay’ın neden hep aynı yüzünü görüyoruz?' : 'Why do we always see the same side of the Moon?',
+      answer: tr
+        ? 'Ay, kendi ekseninde bir tur attığı sürede Dünya’nın çevresinde de bir tur atar.'
+        : 'The Moon spins once on its axis in the same time it takes to orbit Earth once.',
+      courseId: 'gunes-sistemi',
+      x: 935,
+      y: 435,
+      line: 'M 1424 388 H 1044 L 935 435',
+      side: 'right-mid',
+    },
+    {
+      id: 'cinema',
+      num: '03',
+      field: tr ? 'Sinema' : 'Cinema',
+      q: tr ? 'Gözün ilk nereye takıldı?' : 'What caught your eye first?',
+      answer: tr
+        ? 'Kişiyi kadrajın dışında bırakınca manzara sana nasıl görünüyor?'
+        : 'Leave the figure out of the frame—how does the landscape feel now?',
+      courseId: 'film-dili',
+      x: 870,
+      y: 703,
+      line: 'M 326 703 H 870',
+      side: 'left-bot',
+    },
+  ];
+
+  // Seçki verisi (yalnızca halka açık başlık, adres ve kapak yolu)
+  const collectionsPayload = COLLECTIONS.map(col => ({
+    id: col.id,
+    title: col.title[lang],
+    books: col.courses.map(id => {
+      const c = ctx.courseById[id];
+      return {
+        id,
+        title: c[lang].title,
+        href: R.course(c)[lang],
+        img: `/assets/photos/books/${id}.webp`,
+        pos: COVER_POS[id] || '50% 54%',
+      };
+    }),
+  }));
+
+  const firstCol = COLLECTIONS[0];
+  const pad2 = n => String(n).padStart(2, '0');
+  const featuredAreas = FEATURED_AREAS.map(id => ctx.areaById[id]).filter(Boolean);
+  const storyPhotos = ['bellek', 'ozgur-irade', 'yanilgi'];
+
   const body = `
-<section class="hero">
-<div class="wrap hero-grid">
-<div class="hero-copy">
-<p class="pill reveal">${LIVE ? t.cta.live : t.cta.soon}</p>
-<h1 class="hero-h reveal">${h.h1a} <span class="k-mark">${h.h1mark}<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path class="draw" pathLength="1" d="M2,7 Q14,1 26,7 T50,7 T74,7 T98,7 T122,7 T146,7 T170,7 T198,7"/></svg></span>${h.h1b.startsWith('.') ? '' : ' '}${h.h1b}</h1>
-<p class="hero-lead reveal">${fill(h.lead, v)}</p>
-<div class="hero-cta reveal">${cta(lang, { id: 'haber-ust' })}<a class="more" href="#dene">${h.tryLink}${arrow}</a></div>
-<dl class="stats reveal">${h.stats.map(([n, l]) => `<div><dt>${l}</dt><dd class="tnum">${fill(n, v)}</dd></div>`).join('')}</dl>
-</div>
-<div class="hero-demo reveal" id="dene"><p class="eyebrow hero-demo-eyebrow">${h.demoEyebrow}</p>${lesson(ctx, lang)}</div>
-</div>
+<section class="hero-portal" id="ilk-bakis" aria-labelledby="hero-h1">
+  <div class="wrap hero-head">
+    <h1 id="hero-h1">${esc(h.h1)}</h1>
+    <p class="hero-sub">${esc(fill(h.sub, v))}</p>
+  </div>
+  <div class="portal-wrap">
+    <div class="portal-stage" data-portal role="region" aria-label="${esc(h.sceneLabel)}">
+      <div class="portal-canvas">
+        <img class="portal-img" src="/assets/photos/portal.webp" width="1774" height="887" alt="" fetchpriority="high" decoding="async">
+        <svg class="portal-svg" viewBox="0 0 1774 887" aria-hidden="true">
+          <defs>
+            <marker id="arch-arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="#F2C230" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+          <!-- Statik lider çizgileri (metinle asla kesişmez) -->
+          <g class="leader-group">
+            ${hotspots.map(s => `<g class="leader" data-leader="${s.id}">
+              <path class="leader-halo" d="${s.line}"/>
+              <path class="leader-line" d="${s.line}"/>
+            </g>`).join('')}
+          </g>
+          <!-- 01 Mimari: kilit taşından iki yandaki ayaklara yük akışı -->
+          <g class="diag-layer diag-arch" data-diag="arch" aria-hidden="true">
+            <polygon class="keystone-hl" points="866,89 908,89 901,148 873,148"/>
+            <path class="force-halo" d="M 870 116 A 330 330 0 0 0 562 426"/>
+            <path class="force-halo" d="M 904 116 A 330 330 0 0 1 1212 426"/>
+            <path class="force-arrow" d="M 870 116 A 330 330 0 0 0 562 426" marker-end="url(#arch-arr)"/>
+            <path class="force-arrow" d="M 904 116 A 330 330 0 0 1 1212 426" marker-end="url(#arch-arr)"/>
+            <path class="force-pier" d="M 556 446 V 556" marker-end="url(#arch-arr)"/>
+            <path class="force-pier" d="M 1218 446 V 556" marker-end="url(#arch-arr)"/>
+          </g>
+          <!-- 02 Astronomi: Ay üzerinde eşzamanlı dönüş işareti -->
+          <g class="diag-layer diag-moon" data-diag="moon" aria-hidden="true">
+            <circle class="moon-ring" cx="905" cy="408" r="108"/>
+            <line class="moon-axis" x1="905" y1="286" x2="905" y2="530"/>
+            <circle class="moon-lock-dot" cx="905" cy="408" r="6"/>
+          </g>
+          <!-- 03 Sinema: kişi ve Ay etrafında iki kadraj karşılaştırması -->
+          <g class="diag-layer diag-cinema" data-diag="cinema" data-frame="with" aria-hidden="true">
+            <g class="frame-with">
+              <rect class="crop-rect crop-rect--halo" x="652" y="256" width="468" height="494" rx="4"/>
+              <rect class="crop-rect" x="652" y="256" width="468" height="494" rx="4"/>
+              <path class="crop-corners" d="M652 284 V256 H680 M1092 256 H1120 V284 M652 722 V750 H680 M1092 750 H1120 V722"/>
+            </g>
+            <g class="frame-without">
+              <path class="crop-dim" fill-rule="evenodd" d="M 652 256 H 1120 V 750 H 652 Z M 676 286 H 1096 V 592 H 676 Z"/>
+              <rect class="crop-rect crop-rect--halo" x="676" y="286" width="420" height="306" rx="4"/>
+              <rect class="crop-rect" x="676" y="286" width="420" height="306" rx="4"/>
+              <path class="crop-corners" d="M676 314 V286 H704 M1068 286 H1096 V314 M676 564 V592 H704 M1068 592 H1096 V564"/>
+            </g>
+          </g>
+        </svg>
+        <!-- İşaret noktaları (+ düğmeleri, sorularla ortak etkileşimli) -->
+        ${hotspots.map(s => `<button type="button" class="p-node p-node--${s.id}" data-spot="${s.id}" style="left:${(s.x / 1774 * 100).toFixed(3)}%;top:${(s.y / 887 * 100).toFixed(3)}%" aria-expanded="false" aria-controls="panel-${s.id}" aria-label="${esc(`${s.num} ${s.field}: ${s.q}`)}"><span class="p-plus" aria-hidden="true"></span></button>`).join('')}
+      </div>
+
+      <!-- Üç soru bloğu: masaüstünde sahnenin yanlarında, mobilde görselin altında numaralı satırlar -->
+      <div class="portal-qs">
+        ${hotspots.map(s => {
+          const c = ctx.courseById[s.courseId];
+          const cTitle = c[lang].title;
+          const cHref = R.course(c)[lang];
+          return `<div class="p-item p-item--${s.side}" data-spot-item="${s.id}">
+            <button type="button" class="p-trigger" data-spot="${s.id}" aria-expanded="false" aria-controls="panel-${s.id}">
+              <span class="p-meta" lang="${lang}"><span class="p-num">${s.num}</span><span class="p-field">${esc(s.field)}</span></span>
+              <span class="p-q">${esc(s.q)}</span>
+              <span class="p-m-plus" aria-hidden="true"></span>
+            </button>
+            <div class="p-panel" id="panel-${s.id}" data-panel="${s.id}" hidden>
+              <button type="button" class="p-close" data-spot-close aria-label="${esc(h.closeQuestion)}">×</button>
+              ${s.id === 'moon' ? `<div class="p-diagram">${moonOrbitDiagram(lang)}</div>` : ''}
+              ${s.id === 'cinema' ? `<div class="p-frame-toggle" role="group" aria-label="${esc(s.field)}">
+                <button type="button" data-frame-set="with" aria-pressed="true">${esc(h.frameWith)}</button>
+                <button type="button" data-frame-set="without" aria-pressed="false">${esc(h.frameWithout)}</button>
+              </div>` : ''}
+              <p class="p-ans">${esc(s.answer)}</p>
+              <a class="p-course" href="${cHref}"><span>${esc(cTitle)}</span>${arrow}</a>
+            </div>
+          </div>`;
+        }).join('\n')}
+      </div>
+    </div>
+    <div class="wrap hero-mobile-stores">${storeButtons(lang, 'default')}</div>
+  </div>
 </section>
 
-<section class="sec" id="kutuphane">
-<div class="wrap">
-${station(1, h.libEyebrow)}
-<div class="sec-head"><h2 class="reveal">${fill(h.libH2, v)}</h2><p class="lead reveal">${h.libLead}</p></div>
-<div class="atlas reveal" data-atlas>
-<div class="atlas-tabs" role="tablist" aria-label="${h.libPick}">${areas.map((a, i) => `<button type="button" role="tab" id="at-${a.id}" aria-controls="ap-${a.id}" aria-selected="${!i}"${i ? ' tabindex="-1"' : ''} style="${tone(a.pair.ground)}"><span>${esc(a.name[lang])}</span><b class="tnum">${ctx.byArea[a.id].length}</b></button>`).join('')}</div>
-<div class="atlas-panels">${areas.map((a, i) => {
-    const list = ctx.byArea[a.id]; const cats = ctx.cat.categories.filter(c => c.area === a.id);
-    return `<div class="atlas-panel" id="ap-${a.id}" role="tabpanel" aria-labelledby="at-${a.id}"${i ? ' hidden' : ''}>
-<p class="atlas-meta"><span class="swatch" style="--g:${a.pair.ground};--p:${a.pair.partner}" aria-hidden="true"></span>${cats.slice(0, 6).map(c => esc(c.name[lang])).join(' · ')}${cats.length > 6 ? ' …' : ''}</p>
-<div class="cgrid">${list.slice(0, 6).map(c => courseCard(ctx, lang, c)).join('')}</div>
-<a class="more" href="${R.area(a)[lang]}">${h.libArea}${arrow}</a></div>`;
-  }).join('')}</div>
-</div>
-<p class="sec-more reveal"><a class="btn btn--secondary" href="${R.catalog[lang]}">${h.libAll}</a></p>
-</div>
+<section class="books-sec" id="secki" aria-labelledby="books-h2">
+  <div class="wrap books-head">
+    <div class="books-titles">
+      <p class="books-eyebrow" lang="${lang}">${esc(h.booksEyebrow)}</p>
+      <h2 id="books-h2" data-col-title>${esc(firstCol.title[lang])}</h2>
+    </div>
+    <div class="books-ctrl">
+      <span class="books-counter tnum" data-col-counter aria-live="polite">${pad2(1)} / ${pad2(COLLECTIONS.length)}</span>
+      <div class="books-arrows">
+        <button type="button" class="circle-btn" data-col-prev aria-label="${esc(h.booksPrev)}">${thinArrow}</button>
+        <button type="button" class="circle-btn circle-btn--next" data-col-next aria-label="${esc(h.booksNext)}">${thinArrow}</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap books-stage-wrap">
+    <div class="books-fan" data-books-fan>
+      ${firstCol.courses.map((id, idx) => bookItem(ctx, lang, id, idx)).join('\n')}
+    </div>
+  </div>
+
+  <div class="wrap books-all-wrap">
+    <a class="books-all" href="${R.catalog[lang]}"><span>${esc(h.booksAll)}</span>${diagArrow}</a>
+  </div>
+
+  <div class="wrap fields-bar-wrap">
+    <div class="fields-bar">
+      <a class="fields-count" href="${R.catalog[lang]}">${esc(fill(h.fieldsCount, v))}</a>
+      <nav class="fields-inline" aria-label="${esc(t.catalog.areaAll)}">
+        ${featuredAreas.map(a => `<a href="${R.area(a)[lang]}">${esc(a.name[lang])}</a>`).join('')}
+      </nav>
+      <button type="button" class="fields-more" data-fields-toggle aria-expanded="false" aria-controls="all-fields-drawer" aria-label="${esc(h.fieldsExpand)}" data-label-open="${esc(h.fieldsExpand)}" data-label-close="${esc(h.fieldsCollapse)}"><span aria-hidden="true">+</span></button>
+    </div>
+    <div class="fields-drawer" id="all-fields-drawer" hidden>
+      <div class="fields-drawer-grid">
+        ${ctx.cat.areas.map(a => `<a href="${R.area(a)[lang]}">${esc(a.name[lang])}${arrow}</a>`).join('')}
+      </div>
+    </div>
+  </div>
+  <script type="application/json" id="collections-data">${JSON.stringify(collectionsPayload).replace(/</g, '\\u003c')}</script>
 </section>
 
-<section class="sec" id="yaklasim">
-<div class="wrap">
-${station(2, h.whyEyebrow)}
-<div class="sec-head"><h2 class="reveal">${h.whyH2}</h2><p class="lead reveal">${h.whyLead}</p></div>
-<div class="why">${h.why.map(([q, a], i) => `<article class="why-item reveal" style="--d:${i}">${whyArt[i]()}<h3>${q}</h3><p>${fill(a, v)}</p></article>`).join('')}</div>
-</div>
+<section class="wrap journal" id="yazilar">
+  <div class="journal-head">
+    <h2>${esc(h.journalTitle)}</h2>
+    <a class="more" href="${R.blog[lang]}">${esc(h.journalAll)}${arrow}</a>
+  </div>
+  <div class="journal-list">
+    ${ctx.posts[lang].slice(0, 3).map((p, i) => `<a class="story" href="${R.post(lang, p.slug)}"><img src="/assets/photos/${p.photo || storyPhotos[i % storyPhotos.length]}.webp" width="120" height="120" alt="" loading="lazy"><h3>${esc(p.title)}</h3>${arrow}</a>`).join('')}
+  </div>
 </section>
 
-<section class="sec" id="yazilar">
-<div class="wrap">
-${station(3, h.blogEyebrow)}
-<div class="sec-head sec-head--row"><h2 class="reveal">${h.blogH2}</h2><a class="more reveal" href="${R.blog[lang]}">${h.blogAll}${arrow}</a></div>
-<div class="posts">${ctx.posts[lang].slice(0, 4).map(p => postCard(lang, p)).join('')}</div>
-</div>
-</section>
 ${endBand(lang)}`;
-  return layout(ctx, { lang, path: R.home[lang], alt: { [t.other]: R.home[t.other] }, title: h.title, desc: fill(t.metaDesc, v), body, cls: 'page-home', scripts: [ctx.assets.lessonJs],
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Kroki', url: abs(R.home[lang]), inLanguage: lang },
-      { '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Kroki', operatingSystem: 'iOS', applicationCategory: 'EducationalApplication', inLanguage: ['tr', 'en'], description: fill(t.metaDesc, v), ...(LIVE ? { installUrl: cfg.appStoreUrl } : {}) }] });
+
+  return layout(ctx, {
+    lang,
+    path: R.home[lang],
+    alt: { [t.other]: R.home[t.other] },
+    title: h.title,
+    desc: fill(t.metaDesc, v),
+    body,
+    cls: 'page-home',
+    jsonld: [
+      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'kroki', url: abs(R.home[lang]), inLanguage: lang },
+      { '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'kroki - learn wisely', operatingSystem: 'iOS', applicationCategory: 'EducationalApplication', inLanguage: ['tr', 'en'], ...(cfg.appStoreUrl ? { installUrl: cfg.appStoreUrl } : {}) },
+    ],
+  });
 }
 
-const endBand = (lang, h2, lead) => { const h = T[lang].home; return `
-<section class="band" id="haber">
-<div class="wrap band-in"><div class="band-k" aria-hidden="true"><svg viewBox="21.75 13.75 61.5 75"><g fill="none" stroke="currentColor" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"><path class="draw" pathLength="1" d="M28.5 20.5 V82"/><path class="draw d2" pathLength="1" d="M30 70 C39 46 78 41 74 57.5 C70.5 70 50 71 40.5 66.5 C54 72.5 66 78.5 76.5 82"/></g></svg></div>
-<div><h2 class="reveal">${h2 || h.endH2}</h2><p class="lead reveal">${lead || (LIVE ? h.endLeadLive : h.endLead)}</p>${cta(lang, { id: 'haber-alt' })}</div></div>
-</section>`; };
+function endBand(lang) {
+  const tr = lang === 'tr';
+  return `<section class="download" id="indir"><div class="wrap">
+  <h2>${tr ? 'kroki’yi indir' : 'Get kroki'}</h2>
+  <p>${tr ? 'Tüm kurslar Türkçe ve İngilizce, reklamsız.' : 'All courses in English and Turkish, without ads.'}</p>
+  ${cta(lang)}
+  <small>${tr ? 'Kurslar abonelikle açılır. Uygun kullanıcılar için yıllık planda 7 gün ücretsiz deneme vardır; aylık plan denemesiz başlar.' : 'Courses require a subscription. Eligible yearly subscribers start with a 7-day free trial; the monthly plan begins immediately without a trial.'} <a href="${R.terms[lang]}">${T[lang].footer.terms}</a></small></div></section>`;
+}
 
-const postCard = (lang, p) => `<a class="post-card reveal" href="${R.post(lang, p.slug)}"><div class="post-fig" aria-hidden="true">${p.thumb || ''}</div><div class="post-card-txt"><p class="eyebrow">${date(p.date, lang)} · ${fill(T[lang].blog.read, { m: p.minutes })}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
+const postCard = (lang, p) => `<a class="post-card reveal" href="${R.post(lang, p.slug)}"><div class="post-fig" aria-hidden="true">${p.photo ? `<img src="/assets/photos/${p.photo}.webp" width="480" height="480" alt="" loading="lazy">` : p.thumb || ''}</div><div class="post-card-txt"><p class="eyebrow">${date(p.date, lang)} · ${fill(T[lang].blog.read, { m: p.minutes })}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
 
 /* ---------- katalog ---------- */
 const crumbs = (lang, items) => `<nav class="crumbs" aria-label="${lang === 'tr' ? 'Sayfa yolu' : 'Breadcrumb'}"><ol>${items.map(([u, l], i) => `<li>${u && i < items.length - 1 ? `<a href="${u}">${esc(l)}</a>` : `<span aria-current="page">${esc(l)}</span>`}</li>`).join('')}</ol></nav>`;
@@ -249,17 +480,17 @@ export function catalog(ctx, lang) {
 <section class="wrap" data-results hidden><div class="cgrid" data-results-grid></div><p class="none" data-none hidden>${k.none}</p></section>
 <section class="wrap areas" data-areas>
 ${ctx.cat.areas.map(a => {
-    const list = ctx.byArea[a.id]; const cats = ctx.cat.categories.filter(c => c.area === a.id);
+    const list = ctx.byArea[a.id];
     return `<a class="area-tile reveal" href="${R.area(a)[lang]}" style="${tone(a.pair.ground)}">
 <span class="swatch" style="--g:${a.pair.ground};--p:${a.pair.partner}" aria-hidden="true"></span>
-<h2>${esc(a.name[lang])}</h2><p class="area-count tnum">${list.length} ${k.courses} · ${cats.length} ${k.topics}</p>
+<h2>${esc(a.name[lang])}</h2>
 <ul>${list.slice(0, 3).map(c => `<li>${esc(c[lang].question)}</li>`).join('')}</ul></a>`;
   }).join('\n')}
 </section>
 <div hidden data-index>${ctx.cat.courses.filter(c => c[lang]).map(c => courseCard(ctx, lang, c)).join('')}</div>
 ${endBand(lang)}`;
-  const items = [[R.home[lang], 'Kroki'], [null, k.breadcrumb]];
-  return layout(ctx, { lang, path: R.catalog[lang], alt: { [t.other]: R.catalog[t.other] }, title: fill(k.title, v) + ' · Kroki', desc: fill(k.desc, v), body, cls: 'page-catalog', scripts: [ctx.assets.catalogJs],
+  const items = [[R.home[lang], 'kroki'], [null, k.breadcrumb]];
+  return layout(ctx, { lang, path: R.catalog[lang], alt: { [t.other]: R.catalog[t.other] }, title: fill(k.title, v) + ' · kroki', desc: fill(k.desc, v), body, cls: 'page-catalog', scripts: [ctx.assets.catalogJs],
     jsonld: [crumbLd(items)] });
 }
 
@@ -267,12 +498,12 @@ export function area(ctx, lang, a) {
   const t = T[lang]; const k = t.catalog;
   const list = ctx.byArea[a.id]; const cats = ctx.cat.categories.filter(c => c.area === a.id);
   const name = a.name[lang];
-  const items = [[R.home[lang], 'Kroki'], [R.catalog[lang], k.breadcrumb], [null, name]];
+  const items = [[R.home[lang], 'kroki'], [R.catalog[lang], k.breadcrumb], [null, name]];
   const examples = list.slice(0, 4).map(c => c[lang].title).join(', ');
   const body = `
 <section class="page-head area-head" style="${tone(a.pair.ground)}"><div class="wrap">
 ${crumbs(lang, items)}
-<h1>${esc(name)}</h1><p class="lead tnum">${fill(k.areaLead, { n: list.length, k: cats.length })}</p>
+<h1>${esc(name)}</h1><p class="lead">${k.areaLead}</p>
 <nav class="chips" aria-label="${k.topics}">${cats.map(c => `<a href="#${c.id}">${esc(c.name[lang])}</a>`).join('')}</nav>
 </div></section>
 <div class="wrap cats">
@@ -281,14 +512,14 @@ ${cats.map(c => `<section class="cat reveal" id="${c.id}"><div class="cat-head">
 </div>
 <nav class="wrap other-areas" aria-label="${k.areaAll}"><h2>${k.areaAll}</h2><div class="chips">${ctx.cat.areas.filter(x => x.id !== a.id).map(x => `<a href="${R.area(x)[lang]}">${esc(x.name[lang])}</a>`).join('')}</div></nav>
 ${endBand(lang)}`;
-  return layout(ctx, { lang, path: R.area(a)[lang], alt: { [t.other]: R.area(a)[t.other] }, title: fill(k.areaTitle, { area: name }), desc: fill(k.areaDesc, { area: name, n: list.length, examples }) + '.', body, cls: 'page-area',
+  return layout(ctx, { lang, path: R.area(a)[lang], alt: { [t.other]: R.area(a)[t.other] }, title: fill(k.areaTitle, { area: name }), desc: fill(k.areaDesc, { area: name, examples }) + '.', body, cls: 'page-area',
     jsonld: [crumbLd(items), { '@context': 'https://schema.org', '@type': 'ItemList', name, itemListElement: list.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(R.course(c)[lang]), name: c[lang].title })) }] });
 }
 
 export function course(ctx, lang, c) {
   const t = T[lang]; const k = t.course; const d = c[lang];
   const a = ctx.areaById[c.area]; const cat = ctx.catById[c.categories[0]];
-  const items = [[R.home[lang], 'Kroki'], [R.catalog[lang], t.catalog.breadcrumb], [R.area(a)[lang], a.name[lang]], [null, d.title]];
+  const items = [[R.home[lang], 'kroki'], [R.catalog[lang], t.catalog.breadcrumb], [R.area(a)[lang], a.name[lang]], [null, d.title]];
   const hasQ = d.question !== d.title;
   const related = cat.courses.filter(id => id !== c.id).map(id => ctx.courseById[id]).filter(x => x[lang]).slice(0, 3);
   const disc = c.categories.map(id => ctx.catById[id].disclaimer).find(Boolean);
@@ -300,24 +531,24 @@ ${crumbs(lang, items)}
 <h1>${esc(hasQ ? d.question : d.title)}</h1>
 ${hasQ ? `<p class="course-title">${esc(d.title)}</p>` : ''}
 <p class="course-hook">${esc(d.hook)}</p>
-<dl class="facts tnum"><div><dd>${d.minutes}</dd><dt>${k.factMin}</dt></div><div><dd>${d.chapters.length}</dd><dt>${k.factCh}</dt></div><div><dd>${c.sources}</dd><dt>${k.factSrc}</dt></div><div class="facts-lang"><dd><span>TR</span><span>EN</span></dd><dt>${k.factLang}</dt></div></dl>
+<dl class="facts tnum"><div><dd>${d.chapters.length}</dd><dt>${k.factCh}</dt></div><div><dd>${c.sources}</dd><dt>${k.factSrc}</dt></div><div class="facts-lang"><dd><span>TR</span><span>EN</span></dd><dt>${k.factLang}</dt></div></dl>
 </div></section>
 <div class="wrap course-body">
-<section class="course-kroki"><h2>${k.chaptersH}</h2><p class="lead tnum">${fill(k.chaptersLead, { n: d.chapters.length, m: d.minutes })}</p>
+<section class="course-kroki"><h2>${k.chaptersH}</h2><p class="lead tnum">${fill(k.chaptersLead, { n: d.chapters.length })}</p>
 <div class="reveal">${krokiList(d.chapters, c.id)}</div></section>
 <aside class="course-side">
 <div class="promise reveal"><h2>${k.promiseH}</h2><p>${esc(d.promise)}</p></div>
 ${disc && t.catalog.disclaimer[disc] ? `<p class="disclaimer">${t.catalog.disclaimer[disc]}</p>` : ''}
-<div class="course-cta reveal"><h2>${k.ctaH}</h2><p>${k.ctaLead}</p>${cta(lang, { compact: true })}</div>
+<div class="course-cta reveal"><h2>${k.ctaH}</h2><p>${k.ctaLead}</p>${cta(lang)}</div>
 </aside>
 </div>
 ${related.length ? `<section class="wrap related"><h2>${k.more}</h2><div class="cgrid">${related.map(x => courseCard(ctx, lang, x, cat)).join('')}</div><a class="more" href="${R.area(a)[lang]}">${fill(k.moreArea, { area: esc(a.name[lang]) })}${arrow}</a></section>` : ''}
 </article>`;
-  const title = (hasQ ? `${d.question} · ${d.title}` : d.title) + ' · Kroki';
-  const desc = `${d.promise} ${fill(k.metaTail, { n: d.chapters.length, m: d.minutes })}`;
+  const title = (hasQ ? `${d.question} · ${d.title}` : d.title) + ' · kroki';
+  const desc = `${d.promise} ${fill(k.metaTail, { n: d.chapters.length })}`;
   const alt = R.course(c)[t.other];
   return layout(ctx, { lang, path: R.course(c)[lang], alt: alt && c[t.other] ? { [t.other]: alt } : {}, title, desc, body, cls: 'page-course',
-    jsonld: [crumbLd(items), { '@context': 'https://schema.org', '@type': 'Course', name: d.title, description: d.promise, inLanguage: lang, url: abs(R.course(c)[lang]), timeRequired: `PT${d.minutes}M`, about: a.name[lang], provider: { '@type': 'Organization', name: 'Kroki', url: cfg.origin } }] });
+    jsonld: [crumbLd(items), { '@context': 'https://schema.org', '@type': 'Course', name: d.title, description: d.promise, inLanguage: lang, url: abs(R.course(c)[lang]), about: a.name[lang], provider: { '@type': 'Organization', name: 'kroki', url: cfg.origin } }] });
 }
 
 /* ---------- blog ---------- */
@@ -326,13 +557,14 @@ export function blogIndex(ctx, lang) {
   const body = `<section class="page-head"><div class="wrap"><h1>${b.h1}</h1><p class="lead">${b.lead}</p></div></section>
 <div class="wrap posts posts--index">${ctx.posts[lang].map(p => postCard(lang, p)).join('')}</div>${endBand(lang)}`;
   return layout(ctx, { lang, path: R.blog[lang], alt: { [t.other]: R.blog[t.other] }, title: b.title, desc: b.desc, body, cls: 'page-blog',
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'Blog', name: `Kroki · ${b.h1}`, url: abs(R.blog[lang]), inLanguage: lang }] });
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'Blog', name: `kroki · ${b.h1}`, url: abs(R.blog[lang]), inLanguage: lang }] });
 }
 
 export function post(ctx, lang, p) {
   const t = T[lang]; const b = t.blog;
   const list = ctx.posts[lang]; const next = list[(list.indexOf(p) + 1) % list.length];
   const twin = ctx.posts[t.other].find(x => x.key === p.key);
+  const relCourse = ctx.courseById[p.course || ({ unutma: 'bellek', mutfak: 'algi', 'gorsel-dusunme': 'cografya-nedir' }[p.key] || 'ogrenme')];
   const body = `<article class="post">
 <header class="page-head post-head"><div class="wrap wrap--prose">
 <a class="more more--back" href="${R.blog[lang]}">${arrow}${b.back}</a>
@@ -342,12 +574,14 @@ export function post(ctx, lang, p) {
 <div class="wrap wrap--prose prose">${p.html}</div>
 </article>
 <aside class="wrap wrap--prose post-end">
-<div class="post-cta"><h2>${b.ctaH}</h2><p>${b.ctaLead}</p><a class="btn" href="${R.home[lang]}#dene">${b.ctaBtn}</a></div>
+<div class="post-cta"><h2>${b.relatedCourse}</h2>
+${courseCard(ctx, lang, relCourse)}
+${cta(lang)}</div>
 ${next !== p ? `<a class="post-next" href="${R.post(lang, next.slug)}"><span class="eyebrow">${b.next}</span><b>${esc(next.title)}</b>${arrow}</a>` : ''}
 </aside>`;
-  return layout(ctx, { lang, path: R.post(lang, p.slug), alt: twin ? { [t.other]: R.post(t.other, twin.slug) } : {}, title: `${p.title} · Kroki`, desc: p.description, body, cls: 'page-post', type: 'article',
+  return layout(ctx, { lang, path: R.post(lang, p.slug), alt: twin ? { [t.other]: R.post(t.other, twin.slug) } : {}, title: `${p.title} · kroki`, desc: p.description, body, cls: 'page-post', type: 'article',
     og: p.og,
-    jsonld: [{ '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updated || p.date, inLanguage: lang, mainEntityOfPage: abs(R.post(lang, p.slug)), image: abs(`/assets/og/${p.key}-${lang}.png`), author: { '@type': 'Organization', name: 'Kroki', url: cfg.origin }, publisher: { '@type': 'Organization', name: 'Kroki', logo: { '@type': 'ImageObject', url: abs('/assets/icons/icon-512.png') } } }] });
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updated || p.date, inLanguage: lang, mainEntityOfPage: abs(R.post(lang, p.slug)), image: abs(p.og || `/assets/og/default-${lang}.jpg`), author: { '@type': 'Organization', name: 'kroki', url: cfg.origin }, publisher: { '@type': 'Organization', name: 'kroki', logo: { '@type': 'ImageObject', url: abs('/assets/icons/icon-512.png') } } }] });
 }
 
 /* ---------- düz sayfalar (hakkında, destek, yasal) ---------- */
@@ -355,12 +589,11 @@ export function staticPage(ctx, lang, pg) {
   const t = T[lang];
   const body = `<article><header class="page-head"><div class="wrap wrap--prose"><h1>${esc(pg.title)}</h1>${pg.lead ? `<p class="lead">${esc(pg.lead)}</p>` : ''}${pg.updated ? `<p class="eyebrow">${t.updated}: <time datetime="${pg.updated}">${date(pg.updated, lang)}</time></p>` : ''}</div></header>
 <div class="wrap wrap--prose prose prose--page">${pg.html}</div></article>${pg.band ? endBand(lang) : ''}`;
-  return layout(ctx, { lang, path: pg.path, alt: pg.alt ? { [t.other]: pg.alt } : {}, title: `${pg.title} · Kroki`, desc: pg.description, body, cls: `page-static page-${pg.key}`,
+  return layout(ctx, { lang, path: pg.path, alt: pg.alt ? { [t.other]: pg.alt } : {}, title: `${pg.title} · kroki`, desc: pg.description, body, cls: `page-static page-${pg.key}`,
     jsonld: pg.faq ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: pg.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [] });
 }
 
 export function notFound(ctx) {
-  // Cloudflare tek 404.html sunar: iki dil aynı sayfada
   const blocks = ['tr', 'en'].map(l => { const n = T[l].notFound; return `<div lang="${l}"><h1>${n.h1}</h1><p class="lead">${n.lead}</p><p class="nf-actions"><a class="btn" href="${R.home[l]}">${n.home}</a><a class="btn btn--secondary" href="${R.catalog[l]}">${n.catalog}</a></p></div>`; });
   const body = `<section class="nf"><div class="wrap">${art.whyDraw()}${blocks.join('<hr>')}</div></section>`;
   return layout(ctx, { lang: 'tr', path: '/404.html', title: T.tr.notFound.title, desc: T.tr.notFound.lead, body, cls: 'page-404', noindex: true });
