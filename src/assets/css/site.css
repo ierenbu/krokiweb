@@ -129,7 +129,7 @@ p { text-wrap: pretty; }
 .stores--head .store-status { position: absolute; right: 0; top: calc(100% + 8px); z-index: 70; flex-basis: auto; white-space: nowrap; background: var(--surface); color: var(--ink); border: 1px solid var(--rule); border-radius: 8px; padding: 6px 11px; box-shadow: 0 10px 24px -10px rgba(23, 24, 28, 0.25); opacity: 0; pointer-events: none; transition: opacity .2s; }
 .stores--head .store-status.is-visible { opacity: 1; }
 
-/* ---------- üst çubuk (64px, ince çizgi, v3.1 logo, TR / EN, iki mağaza) ---------- */
+/* ---------- üst çubuk (64px, ince çizgi, v3.2 logo, TR / EN, iki mağaza) ---------- */
 .site-head { position: sticky; top: 0; z-index: 60; background: var(--paper); }
 .head-row { display: flex; align-items: center; height: var(--head-h); border-bottom: 1px solid var(--hairline); gap: 20px; }
 .logo { display: inline-flex; align-items: center; color: var(--ink); flex: none; text-decoration: none; }
@@ -359,7 +359,7 @@ p { text-wrap: pretty; }
 .book-sheen { position: absolute; inset: 0; pointer-events: none;
   background: radial-gradient(ellipse 72% 58% at 14% 8%, rgba(255, 255, 255, 0.18), transparent 65%);
 }
-/* Canlı beyaz başlık ve alt solda orijinal v3.1 kroki kelime işareti */
+/* Canlı beyaz başlık ve alt solda orijinal v3.2 kroki kelime işareti */
 .book-title { position: absolute; top: 20px; left: 26px; right: 16px; font-family: var(--display); font-weight: 500; font-size: clamp(21px, 2.05vw, 31px); line-height: 1.08; letter-spacing: -.022em; color: #FAF9F5; text-shadow: 0 1px 12px rgba(10, 11, 14, 0.45); z-index: 2; }
 .book[data-slot="2"] .book-title { font-size: clamp(24px, 2.35vw, 36px); }
 .book[data-slot="3"] .book-title, .book[data-slot="4"] .book-title { left: 32px; }
