@@ -29,6 +29,7 @@ Depo Cloudflare'e **Workers Builds** ile bağlı (Worker'ın adı `krokiweb`). `
 | `assets.not_found_handling` | `404-page` | Olmayan adreste `404.html` gösterilir. |
 | `main` | `worker/index.js` | Dosyası olmayan adresleri karşılar; `/api/notify` formu kaydeder. |
 | `kv_namespaces` | `NOTIFY` | Formdaki adreslerin yazıldığı yer. `id` verilmediği için Cloudflare ilk yayında kendisi açar. |
+| `previews` | `{}` | Dal (PR) gönderimlerinde Workers Builds `npx wrangler preview` denetiminin statik varlıklarla çalışmasını sağlar. |
 
 Paneldeki varsayılanlar yeterlidir (Workers & Pages › `krokiweb` › Settings › Build): Build command **boş**, Deploy command **`npx wrangler deploy`**, Root directory **boş**. Cloudflare'in varsayılan Node sürümü (22) yeterlidir; derleyici Node 20 ve üstünde çalışır.
 
