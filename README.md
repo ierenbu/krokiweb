@@ -138,8 +138,8 @@ Oradan kopyalananlar:
 | Buradaki dosya | Kaynağı (`ierenbu/kroki`) |
 |---|---|
 | `src/assets/css/site.css` içindeki renk, yarıçap ve hareket değerleri | `brand/tokens.css` |
-| `src/assets/logo/kroki-wordmark-*.svg` | `brand/logo/` |
-| `src/assets/icons/app-icon-ios.svg` (site simgeleri bundan üretilir) | `brand/icons/` |
+| `src/assets/logo/kroki-wordmark-*.svg` | `brand/logo/` (kelime logosu v3.2 / `B3.2`, `viewBox="21.75 13.75 254 76.85"`) |
+| `src/assets/icons/app-icon-ios.svg` (site simgeleri bundan üretilir) | `brand/icons/` (tekil `k` simgesi, değişmedi) |
 | `src/assets/fonts/*.woff2`, `OFL-RedHat.txt` | `brand/fonts/` (TTF'ler küçültülüp WOFF2 yapıldı; Türkçe harfler ve ₺ duruyor) |
 | Alan renk çiftleri (`data/catalog.json` içinde) | `brand/pairs.json` |
 
