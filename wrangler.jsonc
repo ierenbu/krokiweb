@@ -14,5 +14,7 @@
     "not_found_handling": "404-page"
   },
   // "Çıkınca haber ver" formunun adresleri buraya yazılır. id verilmediği için Cloudflare ilk yayında kendisi açar.
-  "kv_namespaces": [{ "binding": "NOTIFY" }]
+  "kv_namespaces": [{ "binding": "NOTIFY" }],
+  // Dal (PR) derlemelerinde Cloudflare Workers Builds `npx wrangler preview` çalıştırır; bu blok olmadan dal denetimi düşer.
+  "previews": {}
 }

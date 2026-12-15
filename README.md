@@ -29,6 +29,7 @@ Depo Cloudflare'e **Workers Builds** ile bağlı (Worker'ın adı `krokiweb`). `
 | `assets.not_found_handling` | `404-page` | Olmayan adreste `404.html` gösterilir. |
 | `main` | `worker/index.js` | Dosyası olmayan adresleri karşılar; `/api/notify` formu kaydeder. |
 | `kv_namespaces` | `NOTIFY` | Formdaki adreslerin yazıldığı yer. `id` verilmediği için Cloudflare ilk yayında kendisi açar. |
+| `previews` | `{}` | Dal (PR) gönderimlerinde Workers Builds `npx wrangler preview` denetiminin statik varlıklarla çalışmasını sağlar. |
 
 Paneldeki varsayılanlar yeterlidir (Workers & Pages › `krokiweb` › Settings › Build): Build command **boş**, Deploy command **`npx wrangler deploy`**, Root directory **boş**. Cloudflare'in varsayılan Node sürümü (22) yeterlidir; derleyici Node 20 ve üstünde çalışır.
 
@@ -137,8 +138,8 @@ Oradan kopyalananlar:
 | Buradaki dosya | Kaynağı (`ierenbu/kroki`) |
 |---|---|
 | `src/assets/css/site.css` içindeki renk, yarıçap ve hareket değerleri | `brand/tokens.css` |
-| `src/assets/logo/kroki-wordmark-*.svg` | `brand/logo/` |
-| `src/assets/icons/app-icon-ios.svg` (site simgeleri bundan üretilir) | `brand/icons/` |
+| `src/assets/logo/kroki-wordmark-*.svg` | `brand/logo/` (kelime logosu v3.2 / `B3.2`, `viewBox="21.75 13.75 254 76.85"`) |
+| `src/assets/icons/app-icon-ios.svg` (site simgeleri bundan üretilir) | `brand/icons/` (tekil `k` simgesi, değişmedi) |
 | `src/assets/fonts/*.woff2`, `OFL-RedHat.txt` | `brand/fonts/` (TTF'ler küçültülüp WOFF2 yapıldı; Türkçe harfler ve ₺ duruyor) |
 | Alan renk çiftleri (`data/catalog.json` içinde) | `brand/pairs.json` |
 
