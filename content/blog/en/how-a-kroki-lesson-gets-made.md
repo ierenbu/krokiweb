@@ -4,6 +4,7 @@ order: 3
 title: How a kroki course gets made
 description: Every kroki course starts from one question and is played screen by screen before it ships. Inside the six stages behind the blind-spot test in Perception.
 date: 2026-12-05
+photo: algi
 thumb: kitchen
 ---
 

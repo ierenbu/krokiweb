@@ -4,6 +4,7 @@ order: 3
 title: Bir kroki kursunun mutfağı
 description: Her kroki kursu tek bir soruyla başlar ve her ekranı uygulamada tek tek denenmeden yayına girmez. Algı kursundaki kör nokta ekranının arkasındaki altı aşama.
 date: 2026-12-05
+photo: algi
 thumb: kitchen
 ---
 
@@ -47,7 +48,7 @@ Her ekranda tek bir görsel fikir ve tek bir hareket bulunur. Aynı anda iki far
 
 Tamamlanan kurs birbirinden ayrı okumalarla denetlenir. İlk okumada her cümle ve rakam kaynağıyla tek tek karşılaştırılır. İkinci okumada dilin doğallığına bakılır. Son okumada ise kurs, konuyu ilk kez açan bir abonenin gözüyle baştan sona değerlendirilir.
 
-En sonda bütün ekranlar uygulamanın gerçek çalışma ortamında tek tek oynatılır. Taşan bir çizim, üst üste binen bir etiket ya da cevabı bir önceki ekranda ele veren bir soru varsa kurs düzeltmeye döner.
+En sonda bütün ekranlar uygulamanın içinde, gerçek telefon ekranında tek tek denenir. Taşan bir çizim, üst üste binen bir etiket ya da cevabı bir önceki ekranda ele veren bir soru varsa kurs düzeltmeye döner.
 
 ## Bir dakikanın arkasındaki eleme
 

@@ -4,6 +4,7 @@ order: 1
 title: The man who took geography off the map
 description: Harry Beck’s 1931 London Underground diagram shows why a good visual works through what it leaves out as much as what it keeps.
 date: 2026-12-05
+photo: cografya-nedir
 thumb: tube
 ---
 

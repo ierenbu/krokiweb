@@ -2,7 +2,6 @@
 import cfg from './site.config.mjs';
 import { T, fill } from './i18n.mjs';
 import { art } from './art.mjs';
-import { krokiList } from './lib/kroki.mjs';
 import { esc, cardLight, cardDark, markDark, date, clip } from './lib/util.mjs';
 
 export const R = {
@@ -19,7 +18,7 @@ export const R = {
   post: (lang, slug) => (lang === 'tr' ? `/blog/${slug}/` : `/en/blog/${slug}/`),
 };
 
-/* ---------- onaylı seçki grupları (tüm kurslar data/catalog.json'dan çözülür) ---------- */
+/* ---------- onaylı seçki grupları (tüm kurslar data/catalog.json'dan çözülür, 25 benzersiz kurs) ---------- */
 export const COLLECTIONS = [
   {
     id: 'gormek',
@@ -27,24 +26,24 @@ export const COLLECTIONS = [
     courses: ['film-dili', 'gunes-sistemi', 'algi', 'kemer-kubbe', 'yildizlar'],
   },
   {
-    id: 'gokyuzu',
-    title: { tr: 'Gökyüzüne bakmak', en: 'Looking at the sky' },
-    courses: ['yerkure', 'karadelik', 'evren', 'gunes-sistemi', 'kuvvet-hareket'],
+    id: 'strateji',
+    title: { tr: 'Değer ve strateji', en: 'Value and strategy' },
+    courses: ['fiyatlama', 'marka', 'strateji', 'pazarlama-nedir', 'is-modeli'],
   },
   {
-    id: 'sehir',
-    title: { tr: 'Şehri okumak', en: 'Reading the city' },
-    courses: ['plan-kesit-cephe', 'antik-mimari', 'mimar-sinan', 'modernizm-mimari', 'bina'],
+    id: 'para',
+    title: { tr: 'Paranın mekaniği', en: 'How money moves' },
+    courses: ['enflasyon', 'banka', 'tahvil', 'borsa', 'finansal-sistem'],
   },
   {
     id: 'karar',
     title: { tr: 'Karar anı', en: 'Moments of decision' },
-    courses: ['firsat-maliyeti', 'yanilgi', 'ozgur-irade', 'bilincdisi', 'aliskanlik'],
+    courses: ['firsat-maliyeti', 'yanilgi', 'oyun-kurami', 'ikna', 'aliskanlik'],
   },
   {
-    id: 'ses',
-    title: { tr: 'Sesin peşinde', en: 'Following sound and story' },
-    courses: ['sinema-dogdu', 'dil-nedir', 'muzik-temelleri', 'edebiyat-nedir', 'sanat-tarihi'],
+    id: 'sehir',
+    title: { tr: 'Şehir, bilim ve sanat', en: 'City, science and art' },
+    courses: ['mimar-sinan', 'plan-kesit-cephe', 'karadelik', 'genetik-dna', 'sanat-tarihi'],
   },
 ];
 
@@ -57,14 +56,15 @@ const COVER_POS = {
   'yildizlar': '50% 54%',
 };
 
-// Kitap seçkisi alt çubuğunda ilk satırda öne çıkan gerçek alanlar (katalog kimlikleri)
-const FEATURED_AREAS = ['bilim', 'mimari', 'psikoloji', 'sanat', 'dusunce', 'tarih', 'para'];
+// Kitap seçkisi alt çubuğunda ilk satırda öne çıkan gerçek alanlar (14.12.2026 denge kararı)
+const FEATURED_AREAS = ['para', 'pazarlama', 'is', 'psikoloji', 'bilim', 'mimari', 'sanat'];
 
 const abs = u => cfg.origin + u;
 const tone = c => `--c:${cardLight(c)};--cd:${cardDark(c)};--m:${c};--md:${markDark(c)}`;
 const arrow = '<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
 const diagArrow = '<svg class="arr-diag" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6"/></svg>';
 const thinArrow = '<svg class="thin-arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg>';
+const checkSvg = '<svg class="chk" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5L7.2 13.2L14.5 5.5"/></svg>';
 const appleSvg = '<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M17.4 1c.2 2.8-2.3 5.9-5.4 5.8C11.8 4.2 14.4 1.2 17.4 1M21.9 9.7c-4.2 2.5-3.9 8 .7 10-1.2 3.5-3.6 7.2-5.8 7.2-1.7 0-2.5-1.1-4.6-1.1s-3.2 1.1-4.7 1.1C5 26.9 1 20.8 1 15.2 1 10.5 4 7.3 7.6 7.3c1.8 0 3.4 1.2 4.6 1.2 1.1 0 3.4-1.4 5.1-1.3 2 .1 3.5.9 4.6 2.5"/></svg>';
 const playSvg = '<svg viewBox="0 0 26 28" aria-hidden="true"><path d="M2 2.2L15.2 14 2 25.8c-.4-.4-.6-1-.6-1.7V3.9c0-.7.2-1.3.6-1.7zM16.6 12.7L4.4 1.4l15 8.5-2.8 2.8zM18.1 14l2.9-2.8 3.6 2c1 .6 1 1.6 0 2.2l-3.6 2L18.1 14zM4.4 26.6l12.2-11.3 2.8 2.8-15 8.5z"/></svg>';
 
@@ -173,18 +173,20 @@ ${scripts.map(s => `<script src="${s}" defer></script>`).join('\n')}
 </html>`;
 }
 
-const courseCard = (ctx, lang, c, cat) => {
+const courseCard = (ctx, lang, c) => {
   const d = c[lang];
   const q = d.question !== d.title ? d.question : d.title;
-  return `<a class="ccard" href="${R.course(c)[lang]}" style="${tone((cat || ctx.catById[c.categories[0]]).color)}" data-q="${esc((d.title + ' ' + d.question).toLocaleLowerCase(lang))}">
-<h3>${esc(q)}</h3><p><span>${esc(d.title)}</span></p></a>`;
+  return `<a class="ccard" href="${R.course(c)[lang]}">
+<img class="c-img" src="/assets/cards/wide/${c.id}.webp" width="960" height="536" alt="" loading="lazy" decoding="async">
+<span class="c-scrim" aria-hidden="true"></span>
+<div class="c-body"><h3>${esc(q)}</h3><p class="c-meta"><span>${esc(d.title)}</span><span class="c-dot" aria-hidden="true"></span><span class="tnum">${d.chapters.length} ${T[lang].course.factCh}</span></p></div></a>`;
 };
 
 /* ---------- ana sayfa · 01 İlk bakış + 02 Kitaplar ---------- */
 function moonOrbitDiagram(lang) {
   const earth = lang === 'tr' ? 'Dünya' : 'Earth';
   const moon = lang === 'tr' ? 'Ay' : 'Moon';
-  return `<svg class="orbit-svg" viewBox="0 0 220 120" role="img" aria-label="${lang === 'tr' ? 'Ay’ın eşzamanlı dönüş yörüngesi' : 'Tidal locking orbit of the Moon'}">
+  return `<svg class="orbit-svg" viewBox="0 0 220 120" role="img" aria-label="${lang === 'tr' ? 'Ayın eşzamanlı dönüş yörüngesi' : 'Tidal locking orbit of the Moon'}">
     <circle class="orbit-path" cx="110" cy="60" r="44"/>
     <circle class="orbit-earth" cx="110" cy="60" r="17"/>
     <text class="orbit-lbl" x="110" y="63.5" text-anchor="middle">${earth}</text>
@@ -214,7 +216,7 @@ function bookItem(ctx, lang, courseId, slotIndex) {
   const pos = COVER_POS[courseId] || '50% 54%';
   return `<a class="book" data-slot="${slotIndex}" data-course="${courseId}" href="${href}">
     <span class="book-body">
-      <img class="book-art" src="/assets/photos/books/${courseId}.webp" width="600" height="600" alt="" style="object-position:${pos}" loading="lazy">
+      <img class="book-art" src="/assets/cards/square/${courseId}.webp" width="600" height="600" alt="" style="object-position:${pos}" loading="lazy">
       <span class="book-shade" aria-hidden="true"></span>
       <span class="book-linen" aria-hidden="true"></span>
       <span class="book-spine" aria-hidden="true"></span>
@@ -287,7 +289,7 @@ export function home(ctx, lang) {
         id,
         title: c[lang].title,
         href: R.course(c)[lang],
-        img: `/assets/photos/books/${id}.webp`,
+        img: `/assets/cards/square/${id}.webp`,
         pos: COVER_POS[id] || '50% 54%',
       };
     }),
@@ -296,7 +298,7 @@ export function home(ctx, lang) {
   const firstCol = COLLECTIONS[0];
   const pad2 = n => String(n).padStart(2, '0');
   const featuredAreas = FEATURED_AREAS.map(id => ctx.areaById[id]).filter(Boolean);
-  const storyPhotos = ['bellek', 'ozgur-irade', 'yanilgi'];
+  const storyPhotos = ['kemer-kubbe', 'ogrenme', 'cografya-nedir'];
 
   const body = `
 <section class="hero-portal" id="ilk-bakis" aria-labelledby="hero-h1">
@@ -434,7 +436,7 @@ export function home(ctx, lang) {
     <a class="more" href="${R.blog[lang]}">${esc(h.journalAll)}${arrow}</a>
   </div>
   <div class="journal-list">
-    ${ctx.posts[lang].slice(0, 3).map((p, i) => `<a class="story" href="${R.post(lang, p.slug)}"><img src="/assets/photos/${p.photo || storyPhotos[i % storyPhotos.length]}.webp" width="120" height="120" alt="" loading="lazy"><h3>${esc(p.title)}</h3>${arrow}</a>`).join('')}
+    ${ctx.posts[lang].slice(0, 3).map((p, i) => `<a class="story" href="${R.post(lang, p.slug)}"><img src="/assets/cards/square/${p.photo || storyPhotos[i % storyPhotos.length]}.webp" width="120" height="120" alt="" loading="lazy"><h3>${esc(p.title)}</h3>${arrow}</a>`).join('')}
   </div>
 </section>
 
@@ -464,7 +466,7 @@ function endBand(lang) {
   <small>${tr ? 'Kurslar abonelikle açılır. Yıllık planda yeni aboneler için ilk 7 gün ücretsizdir; aylık plan doğrudan başlar.' : 'Courses require a subscription. New yearly subscribers start with a 7-day free trial; the monthly plan starts right away.'} <a href="${R.terms[lang]}">${T[lang].footer.terms}</a></small></div></section>`;
 }
 
-const postCard = (lang, p) => `<a class="post-card reveal" href="${R.post(lang, p.slug)}"><div class="post-fig" aria-hidden="true">${p.photo ? `<img src="/assets/photos/${p.photo}.webp" width="480" height="480" alt="" loading="lazy">` : p.thumb || ''}</div><div class="post-card-txt"><p class="eyebrow">${date(p.date, lang)} · ${fill(T[lang].blog.read, { m: p.minutes })}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
+const postCard = (lang, p) => `<a class="post-card reveal" href="${R.post(lang, p.slug)}"><div class="post-fig" aria-hidden="true">${p.photo ? `<img src="/assets/cards/square/${p.photo}.webp" width="480" height="480" alt="" loading="lazy" decoding="async">` : p.thumb || ''}</div><div class="post-card-txt"><p class="eyebrow">${date(p.date, lang)} · ${fill(T[lang].blog.read, { m: p.minutes })}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
 
 /* ---------- katalog ---------- */
 const crumbs = (lang, items) => `<nav class="crumbs" aria-label="${lang === 'tr' ? 'Sayfa yolu' : 'Breadcrumb'}"><ol>${items.map(([u, l], i) => `<li>${u && i < items.length - 1 ? `<a href="${u}">${esc(l)}</a>` : `<span aria-current="page">${esc(l)}</span>`}</li>`).join('')}</ol></nav>`;
@@ -472,6 +474,21 @@ const crumbLd = items => ({ '@context': 'https://schema.org', '@type': 'Breadcru
 
 export function catalog(ctx, lang) {
   const t = T[lang]; const k = t.catalog; const v = ctx.vars(lang);
+  const searchPayload = {
+    ch: t.course.factCh,
+    courses: ctx.cat.courses.filter(c => c[lang]).map(c => {
+      const d = c[lang];
+      const a = ctx.areaById[c.area];
+      return {
+        id: c.id,
+        u: R.course(c)[lang],
+        t: d.title,
+        q: d.question !== d.title ? d.question : d.title,
+        a: a ? a.name[lang] : '',
+        n: d.chapters.length,
+      };
+    }),
+  };
   const body = `
 <section class="page-head"><div class="wrap">
 <h1>${k.h1}</h1><p class="lead">${fill(k.lead, v)}</p>
@@ -481,13 +498,16 @@ export function catalog(ctx, lang) {
 <section class="wrap areas" data-areas>
 ${ctx.cat.areas.map(a => {
     const list = ctx.byArea[a.id];
-    return `<a class="area-tile reveal" href="${R.area(a)[lang]}" style="${tone(a.pair.ground)}">
-<span class="swatch" style="--g:${a.pair.ground};--p:${a.pair.partner}" aria-hidden="true"></span>
-<h2>${esc(a.name[lang])}</h2>
-<ul>${list.slice(0, 3).map(c => `<li>${esc(c[lang].question)}</li>`).join('')}</ul></a>`;
+    return `<a class="area-tile reveal" href="${R.area(a)[lang]}" style="--g:${a.pair.ground};--p:${a.pair.partner}">
+<img class="a-img" src="/assets/cards/areas/${a.id}.webp" width="510" height="510" alt="" loading="lazy" decoding="async">
+<span class="a-scrim" aria-hidden="true"></span>
+<div class="a-body">
+<div class="a-top"><h2>${esc(a.name[lang])}</h2><span class="a-count tnum">${list.length} ${k.courses}</span></div>
+<ul>${list.slice(0, 2).map(c => `<li>${esc(c[lang].question)}</li>`).join('')}</ul>
+</div></a>`;
   }).join('\n')}
 </section>
-<div hidden data-index>${ctx.cat.courses.filter(c => c[lang]).map(c => courseCard(ctx, lang, c)).join('')}</div>
+<script type="application/json" id="catalog-index">${JSON.stringify(searchPayload).replace(/</g, '\\u003c')}</script>
 ${endBand(lang)}`;
   const items = [[R.home[lang], 'kroki'], [null, k.breadcrumb]];
   return layout(ctx, { lang, path: R.catalog[lang], alt: { [t.other]: R.catalog[t.other] }, title: fill(k.title, v) + ' · kroki', desc: fill(k.desc, v), body, cls: 'page-catalog', scripts: [ctx.assets.catalogJs],
@@ -501,14 +521,18 @@ export function area(ctx, lang, a) {
   const items = [[R.home[lang], 'kroki'], [R.catalog[lang], k.breadcrumb], [null, name]];
   const examples = list.slice(0, 4).map(c => c[lang].title).join(', ');
   const body = `
-<section class="page-head area-head" style="${tone(a.pair.ground)}"><div class="wrap">
+<section class="area-hero" style="--g:${a.pair.ground};--p:${a.pair.partner}"><div class="wrap area-hero-grid">
+<div class="area-hero-main">
 ${crumbs(lang, items)}
-<h1>${esc(name)}</h1><p class="lead">${k.areaLead}</p>
+<h1>${esc(name)}</h1>
+<p class="area-hero-meta tnum">${fill(k.areaMeta, { topics: cats.length, courses: list.length })}</p>
 <nav class="chips" aria-label="${k.topics}">${cats.map(c => `<a href="#${c.id}">${esc(c.name[lang])}</a>`).join('')}</nav>
+</div>
+<div class="area-hero-art" aria-hidden="true"><img src="/assets/cards/areas/${a.id}.webp" width="510" height="510" alt="" fetchpriority="high" decoding="async"></div>
 </div></section>
 <div class="wrap cats">
-${cats.map(c => `<section class="cat reveal" id="${c.id}"><div class="cat-head"><h2>${esc(c.name[lang])}</h2>${c.line[lang] ? `<p>${esc(c.line[lang])}</p>` : ''}${c.disclaimer && k.disclaimer[c.disclaimer] ? `<p class="disclaimer">${k.disclaimer[c.disclaimer]}</p>` : ''}</div>
-<div class="cgrid">${c.courses.map(id => courseCard(ctx, lang, ctx.courseById[id], c)).join('')}</div></section>`).join('\n')}
+${cats.map(c => `<section class="cat reveal" id="${c.id}"><div class="cat-head"><div class="cat-head-txt"><h2>${esc(c.name[lang])}</h2>${c.line[lang] ? `<p>${esc(c.line[lang])}</p>` : ''}</div>${c.disclaimer && k.disclaimer[c.disclaimer] ? `<p class="disclaimer">${k.disclaimer[c.disclaimer]}</p>` : ''}</div>
+<div class="cgrid">${c.courses.map(id => courseCard(ctx, lang, ctx.courseById[id])).join('')}</div></section>`).join('\n')}
 </div>
 <nav class="wrap other-areas" aria-label="${k.areaAll}"><h2>${k.areaAll}</h2><div class="chips">${ctx.cat.areas.filter(x => x.id !== a.id).map(x => `<a href="${R.area(x)[lang]}">${esc(x.name[lang])}</a>`).join('')}</div></nav>
 ${endBand(lang)}`;
@@ -523,26 +547,55 @@ export function course(ctx, lang, c) {
   const hasQ = d.question !== d.title;
   const related = cat.courses.filter(id => id !== c.id).map(id => ctx.courseById[id]).filter(x => x[lang]).slice(0, 3);
   const disc = c.categories.map(id => ctx.catById[id].disclaimer).find(Boolean);
+  const discText = disc && t.catalog.disclaimer[disc] ? t.catalog.disclaimer[disc] : '';
+  const pos = COVER_POS[c.id] || '50% 54%';
   const body = `
 <article>
-<section class="page-head course-head" style="${tone(cat.color)}"><div class="wrap course-head-in">
+<section class="course-hero" style="--g:${a.pair.ground};--p:${a.pair.partner}"><div class="wrap ch-grid">
+<div class="ch-main">
 ${crumbs(lang, items)}
-<p class="eyebrow">${esc(a.name[lang])} · ${esc(cat.name[lang])}</p>
+<p class="ch-tag"><i aria-hidden="true"></i><span>${esc(a.name[lang])} · ${esc(cat.name[lang])}</span></p>
 <h1>${esc(hasQ ? d.question : d.title)}</h1>
 ${hasQ ? `<p class="course-title">${esc(d.title)}</p>` : ''}
 <p class="course-hook">${esc(d.hook)}</p>
-<dl class="facts tnum"><div><dd>${d.chapters.length}</dd><dt>${k.factCh}</dt></div><div><dd>${c.sources}</dd><dt>${k.factSrc}</dt></div><div class="facts-lang"><dd><span>TR</span><span>EN</span></dd><dt>${k.factLang}</dt></div></dl>
+<div class="ch-facts tnum"><span><b>${d.chapters.length}</b> ${k.factCh}</span><span><b>${c.sources}</b> ${k.factSrc}</span><span><b>TR / EN</b> ${k.factLang}</span></div>
+<div class="ch-actions">${cta(lang)}</div>
+</div>
+<div class="ch-visual" aria-hidden="true">
+<div class="hero-book">
+<div class="hero-book-body">
+<img src="/assets/cards/square/${c.id}.webp" width="600" height="600" alt="" style="object-position:${pos}" fetchpriority="high" decoding="async">
+<span class="hero-book-shade"></span>
+<span class="book-linen"></span>
+<span class="hero-book-spine"></span>
+<span class="hero-book-title">${esc(d.title)}</span>
+<span class="hero-book-mark">${ctx.logo}</span>
+</div>
+<div class="hero-book-pages"></div>
+<div class="hero-medallion"><img src="/assets/cards/medallions/${c.id}.webp" width="585" height="585" alt="" loading="lazy" decoding="async"></div>
+</div>
+</div>
 </div></section>
 <div class="wrap course-body">
-<section class="course-kroki"><h2>${k.chaptersH}</h2><p class="lead tnum">${fill(k.chaptersLead, { n: d.chapters.length })}</p>
-<div class="reveal">${krokiList(d.chapters, c.id)}</div></section>
+<section class="course-outline">
+<h2>${k.chaptersH}</h2>
+<p class="lead tnum">${fill(k.chaptersLead, { n: d.chapters.length })}</p>
+<ol class="syllabus">${d.chapters.map((ch, idx) => `<li class="reveal"><span class="syl-num tnum">${String(idx + 1).padStart(2, '0')}</span><span class="syl-title">${esc(ch)}</span></li>`).join('')}</ol>
+<div class="medallion-row reveal">
+<div class="medallion-img"><img src="/assets/cards/medallions/${c.id}.webp" width="585" height="585" alt="" loading="lazy" decoding="async"></div>
+<div class="medallion-txt"><h3>${k.medallionH}</h3><p>${k.medallionP}</p></div>
+</div>
+</section>
 <aside class="course-side">
 <div class="promise reveal"><h2>${k.promiseH}</h2><p>${esc(d.promise)}</p></div>
-${disc && t.catalog.disclaimer[disc] ? `<p class="disclaimer">${t.catalog.disclaimer[disc]}</p>` : ''}
-<div class="course-cta reveal"><h2>${k.ctaH}</h2><p>${k.ctaLead}</p>${cta(lang)}</div>
+<div class="course-cta reveal"><h2>${k.expH}</h2>
+<ul class="value-list">${k.expItems.map(([head, text]) => `<li>${checkSvg}<span><strong>${esc(fill(head, { sources: c.sources }))}</strong> ${esc(text)}</span></li>`).join('')}</ul>
+${cta(lang)}
+<p class="trial-note">${k.trialNote}${discText ? ` ${discText}` : ''}</p>
+</div>
 </aside>
 </div>
-${related.length ? `<section class="wrap related"><h2>${k.more}</h2><div class="cgrid">${related.map(x => courseCard(ctx, lang, x, cat)).join('')}</div><a class="more" href="${R.area(a)[lang]}">${fill(k.moreArea, { area: esc(a.name[lang]) })}${arrow}</a></section>` : ''}
+${related.length ? `<section class="wrap related"><h2>${k.more}</h2><div class="cgrid">${related.map(x => courseCard(ctx, lang, x)).join('')}</div><a class="more" href="${R.area(a)[lang]}">${fill(k.moreArea, { area: esc(a.name[lang]) })}${arrow}</a></section>` : ''}
 </article>`;
   const title = (hasQ ? `${d.question} · ${d.title}` : d.title) + ' · kroki';
   const desc = `${d.promise} ${fill(k.metaTail, { n: d.chapters.length })}`;

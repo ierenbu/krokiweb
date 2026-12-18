@@ -2,9 +2,9 @@
 key: spacing
 order: 1
 title: Öğrendiğin bir konuya ne zaman geri dönmelisin?
-description: Yeni öğrendiğin bir şeyi hemen ertesi gün mü tekrar etmeli, bir hafta sonra mı? Taş bir kemeri hafızadan çizerek doğru aralığı nasıl bulacağına bakalım.
+description: Yeni öğrendiğin bir şeyi ertesi gün mü tekrar etmeli, bir hafta sonra mı? Taş bir kemeri hafızadan çizerek doğru aralığı bulmanın yolu.
 date: 2026-12-13
-photo: bellek
+photo: kemer-kubbe
 course: bellek
 ---
 
@@ -14,9 +14,9 @@ Taş bir kemer örülürken altına önce ahşap bir kalıp kurulur. Usta en tep
 
 ## Araya neden zaman girmeli?
 
-Aralıklı tekrarın mantığı basittir: bir konuyu tek oturuşta üst üste okumak yerine araya günler koyup geri dönmek. Zaman geçince cevabı toparlamak biraz zorlaşır; zaten hangi halkayı kaçırdığını da o zorlanma anı ortaya çıkarır.
+Aralıklı tekrar, bir konuyu tek oturuşta üst üste okumak yerine araya günler koyup geri dönmeye dayanır. Zaman geçince cevabı toparlamak biraz zorlaşır; zaten hangi halkayı kaçırdığını da o zorlanma anı ortaya çıkarır.
 
-2008’de Nicholas Cepeda ve ekibi, tekrarlar arasındaki boşluğu değiştirerek insanların bilgiyi ne kadar süre koruduğunu ölçtü. Ortaya net bir denge çıktı: bir bilgiyi ne kadar uzun süre aklında tutmak istiyorsan tekrarların arasındaki süreyi de o kadar açman gerekir. Haftaya kullanacağın bir bilgiyle yıllarca elinin altında kalsın istediğin bir kavram aynı sıklıkta tekrar edilmez.
+2008’de Nicholas Cepeda ve ekibi, tekrarlar arasındaki boşluğu değiştirerek insanların bilgiyi ne kadar süre koruduğunu ölçtü. Sonuç netti. Bir bilgiyi ne kadar uzun süre aklında tutmak istiyorsan tekrarların arasındaki süreyi de o kadar açman gerekir. Haftaya kullanacağın bir bilgiyle yıllarca elinin altında kalsın istediğin bir kavram aynı sıklıkta tekrar edilmez.
 
 ## Bir kemeri hafızandan çiz
 
@@ -24,7 +24,7 @@ Aralıklı tekrarın mantığı basittir: bir konuyu tek oturuşta üst üste ok
 2. Yarın ilk çizimine bakmadan boş bir kâğıtta yeniden dene. Ağırlığın hangi yoldan zemine indiğini oklarla göster.
 3. İki çizimi yan yana koyup atladığın yere bak. Birkaç gün sonra aynı yük akışını gerçek bir köprü fotoğrafı üzerinde bulmayı dene.
 
-Çizimini kontrol ederken şu detaya dikkat et: kemerdeki her taş yanındakine basınç uygular ve yükü kemer eğrisi boyunca iki yandaki ayaklara iletir. Ayaklar yalnızca yukarıdan binen ağırlığı taşımaz, kemerin yanlara doğru açılmasını da tutar. İlk çiziminde okların hepsi dümdüz aşağı iniyorsa bir sonraki tekrarda bakacağın nokta tam burasıdır.
+Çizimini kontrol ederken yükün yönüne bak. Kemerdeki her taş yanındakine basınç uygular ve yükü kemer eğrisi boyunca iki yandaki ayaklara iletir. Ayaklar yalnızca yukarıdan binen ağırlığı taşımaz, kemerin yanlara doğru açılmasını da tutar. İlk çiziminde okların hepsi dümdüz aşağı iniyorsa bir sonraki tekrarda bakacağın nokta tam burasıdır.
 
 ## Aralığı kendine göre ayarlamak
 

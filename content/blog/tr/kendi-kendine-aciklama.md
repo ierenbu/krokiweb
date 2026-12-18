@@ -2,9 +2,9 @@
 key: explanation
 order: 2
 title: Bir konuyu gerçekten anladığını nereden bilirsin?
-description: Çözüme bakarken her adım tanıdık gelir, sayfayı kapatınca takılırsın. Küçük bir yüzde hesabıyla aradaki boşluğu nasıl yakalayacağına bakalım.
+description: Çözüme bakarken her adım tanıdık gelir, sayfayı kapatınca takılırsın. Küçük bir yüzde hesabıyla aradaki boşluğu yakalamanın yolu.
 date: 2026-12-13
-photo: ozgur-irade
+photo: ogrenme
 course: ogrenme
 ---
 

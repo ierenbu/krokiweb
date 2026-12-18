@@ -4,6 +4,7 @@ order: 2
 title: Kısa bir ders sığlaşmadan nasıl kurulur?
 description: Bir konuyu birkaç dakikaya indirirken derinliği koruyan şey, hangi ayrıntının gidebileceğini ve hangi mekanizmanın kalmak zorunda olduğunu ayırmaktır.
 date: 2026-12-05
+photo: dikkat
 thumb: segments
 ---
 
@@ -44,7 +45,7 @@ Kısaltma yapılırken dokunulmayan üç temel direk vardır:
 
 **İşleyiş mekanizması.** Bir kavramın adını duymuş olmakla onu kavramak arasındaki fark, çarkın nasıl döndüğünü görmektir. Bileşik faizin neden hızlanarak büyüdüğünü ya da bir kemerin yükü nasıl ayaklara indirdiğini gösteren adım asla kesilmez.
 
-**İlk “peki neden?” sorusu.** Okurun aklına o ekranda doğal olarak düşecek ilk neden sorusunun karşılığı kursun içinde yer almalıdır.
+**İlk “peki neden?” sorusu.** Okurun aklına o ekranda doğal olarak düşecek ilk neden sorusunu kurs cevapsız bırakmaz.
 
 ## Tek kursa sığmıyorsa bölünür
 

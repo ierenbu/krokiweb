@@ -18,7 +18,7 @@ Zor bir konuyu merak ettiğinde asıl mesele çoğu zaman nereden başlayacağı
 
 Her kurs tek bir soruya odaklanır. Önce konunun tamamını gösteren krokisini görürsün. Ardından etkileşimli çizimlerle adım adım ilerlersin; bir değişkeni oynatır, sonucu tahmin eder ve mekanizmanın neden öyle çalıştığını ekranda izlersin.
 
-Her dersin menüsünde yararlanılan ders kitapları, kurum yayınları ve hakemli çalışmalar açıkça listelenir. Kursları uygulamada Türkçe ve İngilizce, reklamsız okuyabilirsin.
+Her dersin menüsünde yararlanılan ders kitapları, kurum yayınları ve hakemli çalışmalar açıkça listelenir. Kursları uygulamada Türkçe ve İngilizce, reklamsız keşfedebilirsin.
 
 ## Adı nereden geliyor?
 

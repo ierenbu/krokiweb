@@ -355,8 +355,8 @@
     "en": "Banks and payments"
    },
    "line": {
-    "tr": "Kredi, kart ve ödeme: bankayla her gün yaşadığın işlerin hesabı.",
-    "en": "Credit, cards and payments: the sums behind what you do with a bank every day."
+    "tr": "Kredi, kart ve mevduat hesaplarının arkasındaki gerçek işleyiş.",
+    "en": "The mechanics behind bank accounts, cards, loans and everyday payments."
    },
    "color": "#9E1C55",
    "partner": "#C9DA5E",
@@ -377,8 +377,8 @@
     "en": "Investing"
    },
    "line": {
-    "tr": "Hisse, fon, tahvil, altın: araçlar nasıl çalışır, riski nerede.",
-    "en": "Stocks, funds, bonds, gold: how each one works and where the risk sits."
+    "tr": "Hisse, tahvil, fon ve altının getiri ile risk dengesi.",
+    "en": "Stocks, bonds, funds and gold, and where return meets risk."
    },
    "color": "#D33A60",
    "partner": "#C9DA5E",
@@ -400,8 +400,8 @@
     "en": "Security and the future"
    },
    "line": {
-    "tr": "Sigorta ve emeklilik: yarını güvenceye alan sistemler nasıl işler.",
-    "en": "Insurance and pensions: how the systems that cover tomorrow work."
+    "tr": "Sigorta ve emeklilik sistemlerinin yarını güvenceye alma mantığı.",
+    "en": "Insurance and pensions, and the systems built to protect tomorrow."
    },
    "color": "#B8347F",
    "partner": "#C9DA5E",
@@ -418,8 +418,8 @@
     "en": "Behavioural finance"
    },
    "line": {
-    "tr": "Para kararlarını zihnin nasıl veriyor, nerede yanılıyor.",
-    "en": "How the mind makes money decisions, and where it goes wrong."
+    "tr": "Para kararlarını verirken zihnin düştüğü tuzaklar ve kestirmeler.",
+    "en": "The mental shortcuts and blind spots behind money decisions."
    },
    "color": "#BA2B51",
    "partner": "#C9DA5E",
@@ -439,8 +439,8 @@
     "en": "Personal finance"
    },
    "line": {
-    "tr": "Bütçe, borç, kira ya da ev: bir hanenin para hesabı.",
-    "en": "Budget, debt, rent or a home: a household's money sums."
+    "tr": "Bütçe, borç, kira ve ev seçiminin arkasındaki hane hesabı.",
+    "en": "Household budgets, debt and the choice between renting and buying."
    },
    "color": "#920D39",
    "partner": "#C9DA5E",
@@ -459,8 +459,8 @@
     "en": "Thinking like an economist"
    },
    "line": {
-    "tr": "Fırsat maliyetinden teşvike, ekonomistin dünyaya bakışı.",
-    "en": "From opportunity cost to incentives: how economists look at the world."
+    "tr": "Fırsat maliyetinden teşviklere, ekonomistlerin dünyaya baktığı çerçeve.",
+    "en": "Opportunity cost, incentives and the core lens of economic thinking."
    },
    "color": "#4E2C1C",
    "partner": "#F4EEE6",
@@ -482,8 +482,8 @@
     "en": "Markets and prices"
    },
    "line": {
-    "tr": "Fiyatı kim belirler, piyasa nerede tökezler.",
-    "en": "Who sets a price, and where a market stumbles."
+    "tr": "Fiyatların piyasada nasıl oluştuğu ve rekabetin nerede aksadığı.",
+    "en": "Price formation in markets, and the places where competition breaks down."
    },
    "color": "#785237",
    "partner": "#F4EEE6",
@@ -503,8 +503,8 @@
     "en": "Money and the price level"
    },
    "line": {
-    "tr": "Para, enflasyon, döviz: fiyatlar neden hep yükselir.",
-    "en": "Money, inflation, exchange rates: why prices keep rising."
+    "tr": "Para arzı, enflasyon ve döviz kurlarının alım gücüne etkisi.",
+    "en": "Money supply, inflation and exchange rates, and why purchasing power shifts."
    },
    "color": "#653C31",
    "partner": "#F4EEE6",
@@ -524,8 +524,8 @@
     "en": "Growth, jobs and income"
    },
    "line": {
-    "tr": "Büyüme, işsizlik, ücretler: bir ülkenin geliri nasıl oluşur, nasıl bölüşülür.",
-    "en": "Growth, unemployment, wages: how a country earns its income and shares it."
+    "tr": "Büyüme, işsizlik ve ücretlerin bir ülkenin gelirini belirleme biçimi.",
+    "en": "Growth, unemployment and wages across a national economy."
    },
    "color": "#432216",
    "partner": "#F4EEE6",
@@ -543,8 +543,8 @@
     "en": "The state and the economy"
    },
    "line": {
-    "tr": "Vergi, bütçe, borç: devlet ekonomide ne yapar.",
-    "en": "Taxes, budgets, debt: what the state does in the economy."
+    "tr": "Vergi, bütçe ve kamu borcuyla devletin ekonomideki araçları.",
+    "en": "Taxes, public budgets and sovereign debt in the wider economy."
    },
    "color": "#72463B",
    "partner": "#F4EEE6",
@@ -561,8 +561,8 @@
     "en": "The world economy"
    },
    "line": {
-    "tr": "Ticaret, cari açık, krizler: ülkeler arasında para nasıl dolaşır.",
-    "en": "Trade, current account deficits, crises: how money moves between countries."
+    "tr": "Uluslararası ticaret, cari açık ve sınır aşan krizlerin işleyişi.",
+    "en": "International trade, current accounts and financial shocks across borders."
    },
    "color": "#583820",
    "partner": "#F4EEE6",
@@ -584,8 +584,8 @@
     "en": "The Turkish economy"
    },
    "line": {
-    "tr": "Türkiye ekonomisinin yolu, krizleri ve yapısı.",
-    "en": "The Turkish economy's path, its crises and how it is built."
+    "tr": "Türkiye ekonomisinin yapısı, dönüm noktaları ve kriz tarihi.",
+    "en": "The structure, turning points and crisis history of the Turkish economy."
    },
    "color": "#68442B",
    "partner": "#F4EEE6",
@@ -604,8 +604,8 @@
     "en": "Starting a business"
    },
    "line": {
-    "tr": "Bir iş nasıl kurulur, nasıl para bulur, neden batar.",
-    "en": "How a business starts, finds money, and why it fails."
+    "tr": "Bir işin kuruluşu, sermaye arayışı ve büyüme ya da batış eşikleri.",
+    "en": "Starting a company, raising capital and what separates survival from failure."
    },
    "color": "#3A3D5E",
    "partner": "#F5E04A",
@@ -625,8 +625,8 @@
     "en": "A business in numbers"
    },
    "line": {
-    "tr": "Kâr, ciro, nakit, bilanço: bir işletmenin rakamlarını okumak.",
-    "en": "Profit, revenue, cash, the balance sheet: reading the numbers of a business."
+    "tr": "Kâr, ciro, nakit akışı ve bilançoyu bir işletme gözüyle okumak.",
+    "en": "Reading profit, revenue, cash flow and balance sheets with clarity."
    },
    "color": "#66618A",
    "partner": "#F5E04A",
@@ -644,8 +644,8 @@
     "en": "Trade and retail"
    },
    "line": {
-    "tr": "Mal üreticiden müşteriye nasıl gider, kim ne kazanır.",
-    "en": "How goods get from maker to customer, and who earns what."
+    "tr": "Ürünün üreticiden müşteriye uzanan ticaret zinciri ve kâr paylaşımı.",
+    "en": "From producer to buyer, and how value is split along the chain."
    },
    "color": "#495175",
    "partner": "#F5E04A",
@@ -662,8 +662,8 @@
     "en": "Supply chain and logistics"
    },
    "line": {
-    "tr": "Konteynerden kargoya, malın dünyayı dolaşma yolu.",
-    "en": "From containers to cargo: how goods travel the world."
+    "tr": "Konteynerlerden depolara, malların dünyayı dolaştığı lojistik ağı.",
+    "en": "Ports, containers and the logistics networks that move goods worldwide."
    },
    "color": "#2A3552",
    "partner": "#F5E04A",
@@ -680,8 +680,8 @@
     "en": "Management and work"
    },
    "line": {
-    "tr": "Şirket nasıl örgütlenir, maaş nasıl belirlenir, ekip nasıl yönetilir.",
-    "en": "How a company is organised, how pay is set, how a team is led."
+    "tr": "Şirket yapıları, ücret politikaları ve ekip yönetiminin temelleri.",
+    "en": "Company structure, compensation and the craft of leading teams."
    },
    "color": "#505D82",
    "partner": "#F5E04A",
@@ -699,8 +699,8 @@
     "en": "Markets and customers"
    },
    "line": {
-    "tr": "Pazarlama ne yapar, müşteri kim, pazar nasıl bölünür.",
-    "en": "What marketing does, who the customer is, how a market is split."
+    "tr": "Pazarlamanın kapsamı, müşteri davranışı ve pazar bölümleme.",
+    "en": "Customer behaviour, segmentation and what marketing actually drives."
    },
    "color": "#5E43B0",
    "partner": "#C9DB9C",
@@ -722,8 +722,8 @@
     "en": "Products and brands"
    },
    "line": {
-    "tr": "Bir ürün nasıl doğar, marka nasıl kurulur.",
-    "en": "How a product is born and a brand is built."
+    "tr": "Bir ürünün konumlanması ve kalıcı bir markanın inşası.",
+    "en": "Product positioning and the craft of building a lasting brand."
    },
    "color": "#8E5AD5",
    "partner": "#C9DB9C",
@@ -741,8 +741,8 @@
     "en": "Price and distribution"
    },
    "line": {
-    "tr": "Fiyat nasıl konur, ürün rafa ve sepete nasıl ulaşır.",
-    "en": "How a price is set, and how a product reaches the shelf and the basket."
+    "tr": "Fiyatlandırma kararları ve ürünün rafa, sepete ulaşma yolları.",
+    "en": "Pricing strategy and the channels that carry a product to the buyer."
    },
    "color": "#5F5CD3",
    "partner": "#C9DB9C",
@@ -761,8 +761,8 @@
     "en": "Communication and promotion"
    },
    "line": {
-    "tr": "Reklam, halkla ilişkiler, satış: markanın sesi nasıl duyulur.",
-    "en": "Advertising, PR, sales: how a brand gets heard."
+    "tr": "Reklam, halkla ilişkiler ve satışla bir markanın kendini anlatma yolları.",
+    "en": "Advertising, public relations and sales as ways a brand earns attention."
    },
    "color": "#7B4ABD",
    "partner": "#C9DB9C",
@@ -781,8 +781,8 @@
     "en": "Digital marketing"
    },
    "line": {
-    "tr": "Arama, reklam, sosyal medya ve influencer: işletme internette nasıl görünür.",
-    "en": "Search, ads, social media and influencers: how a business shows up online."
+    "tr": "Arama motorları, dijital reklam, sosyal medya ve içerik üreticileriyle büyüme.",
+    "en": "Search, paid media, social channels and creator partnerships online."
    },
    "color": "#603399",
    "partner": "#C9DB9C",
@@ -801,8 +801,8 @@
     "en": "Customer relationships and measurement"
    },
    "line": {
-    "tr": "Müşteri nasıl tutulur, pazarlamanın işe yaradığı nasıl ölçülür.",
-    "en": "How a business keeps its customers, and how it measures whether its marketing works."
+    "tr": "Müşteriyi elde tutma ve pazarlama harcamasının gerçek etkisini ölçme.",
+    "en": "Customer retention and measuring whether marketing pays off."
    },
    "color": "#7464E1",
    "partner": "#C9DB9C",
@@ -819,8 +819,8 @@
     "en": "Social psychology"
    },
    "line": {
-    "tr": "Başkaları, gruplar ve kültür düşündüğümüzü ve yaptığımızı nasıl değiştiriyor.",
-    "en": "How other people, groups and culture change what we think and do."
+    "tr": "Başkalarının, grupların ve kültürün düşüncelerimizi ve seçimimizi değiştirme biçimi.",
+    "en": "The pull of groups, norms and culture on everyday choices."
    },
    "color": "#2E6B2F",
    "partner": "#CFE36A",
@@ -840,8 +840,8 @@
     "en": "How psychology knows"
    },
    "line": {
-    "tr": "Psikoloji bir şeyi nasıl kanıtlıyor, nerede yanıldı.",
-    "en": "How psychology proves things, and where it got them wrong."
+    "tr": "Psikoloji deneylerinin kanıt gücü ve alanın yanıldığı ünlü örnekler.",
+    "en": "Experimental evidence in psychology and the famous studies that broke down."
    },
    "color": "#548131",
    "partner": "#CFE36A",
@@ -859,8 +859,8 @@
     "en": "Perception, memory and thinking"
    },
    "line": {
-    "tr": "Zihin nasıl görüyor, hatırlıyor, öğreniyor ve karar veriyor.",
-    "en": "How the mind sees, remembers, learns and decides."
+    "tr": "Algı, bellek, öğrenme ve karar verme süreçlerinin ardındaki düzen.",
+    "en": "Perception, memory, learning and judgment inside the human mind."
    },
    "color": "#207D49",
    "partner": "#CFE36A",
@@ -880,8 +880,8 @@
     "en": "Emotion and motivation"
    },
    "line": {
-    "tr": "Duygular, stres ve istek nasıl çalışıyor.",
-    "en": "How feelings, stress and wanting work."
+    "tr": "Duyguların, stresin ve harekete geçme arzusunun ardındaki süreçler.",
+    "en": "Emotions, stress and the forces that move people to act."
    },
    "color": "#036134",
    "partner": "#CFE36A",
@@ -904,8 +904,8 @@
     "en": "Personality and intelligence"
    },
    "line": {
-    "tr": "İnsanlar neden birbirinden farklı, testler neyi gerçekten ölçüyor.",
-    "en": "Why people differ, and what the tests really measure."
+    "tr": "İnsanları birbirinden ayıran kişilik özellikleri ve testlerin gerçekten ölçtükleri.",
+    "en": "Personality traits, individual differences and what tests genuinely measure."
    },
    "color": "#4A7428",
    "partner": "#CFE36A",
@@ -923,8 +923,8 @@
     "en": "Close relationships"
    },
    "line": {
-    "tr": "Çekimden ayrılığa, iki insan arasında neler oluyor.",
-    "en": "From attraction to breakup: what happens between two people."
+    "tr": "Çekimden bağlanmaya ve ayrılığa, iki insan arasındaki psikoloji.",
+    "en": "Attraction, attachment and separation between two people."
    },
    "color": "#395F18",
    "partner": "#CFE36A",
@@ -942,8 +942,8 @@
     "en": "Developmental psychology"
    },
    "line": {
-    "tr": "Zihin bebeklikten yaşlılığa nasıl değişiyor.",
-    "en": "How the mind changes from infancy to old age."
+    "tr": "Bebeklikten yaşlılığa zihnin ve kişiliğin dönüşümü.",
+    "en": "The arc of the mind from infancy through old age."
    },
    "color": "#358549",
    "partner": "#CFE36A",
@@ -961,8 +961,8 @@
     "en": "Cyberpsychology"
    },
    "line": {
-    "tr": "Ekranın başındaki insana neler oluyor.",
-    "en": "What happens to the person behind the screen."
+    "tr": "Ekranların, bildirimlerin ve dijital akışların dikkat ile ruh hâline etkisi.",
+    "en": "Screens, feeds and the psychology of life online."
    },
    "color": "#187342",
    "partner": "#CFE36A",
@@ -980,8 +980,8 @@
     "en": "Attention and awareness"
    },
    "line": {
-    "tr": "Dikkatin, uykunun ve nefesin nasıl işlediği.",
-    "en": "How attention, sleep and breathing work."
+    "tr": "Dikkati toplayan, uykuyu düzenleyen ve bedeni sakinleştiren mekanizmalar.",
+    "en": "Attention, sleep and breathing as regulators of focus and rest."
    },
    "color": "#467C35",
    "partner": "#CFE36A",
@@ -999,8 +999,8 @@
     "en": "Mental health"
    },
    "line": {
-    "tr": "Klinik ruhsal sorunları nasıl anlıyor ve tedavi ediyor.",
-    "en": "How clinical mental health problems are understood and treated."
+    "tr": "Ruh sağlığı sorunlarının klinik açıdan tanınması ve tedavi yaklaşımları.",
+    "en": "Clinical perspectives on mental health conditions and their treatment."
    },
    "color": "#357436",
    "partner": "#CFE36A",
@@ -1020,8 +1020,8 @@
     "en": "Brain and behaviour"
    },
    "line": {
-    "tr": "Beyin, kimyasallar ve hormonlar davranış hakkında ne söylüyor.",
-    "en": "What the brain, its chemicals and hormones say about behaviour."
+    "tr": "Beyin yapıları, sinir ileticileri ve hormonların davranışla bağı.",
+    "en": "Brain systems, neurotransmitters and hormones behind human behaviour."
    },
    "color": "#436B21",
    "partner": "#CFE36A",
@@ -1039,8 +1039,8 @@
     "en": "Perception and consciousness"
    },
    "line": {
-    "tr": "Beyin gördüğümüz dünyayı nasıl kuruyor, zihin farkında olmadan neler yapıyor.",
-    "en": "How the brain builds the world we see, and what the mind does without our knowing."
+    "tr": "Beynin gördüğümüz dünyayı kurma biçimi ve farkında olmadan işleyen zihin süreçleri.",
+    "en": "Conscious experience and the mental work running beneath awareness."
    },
    "color": "#0E6A3B",
    "partner": "#CFE36A",
@@ -1058,8 +1058,8 @@
     "en": "Right and wrong"
    },
    "line": {
-    "tr": "Bir davranışı doğru yapan ne: sonuç mu, ödev mi, karakter mi.",
-    "en": "What makes an act right: its outcome, a duty, or character."
+    "tr": "Bir eylemi doğru kılan ölçüt olarak sonuç, ödev ve karakter tartışması.",
+    "en": "Outcomes, duties and character as competing grounds for right action."
    },
    "color": "#0E7F90",
    "partner": "#E6F2EE",
@@ -1076,8 +1076,8 @@
     "en": "Modern dilemmas"
    },
    "line": {
-    "tr": "Yapay zekâdan hayvanlara, bugünün zor ahlak soruları.",
-    "en": "From artificial intelligence to animals: today's hardest moral questions."
+    "tr": "Yapay zekâdan hayvan haklarına, bugünün çetrefilli ahlak tartışmaları.",
+    "en": "Today's toughest ethical debates, from artificial intelligence to animal rights."
    },
    "color": "#00747B",
    "partner": "#E6F2EE",
@@ -1094,8 +1094,8 @@
     "en": "Mind, consciousness and identity"
    },
    "line": {
-    "tr": "Zihin beyinden ibaret mi, bilinç nedir, sen kimsin.",
-    "en": "Is the mind just the brain, what is consciousness, who are you."
+    "tr": "Zihin ile beyin ilişkisi, bilinç ve kişisel kimlik tartışmaları.",
+    "en": "The mind-body problem, consciousness and personal identity."
    },
    "color": "#007A85",
    "partner": "#E6F2EE",
@@ -1113,8 +1113,8 @@
     "en": "Justice, freedom and the state"
    },
    "line": {
-    "tr": "Devlete neden uyarız, adil toplum nasıl olur, özgürlük nerede biter.",
-    "en": "Why we obey the state, what a just society is, where freedom ends."
+    "tr": "Devlet otoritesi, adil toplum düzeni ve özgürlüğün sınırları.",
+    "en": "Political authority, justice and the boundaries of liberty."
    },
    "color": "#20809B",
    "partner": "#E6F2EE",
@@ -1131,8 +1131,8 @@
     "en": "Logic and reasoning"
    },
    "line": {
-    "tr": "İyi bir argüman nasıl kurulur, düşünce nerede tökezler.",
-    "en": "How a good argument is built, and where thinking trips up."
+    "tr": "Sağlam bir argümanın yapısı ve akıl yürütmenin tökezlediği safsatalar.",
+    "en": "Sound arguments, fallacies and where everyday reasoning goes astray."
    },
    "color": "#048187",
    "partner": "#E6F2EE",
@@ -1152,8 +1152,8 @@
     "en": "Ancient Greece and Rome"
    },
    "line": {
-    "tr": "Anadolu'daki ilk filozoflardan Stoacılara, felsefenin doğduğu yer.",
-    "en": "From the first philosophers in Anatolia to the Stoics: where philosophy was born."
+    "tr": "Anadolu'daki ilk doğa filozoflarından Stoacılara, antik felsefe geleneği.",
+    "en": "Ancient philosophy from the earliest thinkers in Anatolia to the Stoics."
    },
    "color": "#037D89",
    "partner": "#E6F2EE",
@@ -1172,8 +1172,8 @@
     "en": "Social structure and inequality"
    },
    "line": {
-    "tr": "Sınıf, eşitsizlik, kuşaklar: toplum nasıl katmanlanır.",
-    "en": "Class, inequality, generations: how a society is layered."
+    "tr": "Toplumsal sınıf, eşitsizlik ve kuşaklar arasındaki katmanlar.",
+    "en": "Class, inequality and generational divides across society."
    },
    "color": "#3F6E9E",
    "partner": "#1A0C07",
@@ -1191,8 +1191,8 @@
     "en": "Family, cities and population"
    },
    "line": {
-    "tr": "Aile nasıl değişiyor, nüfus nasıl yaşlanıyor, şehirler nasıl büyüyor.",
-    "en": "How families change, populations age, and cities grow."
+    "tr": "Aile yapısındaki dönüşüm, yaşlanan nüfus ve büyüyen kentler.",
+    "en": "Changing families, ageing populations and the growth of cities."
    },
    "color": "#5576AF",
    "partner": "#1A0C07",
@@ -1209,8 +1209,8 @@
     "en": "Media and communication"
    },
    "line": {
-    "tr": "Gündem nasıl kurulur, haber nasıl para kazanır.",
-    "en": "How the agenda is set, and how news makes money."
+    "tr": "Gündemin kurulma biçimi ve haber medyasının ekonomik düzeni.",
+    "en": "Agenda-setting and the business model behind news media."
    },
    "color": "#2F648E",
    "partner": "#1A0C07",
@@ -1227,8 +1227,8 @@
     "en": "Culture and tradition"
    },
    "line": {
-    "tr": "Ritüel, hediye, mizah: kültür gündelik hayatı nasıl biçimler.",
-    "en": "Ritual, gifts, humour: how culture shapes everyday life."
+    "tr": "Ritüeller, hediyeleşme ve mizahla gündelik hayatı biçimlendiren kültür.",
+    "en": "Rituals, gift-giving and humour as quiet forces in daily life."
    },
    "color": "#387AA5",
    "partner": "#1A0C07",
@@ -1248,8 +1248,8 @@
     "en": "Crime and order"
    },
    "line": {
-    "tr": "Suç nasıl açıklanır, ceza neye yarar.",
-    "en": "How crime is explained, and what punishment is for."
+    "tr": "Suçun toplumsal nedenleri ve ceza sistemlerinin işlevi.",
+    "en": "The social roots of crime and the purpose of punishment."
    },
    "color": "#4A72A6",
    "partner": "#1A0C07",
@@ -1266,8 +1266,8 @@
     "en": "Law and the state"
    },
    "line": {
-    "tr": "Tapu, mahkeme, miras: sistem nasıl işliyor.",
-    "en": "Deeds, courts, inheritance: how the system works."
+    "tr": "Tapudan mirasa, gündelik hayatta karşılaşılan hukuk düzeni.",
+    "en": "Property deeds, courts and inheritance inside everyday legal systems."
    },
    "color": "#141C47",
    "partner": "#5FE0A8",
@@ -1285,8 +1285,8 @@
     "en": "Politics and government"
    },
    "line": {
-    "tr": "Anayasa, partiler, belediye: devlet nasıl yönetilir.",
-    "en": "Constitutions, parties, city halls: how a state is run."
+    "tr": "Anayasadan belediyelere, devletin ve yerel yönetimin işleyişi.",
+    "en": "Constitutions, parties and city halls in the running of a state."
    },
    "color": "#3D3D74",
    "partner": "#5FE0A8",
@@ -1305,8 +1305,8 @@
     "en": "International relations"
    },
    "line": {
-    "tr": "Devletler nasıl anlaşır, kavga eder, ticaret yapar.",
-    "en": "How states agree, fight and trade."
+    "tr": "Devletler arasındaki diplomasi, çatışma ve uluslararası ticaret dengeleri.",
+    "en": "Diplomacy, rivalry and trade between nations."
    },
    "color": "#232E5E",
    "partner": "#5FE0A8",
@@ -1331,8 +1331,8 @@
     "en": "Ideologies"
    },
    "line": {
-    "tr": "Her biri neyi savunur, nereden çıktı, nasıl değişti.",
-    "en": "What each one stands for, where it came from, how it changed."
+    "tr": "Siyasi akımların temel iddiaları, doğuşu ve zaman içindeki dönüşümü.",
+    "en": "Political ideologies, their origins and how they shifted over time."
    },
    "color": "#203B6B",
    "partner": "#5FE0A8",
@@ -1351,7 +1351,7 @@
    },
    "line": {
     "tr": "Göbeklitepe'den Selçuklulara, Anadolu'nun katman katman tarihi.",
-    "en": "From the first stone temples to the Seljuks: Anatolia's history, layer by layer."
+    "en": "Anatolia's layered history from its earliest stone temples to the Seljuks."
    },
    "color": "#4A1F45",
    "partner": "#F0525E",
@@ -1368,8 +1368,8 @@
     "en": "The Ottomans and the Republic"
    },
    "line": {
-    "tr": "Bugünü anlamak için yakın tarih.",
-    "en": "Recent history, to understand today."
+    "tr": "Bugünü anlamak için Osmanlı'nın kurumları ve son yüzyılları.",
+    "en": "Ottoman institutions and late history as a lens on today."
    },
    "color": "#612C4F",
    "partner": "#F0525E",
@@ -1386,8 +1386,8 @@
     "en": "World history"
    },
    "line": {
-    "tr": "Roma'nın çöküşünden dünya savaşlarına, dünyayı değiştiren olaylar.",
-    "en": "From the fall of Rome to the world wars: the events that changed the world."
+    "tr": "Roma'nın çöküşünden dünya savaşlarına, çağları dönüştüren kırılmalar.",
+    "en": "Turning points from the fall of Rome to the world wars."
    },
    "color": "#512B58",
    "partner": "#F0525E",
@@ -1407,8 +1407,8 @@
     "en": "Ideas and inventions"
    },
    "line": {
-    "tr": "Yazıdan matbaaya, kâğıttan baruta, dünyayı değiştiren buluşlar.",
-    "en": "From writing to printing, paper to gunpowder: the discoveries that changed the world."
+    "tr": "Yazıdan matbaaya, kâğıttan baruta insanlık tarihini değiştiren buluşlar.",
+    "en": "Inventions that reshaped civilisation, from writing and paper to print and gunpowder."
    },
    "color": "#451636",
    "partner": "#F0525E",
@@ -1425,8 +1425,8 @@
     "en": "Ancient civilisations"
    },
    "line": {
-    "tr": "Mezopotamya'dan Roma'ya, ilk büyük uygarlıklar.",
-    "en": "From Mesopotamia to Rome: the first great civilisations."
+    "tr": "Mezopotamya'dan Roma'ya, tarihin ilk büyük uygarlıkları.",
+    "en": "The earliest great civilisations, from Mesopotamia to Rome."
    },
    "color": "#5A2E5A",
    "partner": "#F0525E",
@@ -1446,7 +1446,7 @@
     "en": "The Middle Ages and the Islamic world"
    },
    "line": {
-    "tr": "Bizans, Endülüs, Moğollar: Orta Çağ ve İslam dünyası.",
+    "tr": "Bizans, Endülüs ve Moğollar ekseninde Orta Çağ dünyası.",
     "en": "Byzantium, al-Andalus and the Mongols across the medieval world."
    },
    "color": "#421F49",
@@ -1464,7 +1464,7 @@
     "en": "Modern Turkey"
    },
    "line": {
-    "tr": "Cumhuriyet'in ilk on yıllarından çok partili hayata.",
+    "tr": "Cumhuriyet'in ilk on yıllarından çok partili siyasal hayata geçiş.",
     "en": "From the Republic's first decades to multi-party politics."
    },
    "color": "#4B1B3B",
@@ -1483,8 +1483,8 @@
     "en": "The age of revolutions"
    },
    "line": {
-    "tr": "Fransız Devrimi'nden fabrikalara ve sömürgelere, modern dünyanın kurulduğu çağ.",
-    "en": "From the French Revolution to factories and colonies: the age that made the modern world."
+    "tr": "Fransız Devrimi'nden fabrikalara ve sömürgelere, modern dünyanın kuruluş çağı.",
+    "en": "The French Revolution, factories and empires that forged the modern world."
    },
    "color": "#441A3F",
    "partner": "#F0525E",
@@ -1503,8 +1503,8 @@
     "en": "Architectural styles"
    },
    "line": {
-    "tr": "Bir binaya bakınca dönemini ve derdini okumak.",
-    "en": "Reading a building's period and purpose by looking at it."
+    "tr": "Bir yapının dönemini, malzemesini ve derdini cephesinden okumak.",
+    "en": "Reading a building's era, structure and intent at a glance."
    },
    "color": "#4E2C1C",
    "partner": "#F4EEE6",
@@ -1527,8 +1527,8 @@
     "en": "Building types"
    },
    "line": {
-    "tr": "Cami, han, ev, kale: her yapı türü neden böyle planlanır.",
-    "en": "Mosque, inn, house, castle: why each kind of building is planned as it is."
+    "tr": "Cami, han, ev ve kalelerin işlevlerine göre biçimlenen plan mantığı.",
+    "en": "Mosques, inns, houses and castles, and why each form follows its purpose."
    },
    "color": "#785237",
    "partner": "#F4EEE6",
@@ -1546,8 +1546,8 @@
     "en": "Architects and their works"
    },
    "line": {
-    "tr": "Sinan'dan Le Corbusier'ye, mimarlar ve yapıtları.",
-    "en": "From Sinan to Le Corbusier: architects and what they built."
+    "tr": "Sinan'dan Le Corbusier'ye, mimarlığa yön veren ustalar ve yapıtları.",
+    "en": "Architects and landmark works from Sinan to Le Corbusier."
    },
    "color": "#653C31",
    "partner": "#F4EEE6",
@@ -1564,8 +1564,8 @@
     "en": "Reading architecture"
    },
    "line": {
-    "tr": "Malzeme, ışık, plan, ölçek: bir binayı okumayı öğrenmek.",
-    "en": "Material, light, plan, scale: learning to read a building."
+    "tr": "Malzeme, ışık, plan ve ölçek üzerinden bir yapıyı okuma pratiği.",
+    "en": "Material, light, floor plans and scale as tools for reading architecture."
    },
    "color": "#432216",
    "partner": "#F4EEE6",
@@ -1586,8 +1586,8 @@
     "en": "City and heritage"
    },
    "line": {
-    "tr": "İmar, dönüşüm, restorasyon: şehir nasıl biçimlenir.",
-    "en": "Zoning, renewal, restoration: how a city takes shape."
+    "tr": "İmar, kentsel dönüşüm ve restorasyon kararlarıyla şekillenen şehirler.",
+    "en": "Zoning, renewal and restoration in the shaping of cities."
    },
    "color": "#72463B",
    "partner": "#F4EEE6",
@@ -1604,8 +1604,8 @@
     "en": "The digital world"
    },
    "line": {
-    "tr": "İnternetin, telefonun ve konumun işleyişi.",
-    "en": "How the internet, phones and location work."
+    "tr": "İnternet, akıllı telefonlar ve konum sistemlerinin çalışma prensibi.",
+    "en": "The engineering behind the internet, smartphones and GPS."
    },
    "color": "#0B5D7A",
    "partner": "#9BD34C",
@@ -1623,8 +1623,8 @@
     "en": "Digital security"
    },
    "line": {
-    "tr": "Şifre, parola, oltalama: dijital hayat nasıl korunur.",
-    "en": "Codes, passwords, phishing: how a digital life is kept safe."
+    "tr": "Şifreleme, parolalar ve oltalama karşısında dijital güvenlik.",
+    "en": "Encryption, passwords and phishing in everyday digital security."
    },
    "color": "#2F6F97",
    "partner": "#9BD34C",
@@ -1645,8 +1645,8 @@
     "en": "Artificial intelligence"
    },
    "line": {
-    "tr": "Sohbet botlarının ne olduğu ve nerede çalıştığı.",
-    "en": "What chatbots are and where they work."
+    "tr": "Yapay zekâ ve sohbet botlarının çalışma mantığı ile sınırları.",
+    "en": "Modern AI and chatbots, their mechanics and their limits."
    },
    "color": "#006B81",
    "partner": "#9BD34C",
@@ -1664,8 +1664,8 @@
     "en": "Transport"
    },
    "line": {
-    "tr": "Uçan, giden, taşıyan her şeyin arkasındaki fizik.",
-    "en": "The physics behind everything that flies, drives and carries."
+    "tr": "Uçakları, trenleri ve otomobilleri hareket ettiren mühendislik fiziği.",
+    "en": "The physics and engineering behind planes, trains and cars."
    },
    "color": "#005467",
    "partner": "#9BD34C",
@@ -1682,8 +1682,8 @@
     "en": "Energy"
    },
    "line": {
-    "tr": "Santralden prize, güneşten kombiye enerji.",
-    "en": "Energy from the power plant to the socket, from the sun to the boiler."
+    "tr": "Santralden prize, güneş panelinden kombiye enerji üretimi ve iletimi.",
+    "en": "Energy from power stations and solar panels to the socket at home."
    },
    "color": "#256389",
    "partner": "#9BD34C",
@@ -1701,8 +1701,8 @@
     "en": "Construction"
    },
    "line": {
-    "tr": "Bina, köprü, tünel: şehri ayakta tutanlar.",
-    "en": "Buildings, bridges, tunnels: what keeps a city standing."
+    "tr": "Binaları, köprüleri ve tünelleri ayakta tutan taşıyıcı sistemler.",
+    "en": "The structural systems that keep buildings, bridges and tunnels standing."
    },
    "color": "#0D748B",
    "partner": "#9BD34C",
@@ -1720,8 +1720,8 @@
     "en": "How computers work"
    },
    "line": {
-    "tr": "Bitten algoritmaya, bilgisayarın içinde neler oluyor.",
-    "en": "From bits to algorithms: what goes on inside a computer."
+    "tr": "Bitten işlemciye ve algoritmaya, bilgisayarın iç dünyası.",
+    "en": "Bits, chips and algorithms inside modern computers."
    },
    "color": "#05647E",
    "partner": "#9BD34C",
@@ -1740,8 +1740,8 @@
     "en": "Foundations of engineering"
    },
    "line": {
-    "tr": "Mühendis bir sorunu nasıl çözer, malzemeyi nasıl seçer, hatadan ne öğrenir.",
-    "en": "How an engineer solves a problem, chooses a material and learns from failure."
+    "tr": "Mühendislikte problem çözme, malzeme seçimi ve hatalardan öğrenme.",
+    "en": "Problem-solving, material choice and learning from failure in engineering."
    },
    "color": "#005871",
    "partner": "#9BD34C",
@@ -1758,8 +1758,8 @@
     "en": "Earth and sky"
    },
    "line": {
-    "tr": "Deprem, yağmur, volkan: üzerinde yaşadığımız gezegen.",
-    "en": "Earthquakes, rain, volcanoes: the planet we live on."
+    "tr": "Deprem, yağmur ve volkanlarla yaşayan gezegenimizin dinamikleri.",
+    "en": "Earthquakes, weather and volcanoes on a restless planet."
    },
    "color": "#141C47",
    "partner": "#5FE0A8",
@@ -1777,8 +1777,8 @@
     "en": "Space and physics"
    },
    "line": {
-    "tr": "Evrenin başlangıcından kara deliklere.",
-    "en": "From the beginning of the universe to black holes."
+    "tr": "Evrenin başlangıcından yıldızlara ve kara deliklere kozmos.",
+    "en": "The cosmos from the Big Bang to stars and black holes."
    },
    "color": "#3D3D74",
    "partner": "#5FE0A8",
@@ -1799,8 +1799,8 @@
     "en": "Matter and energy"
    },
    "line": {
-    "tr": "Atomdan ateşe, gündelik hayatın kimyası ve fiziği.",
-    "en": "From atoms to fire: the chemistry and physics of everyday life."
+    "tr": "Atomdan ateşe, gündelik hayatın arkasındaki fizik ve kimya.",
+    "en": "Everyday physics and chemistry, from atoms to fire."
    },
    "color": "#232E5E",
    "partner": "#5FE0A8",
@@ -1818,8 +1818,8 @@
     "en": "Living things and nature"
    },
    "line": {
-    "tr": "Genlerden ekosistemlere, canlılar nasıl yaşar.",
-    "en": "From genes to ecosystems: how living things live."
+    "tr": "Genlerden ekosistemlere, canlıların hayatta kalma ve uyum düzeni.",
+    "en": "From genes to ecosystems, and the machinery of living organisms."
    },
    "color": "#203B6B",
    "partner": "#5FE0A8",
@@ -1837,8 +1837,8 @@
     "en": "Mathematics and data"
    },
    "line": {
-    "tr": "Ortalama, olasılık, büyük sayılar: sayılar neyi söyler, neyi saklar.",
-    "en": "Averages, probability, big numbers: what numbers tell and what they hide."
+    "tr": "Ortalama, olasılık ve büyük sayılarla verinin söyledikleri ve gizledikleri.",
+    "en": "Averages, probability and big numbers, and what statistics reveal or hide."
    },
    "color": "#252353",
    "partner": "#5FE0A8",
@@ -1856,8 +1856,8 @@
     "en": "Environment and sustainability"
    },
    "line": {
-    "tr": "İklim, kirlilik, geri dönüşüm: çevre bilimi ne diyor.",
-    "en": "Climate, pollution, recycling: what environmental science says."
+    "tr": "İklim değişikliği, kirlilik ve geri dönüşüm üzerine çevre biliminin bulguları.",
+    "en": "Climate, pollution and recycling through the lens of environmental science."
    },
    "color": "#333266",
    "partner": "#5FE0A8",
@@ -1879,8 +1879,8 @@
     "en": "How science is done, and how it goes wrong"
    },
    "line": {
-    "tr": "Bilim nasıl yapılır, sahtesi nasıl tanınır.",
-    "en": "How science is done, and how to spot a fake."
+    "tr": "Bilimsel yöntemin işleyişi ve güvenilir kanıtı sahtesinden ayırma yolları.",
+    "en": "Scientific method, evidence and telling real research from pseudoscience."
    },
    "color": "#112954",
    "partner": "#5FE0A8",
@@ -1901,8 +1901,8 @@
     "en": "Music"
    },
    "line": {
-    "tr": "Notadan makama, cazdan arabeske, müzik nasıl kurulur.",
-    "en": "From notes to makam, from jazz to arabesk: how music is built."
+    "tr": "Notadan makama, cazdan arabeske müziğin kurgusu ve armonisi.",
+    "en": "Notes, scales, makam and harmony across musical traditions."
    },
    "color": "#C73A5F",
    "partner": "#A8E6E0",
@@ -1919,8 +1919,8 @@
     "en": "Film and television"
    },
    "line": {
-    "tr": "Film dili, kurgu, Yeşilçam: sinema ve dizi nasıl yapılır.",
-    "en": "Film language, editing, Turkish cinema: how films and series are made."
+    "tr": "Film dili, kurgu ve Yeşilçam'la sinemanın anlatım araçları.",
+    "en": "Framing, editing and cinema history from classic film to Turkish screens."
    },
    "color": "#B6346B",
    "partner": "#A8E6E0",
@@ -1938,8 +1938,8 @@
     "en": "Visual arts"
    },
    "line": {
-    "tr": "Resim, minyatür, heykel: bir eser nasıl okunur.",
-    "en": "Painting, miniature, sculpture: how to read a work of art."
+    "tr": "Resim, minyatür ve heykelde kompozisyonu ve dönemi okumak.",
+    "en": "Reading painting, miniature and sculpture through composition and era."
    },
    "color": "#BD3442",
    "partner": "#A8E6E0",
@@ -1957,8 +1957,8 @@
     "en": "Design and photography"
    },
    "line": {
-    "tr": "Tasarım, yazı karakteri ve fotoğraf nasıl çalışır.",
-    "en": "How design, typefaces and photography work."
+    "tr": "Grafik tasarım, tipografi ve fotoğrafın görsel dili.",
+    "en": "Visual language across graphic design, typography and photography."
    },
    "color": "#D2404D",
    "partner": "#A8E6E0",
@@ -1975,8 +1975,8 @@
     "en": "How language works"
    },
    "line": {
-    "tr": "Sesler, sözcükler, cümleler: dil nasıl çalışır.",
-    "en": "Sounds, words, sentences: how language works."
+    "tr": "Sesler, sözcükler ve cümlelerle insan dilinin iç yapısı.",
+    "en": "Sounds, words and syntax inside human language."
    },
    "color": "#9E1C55",
    "partner": "#C9DA5E",
@@ -1993,8 +1993,8 @@
     "en": "Languages and change"
    },
    "line": {
-    "tr": "Diller nasıl akraba olur, nasıl değişir, nasıl ölür.",
-    "en": "How languages become related, how they change, how they die."
+    "tr": "Dillerin akrabalığı, zamanla değişimi ve kayboluş süreçleri.",
+    "en": "Language families, linguistic change and why languages vanish."
    },
    "color": "#D33A60",
    "partner": "#C9DA5E",
@@ -2011,8 +2011,8 @@
     "en": "Turkish"
    },
    "line": {
-    "tr": "Türkçenin tarihi, dil devrimi ve yazım kuralları.",
-    "en": "The history of Turkish, the language reform and spelling rules."
+    "tr": "Türkçenin tarihsel yolculuğu, dil devrimi ve yazım mantığı.",
+    "en": "The history of Turkish, language reform and spelling conventions."
    },
    "color": "#B8347F",
    "partner": "#C9DA5E",
@@ -2029,8 +2029,8 @@
     "en": "Writing, translation and a second language"
    },
    "line": {
-    "tr": "Yazı sistemleri, çeviri ve yetişkin yaşta yeni bir dil.",
-    "en": "Writing systems, translation and a new language as an adult."
+    "tr": "Yazı sistemleri, çeviri sanatı ve yetişkin yaşta yeni bir dil öğrenmek.",
+    "en": "Writing systems, translation and picking up a new language as an adult."
    },
    "color": "#BA2B51",
    "partner": "#C9DA5E",
@@ -2047,8 +2047,8 @@
     "en": "How religion is studied"
    },
    "line": {
-    "tr": "Din nedir, bilim insanları dinleri nasıl inceler.",
-    "en": "What religion is, and how scholars study religions."
+    "tr": "Din kavramı ve akademinin inanç sistemlerini inceleme yöntemleri.",
+    "en": "The concept of religion and the scholarly study of belief systems."
    },
    "color": "#4A1F45",
    "partner": "#F0525E",
@@ -2068,8 +2068,8 @@
     "en": "World religions"
    },
    "line": {
-    "tr": "Dünya dinleri neye inanır, neler yapar; yorumsuz.",
-    "en": "What the world's religions believe and practise, without taking sides."
+    "tr": "Dünya dinlerinin temel inanç ve pratiklerine tarafsız bir bakış.",
+    "en": "Beliefs and practices of the world's religions, presented neutrally."
    },
    "color": "#612C4F",
    "partner": "#F0525E",
@@ -2086,8 +2086,8 @@
     "en": "Maps and location"
    },
    "line": {
-    "tr": "Harita, enlem, boylam, sınır: dünyayı kâğıda dökmek.",
-    "en": "Maps, latitude, longitude, borders: putting the world on paper."
+    "tr": "Harita, enlem, boylam ve sınırlarla dünyayı kâğıda aktarma sanatı.",
+    "en": "Maps, coordinates and borders in putting the globe onto paper."
    },
    "color": "#3F6E9E",
    "partner": "#1A0C07",
@@ -2106,8 +2106,8 @@
     "en": "People, place and environment"
    },
    "line": {
-    "tr": "İnsanlar nerede yaşar, ne eker, nereye gezer.",
-    "en": "Where people live, what they farm, and where they travel."
+    "tr": "İnsanların yerleştiği, üretim yaptığı ve göç ettiği coğrafyalar.",
+    "en": "Settlement, agriculture and human migration across the globe."
    },
    "color": "#387AA5",
    "partner": "#1A0C07",
@@ -2124,8 +2124,8 @@
     "en": "How the body works"
    },
    "line": {
-    "tr": "Uyku, beyin, bağışıklık: vücudun nasıl çalıştığı.",
-    "en": "Sleep, the brain, immunity: how the body works."
+    "tr": "Uykudan bağışıklığa, insan bedenini ayakta tutan temel sistemler.",
+    "en": "Sleep, the brain and immunity across the body's vital systems."
    },
    "color": "#0E7F90",
    "partner": "#E6F2EE",
@@ -2148,8 +2148,8 @@
     "en": "Diseases"
    },
    "line": {
-    "tr": "Kanserden alerjiye, hastalıklar nasıl oluşur.",
-    "en": "From cancer to allergies: how diseases come about."
+    "tr": "Kanserden alerjiye, hastalıkların bedende ortaya çıkış mekanizmaları.",
+    "en": "The biological mechanisms behind disease, from cancer to allergies."
    },
    "color": "#00747B",
    "partner": "#E6F2EE",
@@ -2168,8 +2168,8 @@
     "en": "How medicine knows"
    },
    "line": {
-    "tr": "Bir ilacın işe yaradığı nasıl anlaşılır, sağlık haberi nasıl okunur.",
-    "en": "How we learn that a treatment works, and how to read a health headline."
+    "tr": "Klinik deneylerle bir tedavinin kanıtlanması ve sağlık haberlerini doğru okumak.",
+    "en": "Clinical evidence for treatments and reading health headlines critically."
    },
    "color": "#15748D",
    "partner": "#E6F2EE",
@@ -2189,8 +2189,8 @@
     "en": "Public health"
    },
    "line": {
-    "tr": "Aşı, sigara, ilk yardım: toplumun sağlığı nasıl korunur.",
-    "en": "Vaccines, smoking, first aid: how a society keeps healthy."
+    "tr": "Aşı, sigara ve ilk yardımla toplum sağlığını koruma bilimi.",
+    "en": "Vaccines, tobacco and first aid in protecting public health."
    },
    "color": "#007A85",
    "partner": "#E6F2EE",
@@ -2208,8 +2208,8 @@
     "en": "Football"
    },
    "line": {
-    "tr": "Ofsayttan transfere, futbolun kuralları ve parası.",
-    "en": "From offside to transfers: the rules and the money of football."
+    "tr": "Ofsayttan transfer piyasasına, futbolun kuralları ve ekonomisi.",
+    "en": "Offside rules, transfer markets and the economics of football."
    },
    "color": "#3A3D5E",
    "partner": "#F5E04A",
@@ -2227,8 +2227,8 @@
     "en": "Sports science"
    },
    "line": {
-    "tr": "Kas, dayanıklılık, sakatlık: antrenman vücuda ne yapar.",
-    "en": "Muscle, endurance, injury: what training does to the body."
+    "tr": "Kas, dayanıklılık ve sakatlık ekseninde antrenmanın bedene etkisi.",
+    "en": "Muscle, endurance and injury in the science of athletic training."
    },
    "color": "#66618A",
    "partner": "#F5E04A",
@@ -2245,8 +2245,8 @@
     "en": "The Olympics and sports history"
    },
    "line": {
-    "tr": "Antik Olimpiyat'tan bugüne, sporun tarihi.",
-    "en": "From the ancient Olympics to today: the history of sport."
+    "tr": "Antik Olimpiyat'tan modern oyunlara sporun tarihi.",
+    "en": "The history of sport from the ancient Olympics to the modern games."
    },
    "color": "#495175",
    "partner": "#F5E04A",
@@ -2263,8 +2263,8 @@
     "en": "Other sports and mind games"
    },
    "line": {
-    "tr": "Formula 1'den satranca, başka sporlar ve zihin oyunları.",
-    "en": "From Formula 1 to chess: other sports and games of the mind."
+    "tr": "Formula 1'den satranca, farklı spor dalları ve zihin oyunları.",
+    "en": "Strategy and mechanics across Formula 1, chess and mind sports."
    },
    "color": "#2A3552",
    "partner": "#F5E04A",
@@ -2281,8 +2281,8 @@
     "en": "How to read literature"
    },
    "line": {
-    "tr": "Edebiyat nedir, şiir ve roman nasıl çalışır.",
-    "en": "What literature is, and how poems and novels work."
+    "tr": "Bir metni edebiyat yapan unsurlar; şiirin ve romanın kurgusu.",
+    "en": "Narrative craft, poetry and what turns text into literature."
    },
    "color": "#5E43B0",
    "partner": "#C9DB9C",
@@ -2299,8 +2299,8 @@
     "en": "Myths and stories"
    },
    "line": {
-    "tr": "Yunan ve Türk mitolojisi, Dede Korkut, Gılgamış ve masallar.",
-    "en": "Greek and Turkic myths, Dede Korkut, Gilgamesh and folk tales."
+    "tr": "Yunan ve Türk mitolojisi, Dede Korkut, Gılgamış ve halk masalları.",
+    "en": "Greek and Turkic mythology, Dede Korkut, Gilgamesh and folk tales."
    },
    "color": "#7B4ABD",
    "partner": "#C9DB9C",
@@ -2318,8 +2318,8 @@
     "en": "Genres"
    },
    "line": {
-    "tr": "Polisiye, bilimkurgu, fantastik: türler nasıl doğdu.",
-    "en": "Crime, science fiction, fantasy: how genres were born."
+    "tr": "Polisiye, bilimkurgu ve fantastik gibi edebiyat türlerinin doğuşu.",
+    "en": "The origins of crime, science fiction and fantasy genres."
    },
    "color": "#603399",
    "partner": "#C9DB9C",
@@ -2336,8 +2336,8 @@
     "en": "Nutrients"
    },
    "line": {
-    "tr": "Şeker, yağ, protein, vitamin: yediğimizin içinde ne var.",
-    "en": "Sugar, fat, protein, vitamins: what is inside the food we eat."
+    "tr": "Şeker, yağ, protein ve vitaminlerin bedende ne işe yaradığı.",
+    "en": "Sugar, fat, protein and vitamins, and what each does in the body."
    },
    "color": "#A8122A",
    "partner": "#A6CF45",
@@ -2363,8 +2363,8 @@
     "en": "How the body uses food"
    },
    "line": {
-    "tr": "Vücut besini nasıl kullanır, açlık ve tokluk nasıl çalışır.",
-    "en": "How the body uses food, and how hunger and fullness work."
+    "tr": "Vücudun besinleri enerjiye çevirmesi ile açlık ve tokluk dengesi.",
+    "en": "Metabolism, energy use and the signals behind hunger and fullness."
    },
    "color": "#C72955",
    "partner": "#A6CF45",
@@ -2381,8 +2381,8 @@
     "en": "Nutrition evidence"
    },
    "line": {
-    "tr": "Beslenme araştırmaları ne gösterir, rehberler nereden çıkar.",
-    "en": "What nutrition studies actually show, and where guidelines come from."
+    "tr": "Beslenme araştırmalarının gerçek sınırları ve diyet rehberlerinin kaynağı.",
+    "en": "What nutrition research actually proves and where dietary guidelines come from."
    },
    "color": "#C52D16",
    "partner": "#A6CF45",
@@ -2400,8 +2400,8 @@
     "en": "Food science"
    },
    "line": {
-    "tr": "İşleme, katkı, pişirme, mayalama: gıdaya ne olur.",
-    "en": "Processing, additives, cooking, fermentation: what happens to food."
+    "tr": "İşleme, katkı maddeleri, pişirme ve mayalanmanın gıdaya etkisi.",
+    "en": "Processing, additives, cooking and fermentation in food science."
    },
    "color": "#960038",
    "partner": "#A6CF45",

@@ -4,7 +4,7 @@ order: 2
 title: How do you know you really understood something?
 description: Every step can look obvious on the page until you close it and try to explain why it works. Try a quick discount puzzle to see where gaps hide.
 date: 2026-12-13
-photo: ozgur-irade
+photo: ogrenme
 course: ogrenme
 ---
 

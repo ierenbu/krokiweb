@@ -91,7 +91,11 @@ const ctx = { cat, byArea, posts, assets, logo, vars, year: new Date().getUTCFul
 for (const id of cfg.heroExamples) if (!ctx.courseById[id]) throw new Error(`site.config heroExamples: "${id}" katalogda yok`);
 for (const col of tpl.COLLECTIONS) for (const id of col.courses) {
   if (!ctx.courseById[id]) throw new Error(`collections: "${id}" katalogda yok`);
-  if (!existsSync(join(ROOT, `src/assets/photos/books/${id}.webp`))) throw new Error(`collections: "${id}" kapak görseli eksik`);
+  if (!existsSync(join(ROOT, `src/assets/cards/square/${id}.webp`))) throw new Error(`collections: "${id}" kapak görseli eksik`);
+}
+for (const a of cat.areas) if (!existsSync(join(ROOT, `src/assets/cards/areas/${a.id}.webp`))) throw new Error(`alan görseli eksik: ${a.id}`);
+for (const c of cat.courses) for (const kind of ['wide', 'square', 'medallions']) {
+  if (!existsSync(join(ROOT, `src/assets/cards/${kind}/${c.id}.webp`))) throw new Error(`kurs görseli eksik: ${kind}/${c.id}`);
 }
 
 /* ---------- sayfalar ---------- */
@@ -138,6 +142,8 @@ out('/_headers', `/*
   Cache-Control: public, max-age=31536000, immutable
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
+/assets/cards/*
+  Cache-Control: public, max-age=604800
 /assets/photos/*
   Cache-Control: public, max-age=604800
 /assets/og/*

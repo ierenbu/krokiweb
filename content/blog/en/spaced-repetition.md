@@ -4,7 +4,7 @@ order: 1
 title: When should you return to something you learned?
 description: Review too soon and it feels effortless; wait too long and the thread is gone. Sketching a stone arch from memory shows how to time the gap.
 date: 2026-12-13
-photo: bellek
+photo: kemer-kubbe
 course: bellek
 ---
 

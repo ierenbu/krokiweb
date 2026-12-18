@@ -4,6 +4,7 @@ order: 1
 title: Haritadan coğrafyayı atan adam
 description: Londra metrosunun 1931’deki ünlü şeması, iyi bir çizimin gücünü eklediklerinden çok dışarıda bıraktıklarından aldığını gösteriyor.
 date: 2026-12-05
+photo: cografya-nedir
 thumb: tube
 ---
 
@@ -19,7 +20,7 @@ Yönetim çizimi ilk başta fazla radikal bulup geri çevirdi. 1933'te deneme ba
 
 Beck'in şeması neden bu kadar rahat okunuyordu? En berrak açıklamalardan biri 1987'de iki bilişsel bilimciden, Jill Larkin ve Herbert Simon'dan geldi. Aynı bilgiyi bir kez düz metinle, bir kez de şemayla kurup insanların o bilgiyle nasıl problem çözdüğünü karşılaştırdılar.
 
-Buldukları fark doğrudan sayfadaki yerleşimle ilgiliydi: şema, bir arada kullanılacak bilgileri gözün önünde yan yana toplar. Düz metinde aynı parçalar satırlara dağılır ve okur her adımda ihtiyaç duyduğu bağlantıyı baştan aramak zorunda kalır. İyi bir şemanın kazancı daha fazla bilgi eklemesinden ziyade bu arama yükünü ortadan kaldırmasıdır.
+Buldukları fark doğrudan sayfadaki yerleşimle ilgiliydi: şema, bir arada kullanılacak bilgileri gözün önünde yan yana toplar. Düz metinde aynı parçalar satırlara dağılır ve okur her adımda ihtiyaç duyduğu bağlantıyı baştan aramak zorunda kalır. İyi bir şemanın kazancı daha fazla bilgi eklemesinden çok bu arama yükünü ortadan kaldırmasıdır.
 
 Makalenin başlığındaki parantez de aynı ölçüde önemlidir: “Bir şema neden (bazen) on bin kelimeye bedeldir”. Bazen. Kalabalık ya da kötü kurgulanmış bir şema, temiz yazılmış bir paragraftan çok daha fazla yorar.
 

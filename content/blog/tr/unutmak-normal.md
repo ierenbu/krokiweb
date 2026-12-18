@@ -4,6 +4,7 @@ order: 4
 title: Unutmak normal. Hatırlamaya çalışmak işe yarar.
 description: Okuduğunun çoğunu ilk saatlerde unutursun. Deneyler, aynı sayfayı bir daha okumak yerine kendine soru sormanın daha çok işe yaradığını gösteriyor.
 date: 2026-12-05
+photo: bellek
 thumb: forgetting
 ---
 

@@ -4,6 +4,7 @@ order: 2
 title: How a short lesson keeps its depth
 description: Cutting a subject down to a few minutes without flattening it comes down to separating extra examples from the mechanism that carries the weight.
 date: 2026-12-05
+photo: dikkat
 thumb: segments
 ---
 
