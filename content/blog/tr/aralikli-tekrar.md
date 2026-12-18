@@ -1,36 +1,36 @@
 ---
 key: spacing
 order: 1
-title: Aralıklı tekrar nasıl yapılır?
-description: Okuduğun bir konuyu ne zaman tekrar etmelisin? Bir taş kemer örneğiyle, hatırladığın kadarıyla başlayıp tekrar aralığını nasıl seçeceğini öğren.
+title: Öğrendiğin bir konuya ne zaman geri dönmelisin?
+description: Yeni öğrendiğin bir şeyi hemen ertesi gün mü tekrar etmeli, bir hafta sonra mı? Taş bir kemeri hafızadan çizerek doğru aralığı nasıl bulacağına bakalım.
 date: 2026-12-13
 photo: bellek
 course: bellek
 ---
 
-Bir taş kemer yapılırken altına ahşap bir kalıp kurulur. Usta tepedeki son taşı yerleştirir. Kalıp söküldüğünde taşlar yerinde kalır.
+Taş bir kemer örülürken altına önce ahşap bir kalıp kurulur. Usta en tepedeki kilit taşını yerine oturtur; kalıp söküldüğünde taşlar harçsız bile düşmeden durur.
 
-Şimdi sayfayı kapattığını düşün. Yarın aynı kemerin önünden geçsen, taşların neden düşmediğini yanındaki birine anlatabilir misin?
+Şimdi sayfayı kapattığını düşün. Yarın sokakta böyle bir kemerin altından geçsen, o taşları havada neyin tuttuğunu yanındaki birine anlatabilir misin?
 
-## İlk tekrar ne zaman olmalı?
+## Araya neden zaman girmeli?
 
-Aralıklı tekrarda aynı konuyla farklı zamanlarda yeniden karşılaşırsın. Araya zaman girince cevabı bulmak biraz zorlaşır. Tam da bu sırada neyi hatırladığını, hangi bağlantıyı kaçırdığını görebilirsin.
+Aralıklı tekrarın mantığı basittir: bir konuyu tek oturuşta üst üste okumak yerine araya günler koyup geri dönmek. Zaman geçince cevabı toparlamak biraz zorlaşır; zaten hangi halkayı kaçırdığını da o zorlanma anı ortaya çıkarır.
 
-Nicholas Cepeda ve çalışma arkadaşları, tekrarlar arasındaki süreyi değiştirip katılımcıların daha sonra ne kadarını hatırladığını ölçtü. Son sınav uzaklaştıkça, iyi sonuç veren tekrar aralığı da genel olarak uzuyordu. Bir hafta sonra kullanacağın bilgiyle aylar sonra hatırlamak istediğin bilgiye aynı takvimi uygulamak zorunda değilsin.
+2008’de Nicholas Cepeda ve ekibi, tekrarlar arasındaki boşluğu değiştirerek insanların bilgiyi ne kadar süre koruduğunu ölçtü. Ortaya net bir denge çıktı: bir bilgiyi ne kadar uzun süre aklında tutmak istiyorsan tekrarların arasındaki süreyi de o kadar açman gerekir. Haftaya kullanacağın bir bilgiyle yıllarca elinin altında kalsın istediğin bir kavram aynı sıklıkta tekrar edilmez.
 
 ## Bir kemeri hafızandan çiz
 
-1. Bugün kemerin kaba bir çizimini yap. Taşların birbirine değdiği yüzeyleri ve iki yandaki dayanakları göster.
-2. Yarın çizimine bakmadan yeniden dene. Taşların ağırlığı hangi yoldan zemine ulaşıyor? Oklarla işaretle.
-3. İki çizimi karşılaştır. Eksik kalan noktaya dön. Birkaç gün sonra bu kez bir köprü fotoğrafı üzerinde aynı yolu bul.
+1. Bugün kâğıda kaba bir kemer çiz. Taşların birbirine yaslandığı yüzeyleri ve iki yandaki ayakları belirt.
+2. Yarın ilk çizimine bakmadan boş bir kâğıtta yeniden dene. Ağırlığın hangi yoldan zemine indiğini oklarla göster.
+3. İki çizimi yan yana koyup atladığın yere bak. Birkaç gün sonra aynı yük akışını gerçek bir köprü fotoğrafı üzerinde bulmayı dene.
 
-Kendini kontrol etmek için şu ayrıntıya bak. Her taş komşusuna basınç uygular. Yük kemer boyunca iki yandaki dayanaklara iletilir. Dayanaklar dışarı doğru itilmeye de karşı koyar. Çiziminde bütün oklar dümdüz aşağı iniyorsa bir sonraki tekrarda bu yatay itkiye odaklanabilirsin.
+Çizimini kontrol ederken şu detaya dikkat et: kemerdeki her taş yanındakine basınç uygular ve yükü kemer eğrisi boyunca iki yandaki ayaklara iletir. Ayaklar yalnızca yukarıdan binen ağırlığı taşımaz, kemerin yanlara doğru açılmasını da tutar. İlk çiziminde okların hepsi dümdüz aşağı iniyorsa bir sonraki tekrarda bakacağın nokta tam burasıdır.
 
-## Aralığı nasıl ayarlarsın?
+## Aralığı kendine göre ayarlamak
 
-Cevap hemen geliyorsa bir sonraki denemeyi biraz ertele. Başlayacak bir yer bile bulamıyorsan örneğe dönüp daha yakın bir tarih seç. Yukarıdaki takvim ilk deneme için bir öneri. Ne zaman yeniden bakacağını, kendi çizimindeki eksik sana söyleyecek.
+Açıklama hiç düşünmeden aklına geliyorsa bir sonraki denemeyi biraz daha ileri at. Nereden başlayacağını bile çıkaramıyorsan kaynağa dönüp arayı kısalt. Doğru zamanı ezbere bir gün sayısından çok, boş kâğıtta takıldığın yer gösterir.
 
-Bir sonraki okumanda [kendi kendine açıklama yöntemini](/blog/kendi-kendine-aciklama/) de deneyebilirsin.
+Okurken hangi adımı kaçırdığını daha ilk gün yakalamak istersen [bir konuyu gerçekten anladığını nereden bilirsin?](/blog/kendi-kendine-aciklama/) yazısına da bakabilirsin.
 
 ## Kaynaklar
 

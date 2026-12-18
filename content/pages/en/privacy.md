@@ -9,19 +9,19 @@ updated: 2026-12-13
 <p class="draft">Draft · Legal name, address and registration pending.</p>
 <p> This policy covers the kroki iPhone app (App Store name: kroki - learn wisely) and this website. </p>
 <h2>In short</h2>
-<p> We collect only what the app needs to work: your e-mail address for your account; your progress, notes and saved items so you can pick up where you left off; and the status of your subscription. The app has no ads and no advertising or tracking software. We do not sell your data or share it with anyone for advertising. </p>
+<p> We collect only what the app needs to work: your email address for your account; your progress, notes and saved items so you can pick up where you left off; and the status of your subscription. The app has no ads and no advertising or tracking software. We do not sell your data or share it with anyone for advertising. </p>
 <h2>What we collect</h2>
 <table class="tbl"> <thead>
 <tr> <th>Data</th> <th>Why</th> </tr> </thead>
-<tr> <td> <strong>Account:</strong> your e-mail address (with Sign in with Apple this may be Apple’s private relay address), your name, and how you sign in (Apple, Google, or a 6-digit code sent to your e-mail). We do not store passwords. </td> <td>To create your account and recognise you</td> </tr>
+<tr> <td> <strong>Account:</strong> your email address (with Sign in with Apple this may be Apple’s private relay address), your name, and how you sign in (Apple, Google, or a 6-digit code sent to your email). We do not store passwords. </td> <td>To create your account and recognise you</td> </tr>
 <tr> <td> <strong>Learning records:</strong> the chapters you finished, the lines you highlighted, your notes, review cards and your list. </td> <td>To let you continue where you left off and to keep your records in sync across devices</td> </tr>
 <tr> <td> <strong>Subscription status:</strong> whether your subscription is active, your plan, expiry and renewal information, and when your trial started. Your card and payment details stay with Apple; we never receive them. </td> <td>To verify your subscription and open the courses</td> </tr>
-<tr> <td><strong>Newsletter preference:</strong> only if you opted in.</td> <td>To send you the e-mail newsletter</td> </tr>
+<tr> <td><strong>Newsletter preference:</strong> only if you opted in.</td> <td>To send you the email newsletter</td> </tr>
 <tr> <td> <strong>Feedback:</strong> the note you send from the app, the screen you were on and its screenshot, your device model and iOS version. </td> <td>To find and fix what you reported</td> </tr>
-<tr> <td> <strong>Crash and performance logs:</strong> technical details of the error, device model, iOS and app version. These logs never include your name, e-mail, account ID, screenshots or anything you typed. </td> <td>To fix the app</td> </tr>
-<tr> <td> <strong>Security counters:</strong> request counts and a hash of the e-mail code, to prevent abuse. </td> <td>To protect accounts and the server</td> </tr> </table>
+<tr> <td> <strong>Crash and performance logs:</strong> technical details of the error, device model, iOS and app version. These logs never include your name, email, account ID, screenshots or anything you typed. </td> <td>To fix the app</td> </tr>
+<tr> <td> <strong>Security counters:</strong> request counts and a hash of the email code, to prevent abuse. </td> <td>To protect accounts and the server</td> </tr> </table>
 <p> The interests, level, daily goal and reminder time you choose when you first open the app are stored only on your phone. Reminders are your phone’s own local notifications; no notification address is sent to us for them. </p>
-<p> Before you create an account, the app gives you an anonymous ID with no name or e-mail attached; when you create an account, your records move from that ID to your account. </p>
+<p> Before you create an account, the app gives you an anonymous ID with no name or email attached; when you create an account, your records move from that ID to your account. </p>
 <h2>Collection and legal grounds</h2>
 <p> We collect data electronically through the app, this site, email and subscription services. We process account, learning and subscription records to enter into and perform our contract, and mandatory records to meet legal obligations. We rely on legitimate interests for security and diagnostics where your rights do not override them. You can withdraw newsletter consent at any time. </p>
 <p class="ph"> [Confirm the legal basis and safeguards for international transfers under Article 9 of the Turkish data protection law.] </p>
@@ -33,7 +33,7 @@ updated: 2026-12-13
 <tr> <td>Google (Firebase)</td> <td>Sign-in, database and server; Sign in with Google</td> </tr>
 <tr> <td>RevenueCat</td> <td>Verifying your subscription (your account ID and purchase record)</td> </tr>
 <tr> <td>Sentry</td> <td>Crash and performance logs with no personal data</td> </tr>
-<tr> <td>Resend</td> <td>Delivering the sign-in code to your e-mail</td> </tr>
+<tr> <td>Resend</td> <td>Delivering the sign-in code to your email</td> </tr>
 <tr> <td>Cloudflare</td> <td>Serving course images</td> </tr>
 <tr> <td>GitHub</td> <td>Storing the feedback you send, in a private repository</td> </tr> </table>
 <p> These providers’ servers are in the European Union and the United States, so your data may be processed in those countries. </p>
@@ -54,4 +54,4 @@ updated: 2026-12-13
 <p> <strong>Data controller:</strong> <span class="ph" lang="en">[To confirm: legal name of the company or sole trader]</span> </p>
 <p> <strong>Address:</strong> <span class="ph" lang="en">[To confirm: postal address]</span> </p>
 <p> <strong>Tax / registry no.:</strong> <span class="ph" lang="en">[To confirm: tax or registry number]</span> </p>
-<p> <strong>E-mail:</strong> <a href="mailto:info@learnwithkroki.com">info@learnwithkroki.com</a> </p> </div>
+<p> <strong>Email:</strong> <a href="mailto:info@learnwithkroki.com">info@learnwithkroki.com</a> </p> </div>

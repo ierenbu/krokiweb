@@ -1,36 +1,36 @@
 ---
 key: spacing
 order: 1
-title: How to use spaced repetition
-description: When should you revisit something you’ve learned? Sketch a stone arch from memory, check what you missed and use the result to plan your next review.
+title: When should you return to something you learned?
+description: Review too soon and it feels effortless; wait too long and the thread is gone. Sketching a stone arch from memory shows how to time the gap.
 date: 2026-12-13
 photo: bellek
 course: bellek
 ---
 
-As a mason builds a stone arch, a wooden frame holds up the stones. The mason sets the final stone at the crown. The frame comes away and the stones stay put.
+While a stone arch is being built, a wooden frame holds the stones from underneath. Once the mason drops the final keystone into the crown, the wooden frame comes away and the arch stands on its own.
 
-Imagine walking past that arch tomorrow. Could you explain to a friend why the stones don’t fall?
+Imagine walking past an arch like that tomorrow. Could you explain to a friend why the stones stay up?
 
-## When should you review?
+## Why leave a gap?
 
-Spaced repetition means returning to a subject on separate occasions. A little time away makes the explanation harder to retrieve. That effort can reveal exactly where you’ve lost the thread.
+Spaced repetition means letting a little time pass before coming back to a subject, rather than reading it twice in one sitting. Time makes the explanation slightly harder to pull back from memory, and that effort exposes the exact link you missed.
 
-Nicholas Cepeda and colleagues varied the gap between study sessions and tested how much people remembered later. In general, the further away the final test, the longer the gap that worked well. Something you need next week deserves a different schedule from something you want to remember next year.
+In 2008 Nicholas Cepeda and his colleagues varied the delay between study sessions and measured how much people retained later on. A clear pattern emerged: the longer you want knowledge to last, the wider the gap between reviews should be. Facts you need next week call for a tighter rhythm than a concept you want to keep for years.
 
 ## Draw an arch from memory
 
-1. Sketch the arch today. Include the joints between the stones and the supports on either side.
-2. Tomorrow, hide the sketch and try again. How does the weight reach the ground? Add arrows.
-3. Compare the drawings and check whatever you left out. A few days later, try tracing the same path on a photograph of a bridge.
+1. Sketch a rough arch today, showing the joints between the stones and the piers on both sides.
+2. Tomorrow, put that page away and draw it again from scratch. Mark with arrows how the weight reaches the ground.
+3. Lay the two sketches side by side and inspect what dropped out. A few days later, trace the same load path on a photograph of a real bridge.
 
-Here’s one way to check your sketch. Each stone presses against its neighbours. The load travels along the arch to the supports on either side. Those supports also resist an outward push. If all your arrows point straight down, you have a good place to start next time.
+When you check your drawing, look at the direction of the arrows. Each stone presses against its neighbours, sending the load down along the curve into the piers on either side. Those piers do more than hold vertical weight; they resist an outward push as well. If every arrow in your first sketch pointed straight down, you know what to watch for next time.
 
-## Adjusting the interval
+## Finding your own interval
 
-If the explanation comes easily, wait a little longer. If you can’t even get started, revisit the example and try again sooner. Treat this schedule as a first attempt. Your drawing will tell you what needs attention.
+If the whole mechanism comes back without effort, push the next review further out. If you struggle to start, revisit the source and shorten the gap. What slipped out of your sketch is a far better guide than a fixed calendar.
 
-For another way to check your understanding, try [explaining each step to yourself](/en/blog/self-explanation/).
+For a simple way to catch hidden gaps on your very first read, see [how do you know you really understood something?](/en/blog/self-explanation/).
 
 ## Sources
 

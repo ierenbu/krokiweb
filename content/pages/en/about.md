@@ -1,29 +1,31 @@
 ---
 key: about
 title: About
-lead: Have you ever stood beneath a stone arch, looked up, and wondered what keeps all that weight in place?
-description: What kroki is, where its name comes from, and how each short, interactive visual course is built.
+lead: Have you ever stood beneath a stone arch, looked up and wondered what keeps all that weight in place?
+description: How kroki selects what is worth learning in a field and orders the questions inside each interactive visual course so hard topics become clear.
 band: true
 ---
 
-## A second glance at the everyday
+## A second look at familiar things
 
-Once you see how the keystone at the crown pushes every stone against the next, you start noticing arches on the next street too. A building, a cut in a film, a chart in the news, or a price tag stops being background noise and turns into a mechanism you can actually read.
+Once you see how the keystone at the top of an arch presses every stone against its neighbour, you start noticing arches on the next street too. A building, a cut in a film, a chart in the news or a price tag becomes something whose logic you can follow for yourself.
 
-That second glance is what we want to stay with you after a kroki course. Instead of condensing someone else’s book, each course teaches the subject itself from first principles, with no background needed.
+kroki does not condense someone else’s book. Each course teaches the subject itself from the ground up, with no background required.
 
-## Inside a course
+## Two deliberate choices
 
-Every course starts from one clear question. You open on a visual map of the whole topic, then move through interactive drawings step by step—adjusting a piece, testing your intuition, and seeing what happens right on screen.
+When you want to understand an unfamiliar subject, the hardest part is often knowing where to begin. kroki makes two choices for you: within a field, which courses belong together, and within a single course, which question prepares you for the next step.
 
-Every lesson keeps its textbooks, institutional publications, and peer-reviewed studies open in its Sources sheet. Courses read in English and Turkish, completely ad-free.
+Every course starts from one clear question. You see a map of the whole topic first, then move step by step through interactive drawings, testing your intuition, adjusting a variable and watching what changes on screen.
+
+Every lesson lists the textbooks, institutional publications and peer-reviewed studies behind it right in its menu. All courses are available in English and Turkish, without ads.
 
 ## Where the name comes from
 
-*kroki* is the Turkish word for a quick sketch map—borrowed from the French *croquis*. It has no scale and leaves out the side streets, yet it gets you where you are going because every turn that matters is right there. Understanding a complex subject works the same way: see the whole sketch first, and the details fall into place.
+*kroki* is the Turkish word for a quick sketch map, borrowed from the French *croquis*. It has no scale and leaves out the side streets, yet it gets you where you are going because every turn that matters is marked. Understanding a difficult subject works the same way: see the main lines first, and the details fall into place.
 
 [Browse all courses](/en/catalog/) or [read our essays on learning](/en/blog/).
 
 ## Get in touch
 
-If you have a suggestion, a correction, or a question, write to [{email}](mailto:{email}).
+For suggestions, corrections or questions, write to [{email}](mailto:{email}).

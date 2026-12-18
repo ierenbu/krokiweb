@@ -184,7 +184,7 @@ const courseCard = (ctx, lang, c, cat) => {
 function moonOrbitDiagram(lang) {
   const earth = lang === 'tr' ? 'Dünya' : 'Earth';
   const moon = lang === 'tr' ? 'Ay' : 'Moon';
-  return `<svg class="orbit-svg" viewBox="0 0 220 120" role="img" aria-label="${lang === 'tr' ? 'Ayın eşzamanlı dönüş yörüngesi' : 'Tidal locking orbit of the Moon'}">
+  return `<svg class="orbit-svg" viewBox="0 0 220 120" role="img" aria-label="${lang === 'tr' ? 'Ay’ın eşzamanlı dönüş yörüngesi' : 'Tidal locking orbit of the Moon'}">
     <circle class="orbit-path" cx="110" cy="60" r="44"/>
     <circle class="orbit-earth" cx="110" cy="60" r="17"/>
     <text class="orbit-lbl" x="110" y="63.5" text-anchor="middle">${earth}</text>
@@ -267,8 +267,8 @@ export function home(ctx, lang) {
       field: tr ? 'Sinema' : 'Cinema',
       q: tr ? 'Gözün ilk nereye takıldı?' : 'What caught your eye first?',
       answer: tr
-        ? 'Kişiyi kadrajın dışında bırakınca manzara sana nasıl görünüyor?'
-        : 'Leave the figure out of the frame—how does the landscape feel now?',
+        ? 'Eşikteki tek silüet bakışı ilk anda kendine çeker ve taş kemerin ölçeğini kurar. Onu kadrajdan çıkardığında sahnenin büyüklük hissi de odak noktası da değişir.'
+        : 'The lone figure in the archway catches your eye first and gives the stone its scale. Crop the figure out, and both the scale and the focus of the shot shift.',
       courseId: 'film-dili',
       x: 870,
       y: 703,
@@ -461,7 +461,7 @@ function endBand(lang) {
   <h2>${tr ? 'kroki’yi indir' : 'Get kroki'}</h2>
   <p>${tr ? 'Tüm kurslar Türkçe ve İngilizce, reklamsız.' : 'All courses in English and Turkish, without ads.'}</p>
   ${cta(lang)}
-  <small>${tr ? 'Kurslar abonelikle açılır. Uygun kullanıcılar için yıllık planda 7 gün ücretsiz deneme vardır; aylık plan denemesiz başlar.' : 'Courses require a subscription. Eligible yearly subscribers start with a 7-day free trial; the monthly plan begins immediately without a trial.'} <a href="${R.terms[lang]}">${T[lang].footer.terms}</a></small></div></section>`;
+  <small>${tr ? 'Kurslar abonelikle açılır. Yıllık planda yeni aboneler için ilk 7 gün ücretsizdir; aylık plan doğrudan başlar.' : 'Courses require a subscription. New yearly subscribers start with a 7-day free trial; the monthly plan starts right away.'} <a href="${R.terms[lang]}">${T[lang].footer.terms}</a></small></div></section>`;
 }
 
 const postCard = (lang, p) => `<a class="post-card reveal" href="${R.post(lang, p.slug)}"><div class="post-fig" aria-hidden="true">${p.photo ? `<img src="/assets/photos/${p.photo}.webp" width="480" height="480" alt="" loading="lazy">` : p.thumb || ''}</div><div class="post-card-txt"><p class="eyebrow">${date(p.date, lang)} · ${fill(T[lang].blog.read, { m: p.minutes })}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;

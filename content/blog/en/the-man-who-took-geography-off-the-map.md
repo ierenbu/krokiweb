@@ -2,42 +2,42 @@
 key: gorsel-dusunme
 order: 1
 title: The man who took geography off the map
-description: Visual thinking is not about drawing well. The London Underground map shows that a drawing works because of what it leaves out.
+description: Harry Beck’s 1931 London Underground diagram shows why a good visual works through what it leaves out as much as what it keeps.
 date: 2026-12-05
 thumb: tube
 ---
 
-In 1931 Harry Beck, a junior draughtsman in the signal engineers' office of the London Underground, brought his employer a new map. Until then, Underground maps sat on top of the real map of the city. Lines bent the way streets bend. Stations in the centre crowded each other, and the far ones were scattered to the edge of the sheet.
+In 1931 Harry Beck, a junior engineering draughtsman in the London Underground signal office, brought management an unusual map. Until then, Underground maps were drawn directly over the real geography of London. Lines twisted like surface streets, central stations crowded on top of one another, and outer stops drifted to the margins of the sheet.
 
-Beck straightened all of it. He drew the lines with horizontals, verticals and 45-degree diagonals only, joined by tight curves. He did not bother to make the map geographically accurate. What was left answered one question: how do I get from here to there?
+Beck straightened the network the way an electrical circuit diagram straightens wires. He used only horizontals, verticals and 45-degree diagonals, joined by tight bends, and let true geographic distance go. What remained answered the rider’s one real question: how do I get from this station to that one?
 
-The Underground turned the design down at first as too “radical”. It went into print in 1933. Almost every metro map in the world today is a descendant of that idea.
+Management initially turned the idea down as too radical. When a trial print ran in 1933, passengers adopted it immediately. Nearly every transit map in the world today descends from Beck’s sketch.
 
-[[figure tube | On the left, the lines as they lie in the city. On the right, the same stations drawn with horizontals, verticals and 45-degree lines only. A schematic example, not a real line.]]
+[[figure tube | On the left, the lines as they lie in the city. On the right, the same stations connected with horizontals, verticals and 45-degree lines only. A schematic example rather than a real line.]]
 
-## A drawing shortens the search
+## Diagrams shorten the search
 
-Why did Beck's map work? One of the tidiest answers came in 1987 from two cognitive scientists, Jill Larkin and Herbert Simon. They wrote the same information once as sentences and once as a diagram, and compared how a person would solve a problem with each.
+Why did Beck’s diagram read so effortlessly? One of the sharpest explanations came in 1987 from cognitive scientists Jill Larkin and Herbert Simon. They set up the exact same information once in prose and once as a diagram, then compared what a person had to do to solve problems with each.
 
-Roughly, they found this: a diagram puts the pieces of information that are used together next to each other on the page. In sentences the same pieces are spread across lines, and the reader has to find them again at every step. A good diagram does not say more. It makes the search shorter.
+Their answer came down to spatial grouping: a good diagram places pieces of information that belong together right next to each other on the page. In prose, those same facts sit lines apart, forcing the reader to hunt through memory and text at every step. The diagram earns its keep by cutting out that search.
 
-The brackets in their title matter too: “Why a Diagram is (Sometimes) Worth Ten Thousand Words”. Sometimes. A badly drawn diagram is harder work than a well-written paragraph.
+The parentheses in their paper’s title deserve equal weight: “Why a Diagram is (Sometimes) Worth Ten Thousand Words”. Sometimes. A cluttered diagram makes the reader work harder than a clear paragraph ever would.
 
-## Words and pictures, together
+## Words and drawings side by side
 
-The educational psychologist Richard Mayer calls his version the multimedia principle: people learn better from words and pictures than from words alone.
+Educational psychologist Richard Mayer’s multimedia principle points to the same mechanism: people understand an unfamiliar system far better when words and visuals work together than from prose alone.
 
-The word to notice is “and”. The picture does not replace the words. It stands next to them. A drawing on its own is often a riddle. A paragraph on its own makes you do the drawing in your head. Side by side, each covers for the other.
+The operative word is *together*. Left completely on its own, a diagram easily turns into a puzzle; left on its own, a dense paragraph forces you to build the entire diagram inside your head. Placed side by side, each carries what the other handles poorly.
 
-## What a kroki leaves out
+## What a kroki leaves out on purpose
 
-Turkish has a good word for this. *kroki* comes from the French *croquis*. One of its meanings in the Turkish Language Association's dictionary is a map without scale, drawn to tell someone how to get somewhere.
+Turkish has a word built for this idea. Borrowed from the French *croquis*, *kroki* refers to an unscaled sketch map drawn to show someone the way.
 
-Without scale means incomplete on purpose. The kroki on the back of a wedding invitation has no trees, no building colours, no true street lengths. It has the pharmacy on the corner, because that is where you turn.
+Unscaled means selective on purpose. A hand-drawn kroki on the back of an invitation omits park trees, building façades and exact street lengths, while keeping the bakery on the corner because that is where you turn right.
 
-We ask the same thing when we draw a lesson: on this screen, which corner does the reader turn at? If the lesson is about an arch, we draw the path the load takes down to the feet, and not the pattern of the stones. If it is about the blind spot, we draw the place at the back of the eye where the nerve leaves, and not the eyelashes.
+Every screen in a kroki course is drawn around the same question: where is the turn on this step? When the subject is a stone arch, the drawing traces how weight travels down into the piers and leaves decorative stonework out. When the subject is the blind spot, all you need is the gap where the optic nerve exits the retina.
 
-Visual thinking is mostly a matter of leaving things out. Beck's map did not last because it was pretty. It lasted because it dropped everything the rider did not need.
+Visual explanation is largely the craft of subtraction. Beck’s map endured because he had the nerve to clear away everything a passenger standing on a platform did not need.
 
 ## Sources
 

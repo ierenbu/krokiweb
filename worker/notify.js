@@ -6,10 +6,10 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 // Betik çalışmayan tarayıcıda form düz POST ile gelir; o zaman JSON yerine küçük bir sayfa döneriz.
 const TEXT = {
-  tr: { ok: 'Tamam. Kroki çıktığı gün sana yazacağız.', invalid_email: 'Bu adres eksik görünüyor. Geri dönüp bir daha bakar mısın?', not_configured: 'Şu an kaydedemedik. Bize info@learnwithkroki.com adresinden yazabilirsin.', back: 'Siteye dön', home: '/' },
-  en: { ok: 'Done. We’ll email you the day Kroki is out.', invalid_email: 'That address looks incomplete. Could you go back and check it?', not_configured: 'We couldn’t save that right now. You can write to us at info@learnwithkroki.com.', back: 'Back to the site', home: '/en/' },
+  tr: { ok: 'Tamam. kroki çıktığı gün sana yazacağız.', invalid_email: 'Bu adres eksik görünüyor. Geri dönüp bir daha bakar mısın?', not_configured: 'Şu an kaydedemedik. Bize info@learnwithkroki.com adresinden yazabilirsin.', back: 'Siteye dön', home: '/' },
+  en: { ok: 'Done. We’ll email you the day kroki is out.', invalid_email: 'That address looks incomplete. Could you go back and check it?', not_configured: 'We couldn’t save that right now. You can write to us at info@learnwithkroki.com.', back: 'Back to the site', home: '/en/' },
 };
-const page = (lang, key, status) => { const t = TEXT[lang]; return new Response(`<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Kroki</title>
+const page = (lang, key, status) => { const t = TEXT[lang]; return new Response(`<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>kroki</title>
 <body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#EEEEE8;color:#17181C;font:18px/1.5 system-ui,sans-serif"><main style="max-width:28em;padding:32px"><p style="font-size:24px;font-weight:700;line-height:1.25">${t[key] || t.not_configured}</p><p><a style="color:inherit" href="${t.home}">${t.back}</a></p></main></body></html>`,
   { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } }); };
 

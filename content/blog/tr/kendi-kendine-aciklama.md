@@ -1,34 +1,34 @@
 ---
 key: explanation
 order: 2
-title: Okuduğunu anladığını nasıl sınarsın?
-description: Kendi kendine açıklama yöntemini bir indirim hesabında dene. Bir çözümün her adımını gerekçelendirmek, nerede takıldığını görmene yardımcı olur.
+title: Bir konuyu gerçekten anladığını nereden bilirsin?
+description: Çözüme bakarken her adım tanıdık gelir, sayfayı kapatınca takılırsın. Küçük bir yüzde hesabıyla aradaki boşluğu nasıl yakalayacağına bakalım.
 date: 2026-12-13
 photo: ozgur-irade
 course: ogrenme
 ---
 
-Bir mağaza önce fiyatı yüzde 20 artırıyor. Ardından aynı ürüne yüzde 20 indirim yapıyor. Ürün ilk fiyatına döndü mü?
+Bir mağaza önce ürünün fiyatına yüzde 20 zam yapıyor. Bir hafta sonra aynı ürüne yüzde 20 indirim uyguluyor. Fiyat başladığı yere döndü mü?
 
-Kâğıda bir cevap yaz. Altına da neden böyle düşündüğünü ekle. Cevabı kontrol ederken en çok o ikinci satır işine yarayacak.
+Kâğıda tahminini yaz. Hemen altına da tek cümleyle neden öyle düşündüğünü ekle. Birazdan cevaba baktığında asıl işine yarayacak satır o ikinci satır olacak.
 
-## Çözümün hangi adımında durmalı?
+## Neden başladığı yere dönmedi?
 
-100 liralık bir ürün düşün. Zamdan sonra etikette 120 lira yazıyor. İndirim 120 liranın yüzde 20’si kadar, yani 24 lira. Son fiyat 96 lira.
+Başlangıç fiyatı 100 lira olsun. Yüzde 20 zamdan sonra etikette 120 lira yazar. İndirim ise bu yeni fiyatın, yani 120 liranın yüzde 20’si kadardır: 24 lira düşer ve fiyat 96 liraya iner.
 
-Şimdi hesabı kapat. İki yüzde de aynı olduğuna göre neden biri 20, diğeri 24 lira etti? Bu soruyu cevaplarken zamla birlikte değişen şeyi, yüzdenin hangi tutar üzerinden hesaplandığını, kendi cümlenle söylemiş olursun.
+Şimdi sayıları kapatıp aradaki farkı kendi cümlenle söylemeyi dene. İki işlemde de oran yüzde 20 olduğu hâlde neden biri 20 lira ekledi, diğeri 24 lira sildi? Cevabı kurarken iki adım arasında neyin değiştiğini adlandırmış olursun: ilk oran 100 liraya, ikinci oran 120 liraya uygulandı.
 
-## Kendi kendine açıklama neden işe yarar?
+## Adımın nedenini kendi cümlenle kurmak
 
-Michelene Chi ve çalışma arkadaşları, fizik problemlerinin çözümlerini inceleyen öğrencilerin sesli düşünürken söylediklerini kaydetti. Yeni sorularda daha başarılı olan öğrenciler, çözüm adımlarını bildikleri ilkelerle daha sık ilişkilendiriyordu. Ayrıca hangi adımı anlamadıklarını daha iyi fark ediyorlardı.
+1989’da bilişsel bilimci Michelene Chi ve ekibi, fizik sorularının çözümlerini inceleyen öğrencilerden sesli düşünmelerini istedi. Daha sonra yeni sorularda başarılı olan öğrencilerin ortak bir alışkanlığı vardı: her adımda “bu satır nereden çıktı?” diye sorup işlemi bildikleri bir ilkeye bağlıyorlardı. Nerede takıldıklarını da daha sayfa açıkken fark ediyorlardı.
 
-Bir çözümü okurken bunu denemek için her satırda durmana gerek yok. İki satır arasındaki geçiş sana çok açık göründüğünde şu soruyu sor. “Bu adımı atabilmek için neyi bilmem gerekiyordu?”
+Bunu denemek için her paragrafta durman gerekmez. Gözüne fazla tanıdık ya da fazla kolay görünen bir geçişte tek bir soru yeter: “Bu adımı atabilmek için neyi bilmem gerekiyordu?”
 
-## Sırayı değiştirirsen ne olur?
+## Sırayı tersine çevirirsen ne değişir?
 
-Bu kez önce yüzde 20 indirim yap, sonra fiyatı yüzde 20 artır. İlk işlemden sonra 80 lira kalır. Artış 16 lira eder. Sonuç yine 96 lira. Aynı sonuca nasıl ulaştığını birine anlatmayı dene. Takıldığın yer, yeniden okuyacağın satırı gösterir.
+Bu kez aynı 100 liralık ürüne önce yüzde 20 indirim yap, ardından yüzde 20 zam ekle. İndirimden sonra fiyat 80 liraya düşer; onun yüzde 20’si olan 16 lira eklendiğinde sonuç yine 96 lira çıkar.
 
-Bu soruyu yarın tekrar çözmek istersen [aralıklı tekrar için örnek bir plan](/blog/aralikli-tekrar/) da var.
+İki hesabın da neden aynı sayıda buluştuğunu karşında biri varmış gibi anlatmayı dene. Cümlenin teklediği yer, dönüp yeniden bakacağın adımı gösterir. Birkaç gün sonra aynı mantığı kâğıtsız kurup kuramadığını görmek için [tekrar aralığı yazısına](/blog/aralikli-tekrar/) da göz atabilirsin.
 
 ## Kaynaklar
 

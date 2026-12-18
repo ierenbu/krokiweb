@@ -62,6 +62,13 @@ for (const f of files.filter(f => /\.(html|css|js|svg|xml)$/.test(f))) {
     if (/<form[\s>]|data-notify|\/api\/notify|haber ver|notify me/i.test(s)) bad(f, 'bildirim formu izi');
   }
 }
+for (const wf of ['worker/index.js', 'worker/notify.js']) {
+  const wp = join(DIST, '..', wf);
+  if (existsSync(wp)) {
+    const ws = readFileSync(wp, 'utf8').replace(/\/\/.*$/gm, '');
+    if (/\bK[rR][oO][kK][iİ]/u.test(ws)) problems.push(`${wf}: büyük harfle Kroki yazımı`);
+  }
+}
 
 // Yeni ana sayfa (TR + EN) yapısal denetimi
 for (const homePath of ['/index.html', '/en/index.html']) {

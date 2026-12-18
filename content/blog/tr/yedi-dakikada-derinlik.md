@@ -1,56 +1,56 @@
 ---
 key: yedi-dakika
 order: 2
-title: Kısa bir derste neyi tutar, neyi çıkarırız?
-description: Kısa ders ile sığ ders aynı şey değil. Bir konuyu birkaç dakikaya indirirken neyin gidebileceğini ve neyin kalmak zorunda olduğunu nasıl ayırdığımızı anlatıyoruz.
+title: Kısa bir ders sığlaşmadan nasıl kurulur?
+description: Bir konuyu birkaç dakikaya indirirken derinliği koruyan şey, hangi ayrıntının gidebileceğini ve hangi mekanizmanın kalmak zorunda olduğunu ayırmaktır.
 date: 2026-12-05
 thumb: segments
 ---
 
-Bir konuyu kısaltmanın iki yolu var. Birincisi kolaydır: zor kısımları atarsın, geriye akılda kalıcı birkaç cümle kalır. Okuyan kişi bir şey öğrendiğini sanar, ama ertesi gün biri “peki neden?” diye sorduğunda cevap veremez.
+Zor bir konuyu kısaltmanın iki ayrı yolu vardır. Kolay olanında çetrefilli kısımları budarsın; geriye kulağa hoş gelen birkaç genel cümle kalır. Okuyan kişi o an her şeyi anladığını düşünür ama ertesi gün biri “peki bu neden böyle çalışıyor?” diye sorduğunda tıkanır.
 
-İkincisi daha zahmetlidir. Konuyu ayakta tutan kısmı bulur, onu yerinde bırakır, çevresindeki her şeyi atarsın. kroki'de bir kurs yazarken uğraştığımız şey budur.
+Zahmetli yol ise konuyu ayakta tutan ana mekanizmayı bulup onu bütün ağırlığıyla korumak, etrafındaki ikincil kalabalığı temizlemektir. Bir kroki kursu yazılırken yapılan iş tam olarak budur.
 
-## Aklın masası küçük
+## Aklın çalışma masası küçüktür
 
-Kısa tutmanın nedeni sabırsızlık değil. Yeni bir şey öğrenirken aklımızda aynı anda tutabildiğimiz parça sayısı az. Psikolog George Miller 1956'da bu sayıyı yedi civarı diye özetlemişti. Nelson Cowan 2001'de eldeki kanıtı baştan gözden geçirdi ve daha dar bir sınıra vardı: üç ile beş arası, ortalama dört parça.
+Yeni bir şey öğrenirken zihnin aynı anda işleyebildiği parça sayısı şaşırtıcı derecede dardır. Psikolog George Miller 1956'da bu sınırı yedi birim civarı olarak özetlemişti. Nelson Cowan 2001'de biriken deneyleri yeniden incelediğinde daha sıkı bir çerçeveye ulaştı: üç ile beş arası, ortalama dört parça.
 
-Dört parça çok küçük bir masa. Bir ekranda yeni bir kavram, bir sayı, bir istisna ve bir de tarih varsa masa dolmuştur. Beşinci şey geldiğinde biri yere düşer ve düşen çoğu zaman en önemlisi olur.
+Dört parça gerçekten küçük bir masa demektir. Tek bir ekrana yeni bir terim, bir oran, bir istisna ve bir de tarihsel arka plan yığdığında masa dolar. Beşinci bilgi geldiğinde masadakilerden biri düşer; üstelik düşen parça çoğu zaman konunun belkemiğidir.
 
-Bu yüzden bir ekrana tek fikir koyuyoruz. Yeni bir terimi de kullanmadan önce tanıtıyoruz ki okur bir kelimeyi çözmeye çalışırken cümlenin geri kalanını kaçırmasın.
+Bu yüzden her ekran tek bir düşünce taşır ve her yeni kavram cümlede yük taşımadan önce tanıtılır. Böylece okur bir kelimenin anlamını çıkarmaya uğraşırken asıl fikri kaçırmaz.
 
 ## Dur, sindir, devam et
 
-Richard Mayer'in deneylerinden çıkan bölümleme ilkesi de aynı şeyi başka bir yönden söyler: insanlar bir dersi kendi hızlarında ilerledikleri parçalar halinde aldıklarında, kesintisiz bir bütün olarak izlediklerinden daha iyi öğrenir.
+Richard Mayer'in deneylerinden çıkan bölümleme ilkesi de aynı sınırı doğruluyor: insanlar bir konuyu kendi hızlarında ilerledikleri küçük duraklar hâlinde okuduklarında, durmaksızın akan tek parça bir anlatıma göre çok daha iyi kavrıyor.
 
 [[figure segments | Üstte baştan sona durmadan akan bir anlatım var. Altta aynı yol duraklara bölünmüş. Her durakta devam etmeye okur karar verir.]]
 
-kroki'de her ekranın altındaki “Devam” düğmesi bu işe yarar. Dersin hızını ders belirlemez, sen belirlersin. Bir çizime on saniye de bakabilirsin, bir dakika da.
+Uygulamada her ekranın altındaki “Devam” düğmesi bu ritmi korur. Akışın hızı senin elindedir; bir şemaya on saniye de bakabilirsin, bir dakika da.
 
-## Neler gider
+## Taslaktan neler çıkarılır?
 
-Bir kursun taslağından en çok şunlar çıkar:
+İlk taslaktan en sık ayıklananlar şunlardır:
 
-- Aynı şeyi gösteren ikinci ve üçüncü örnek.
-- Konuyu bilen birinin hoşuna giden ama ilk kez görenin işine yaramayan ayrıntı.
-- Tek cümleyle anlatılabilecek bir araştırmanın uzun hikâyesi.
-- “Bunu da söylemiş olalım” diye eklenen her şey.
+- Aynı ilkeyi tekrar eden ikinci ve üçüncü örnekler.
+- Konunun uzmanına tanıdık gelen ama konuya yeni girenin yolunu açmayan yan ayrıntılar.
+- Tek cümleyle özü verilebilecek bir deneyin uzun arka plan hikâyesi.
+- Sırf adı eksik kalmasın diye eklenmiş yan başlıklar.
 
-## Neler kalmak zorunda
+## Neler yerinde kalmak zorundadır?
 
-Kısaltırken dokunmadığımız üç şey var.
+Kısaltma yapılırken dokunulmayan üç temel direk vardır:
 
-**Temel kavramlar.** Enflasyon kursu “fiyatlar artar” deyip geçemez. Sepetin ne olduğunu, oranın neyi ölçtüğünü anlatmak zorundadır.
+**Temel kavramlar.** Bir enflasyon kursu “fiyatlar yükselir” deyip geçemez; sepetin neyi temsil ettiğini ve oranın neyi ölçtüğünü açıkça kurmalıdır.
 
-**Konunun nasıl işlediği.** Bir şeyin adını bilmekle onu anlamak arasındaki fark, nasıl işlediğini bilmektir. Faizin neden katlanarak büyüdüğünü, bir kemerin yükü nasıl taşıdığını gösteren adım atılmaz.
+**İşleyiş mekanizması.** Bir kavramın adını duymuş olmakla onu kavramak arasındaki fark, çarkın nasıl döndüğünü görmektir. Bileşik faizin neden hızlanarak büyüdüğünü ya da bir kemerin yükü nasıl ayaklara indirdiğini gösteren adım asla kesilmez.
 
-**Neden.** Okurun aklına gelecek ilk “peki neden?” sorusunun cevabı kursun içinde olmalı.
+**İlk “peki neden?” sorusu.** Okurun aklına o ekranda doğal olarak düşecek ilk neden sorusunun karşılığı kursun içinde yer almalıdır.
 
-## Sığmıyorsa bölüyoruz
+## Tek kursa sığmıyorsa bölünür
 
-Aşı kursu aşının nasıl çalıştığını anlatır. Aşının işe yaradığını ve güvenli olduğunu nereden bildiğimiz ayrı bir kurstur.
+Aşı kursu bağışıklık sisteminin aşıyla nasıl öğrendiğini anlatır. Bir aşının güvenli ve etkili olduğunun klinik deneylerde nasıl kanıtlandığı ise başlı başına ayrı bir kurstur.
 
-İyi bölünmüş iki kısa kurs, sıkıştırılmış tek uzun kurstan daha çok şey öğretir. Üstelik ikisinin de bir sonu vardır; bir şeyi bitirmiş olmak insana iyi gelir.
+Sınırları iyi çizilmiş iki odaklanmış kurs, her şeyi tek pakete sıkıştırmaya çalışan uzun bir dersten çok daha kalıcı iz bırakır. Üstelik her birinin net bir bitiş çizgisi vardır; bir konuyu gerçekten tamamlamış olma hissi öğrenme isteğini diri tutar.
 
 ## Kaynaklar
 

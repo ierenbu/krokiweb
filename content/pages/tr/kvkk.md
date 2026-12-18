@@ -19,7 +19,7 @@ Kimlik ve iletişim (ad, e-posta), hesap ve kullanım (ilerleme, kayıtlar, notl
 
 ## Aktarım
 
-Veriler, hizmetin sunulması için yurt içi ve yurt dışındaki sunucu, giriş, ödeme ve hata kayıt hizmeti sağlayıcılarına, aktarılabilir. [KVKK m. 9 kapsamındaki aktarım dayanağı teyit edilecek.]
+Veriler, hizmetin sunulması için yurt içi ve yurt dışındaki sunucu, giriş, ödeme ve hata kayıt hizmeti sağlayıcılarına aktarılabilir. [KVKK m. 9 kapsamındaki aktarım dayanağı teyit edilecek.]
 
 ## Toplama yöntemi
 
