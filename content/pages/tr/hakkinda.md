@@ -1,29 +1,31 @@
 ---
 key: about
 title: Hakkında
-lead: Bir kemerin altında durup yukarı baktığında, bunca taşın nasıl yerinde kaldığını hiç düşündün mü?
-description: kroki nedir, adı nereden gelir, bir dersi nasıl kurar? Kısa, görsel ve etkileşimli kursların arkasındaki düşünce.
+lead: Bir kemerin altında durup yukarı baktığında, bunca taşın harçsız bile nasıl yerinde kaldığını hiç merak ettin mi?
+description: kroki, bir alanda neyin öğrenmeye değer olduğunu seçer ve soruları birbirini tamamlayacak sırayla kurar. Adının ve kurslarının arkasındaki yaklaşım.
 band: true
 ---
 
 ## Aynı yere ikinci kez bakmak
 
-O kemerin tepesindeki kilit taşının nasıl çalıştığını bir kez gördüğünde, bir sonraki sokakta gözün yine yukarı kayar. Bir bina, bir film sahnesi, bir haber grafiği ya da bir fiyat etiketi artık yalnızca yanından geçip gittiğin bir ayrıntı olmaktan çıkar.
+Kemerin tepesindeki kilit taşının yükü iki yana nasıl dağıttığını bir kez gördüğünde, bir sonraki sokakta gözün yine yukarı kayar. Bir bina, bir film karesi, bir haber grafiği ya da bir fiyat etiketi artık neden öyle durduğunu okuyabildiğin bir düzene dönüşür.
 
-kroki’de bir kursu bitirdiğinde aklında tam olarak bu ikinci bakışın kalmasını istiyoruz. Başka birinin kitabını özetlemek yerine konunun kendisini, nasıl işlediğini göstererek en baştan anlatıyoruz. Ön bilgi gerekmez.
+kroki başka birinin kitabını özetlemez; konunun kendisini, nasıl işlediğini göstererek en baştan anlatır. Önceden alan bilgisi gerekmez.
 
-## Bir kurs nasıl ilerler?
+## İki ayrı seçim
 
-Her kurs tek bir soruya odaklanır. Önce konunun tamamını tek bakışta gösteren krokisini görürsün. Ardından adım adım etkileşimli çizimlerle ilerlersin: bir parçayı oynatır, sonucu tahmin eder, neden öyle olduğunu anında görürsün.
+Zor bir konuyu merak ettiğinde asıl mesele çoğu zaman nereden başlayacağını bilmektir. kroki bu yükü iki yerde üstlenir: bir alanda hangi kursların yan yana gelince birbirini tamamladığını seçer, her kursun içinde de bir sonraki adımı anlamlı kılacak soruyu öne alır.
 
-Her dersin menüsünde yararlandığımız ders kitapları, kurum yayınları ve bilimsel çalışmalar yer alır. Kurslar uygulamada Türkçe ve İngilizce, reklamsız okunur.
+Her kurs tek bir soruya odaklanır. Önce konunun tamamını gösteren krokisini görürsün. Ardından etkileşimli çizimlerle adım adım ilerlersin; bir değişkeni oynatır, sonucu tahmin eder ve mekanizmanın neden öyle çalıştığını ekranda izlersin.
+
+Her dersin menüsünde yararlanılan ders kitapları, kurum yayınları ve hakemli çalışmalar açıkça listelenir. Kursları uygulamada Türkçe ve İngilizce, reklamsız keşfedebilirsin.
 
 ## Adı nereden geliyor?
 
-*kroki*, bir yere nasıl gidileceğini tarif etmek için kâğıda çizilen sade yol tarifidir. Ölçeği yoktur, şehirdeki her sokağı göstermez; ama döneceğin köşeler yerindedir ve seni gitmek istediğin yere götürür. Bir konuyu kavramak da böyle başlar: önce bütünü görürsün, ayrıntılar onun üzerine oturur.
+*kroki*, Fransızca *croquis* kelimesinden Türkçeye geçmiş bir sözcüktür; bir yere nasıl gidileceğini anlatmak için kâğıda çizilen ölçeksiz yol tarifini anlatır. Şehirdeki her sokağı göstermez ama döneceğin köşeler yerli yerindedir. Karmaşık bir konuyu kavramak da böyle başlar: önce ana hatları görürsün, ayrıntılar onun üzerine oturur.
 
-[Tüm kurslara göz at](/katalog/) ya da [öğrenme üzerine yazıları oku](/blog/).
+[Tüm kurslara göz at](/katalog/) ya da [öğrenmek üzerine yazıları oku](/blog/).
 
 ## İletişim
 
-Bir önerin, düzeltmen ya da sorun varsa [{email}](mailto:{email}) adresine yazabilirsin.
+Önerin, düzeltmen ya da sorun için [{email}](mailto:{email}) adresine yazabilirsin.

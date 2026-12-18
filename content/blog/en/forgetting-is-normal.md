@@ -4,6 +4,7 @@ order: 4
 title: Forgetting is normal. Trying to remember is what helps.
 description: You forget most of what you read within hours. Why does asking yourself a question work better than reading the page again, and what do the experiments show?
 date: 2026-12-05
+photo: bellek
 thumb: forgetting
 ---
 
@@ -33,9 +34,9 @@ A wrong guess leaves a question mark in the mind. When the right answer arrives,
 
 ## What this looks like in kroki
 
-In a kroki lesson the question often comes before the explanation. We ask “Where did the dot go?” before we explain what the blind spot is. You may well pick a wrong option. That is fine; it is what the question is for.
+In a kroki lesson, the question often arrives before the explanation. Before reading anything about the blind spot, you meet the prompt “Where did the dot go?”. Picking a wrong answer is completely fine; the question is there to wake up curiosity first.
 
-Under a wrong option we do not write “wrong” and move on. We write why that option sounds plausible and where it trips. The moment you are wrong may be the moment the lesson does the most for you.
+A wrong option never stops at a blunt “wrong”. It explains why that guess seemed reasonable at first glance and where the reasoning breaks down. The moment you miss a guess is often the moment the lesson sticks longest.
 
 You cannot stop forgetting altogether. But the difference between reading something and going past it, and trying even once to pull it out of your own head, shows up a week later in what you still know.
 

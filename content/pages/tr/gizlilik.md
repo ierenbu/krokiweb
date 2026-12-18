@@ -9,12 +9,12 @@ updated: 2026-12-13
 <p class="draft">Taslak · Unvan, adres ve sicil bilgileri teyit edilecek.</p>
 <p> Bu metin kroki iPhone uygulaması (App Store adı: kroki - learn wisely) ve bu web sitesi için geçerlidir. </p>
 <h2>Kısaca</h2>
-<p> Yalnızca uygulamanın çalışması için gerekeni toplarız: hesabın için e-posta adresin, kaldığın yerden sürdürebilmen için ilerlemen, notların ve kayıtların, aboneliğinin durumu. Uygulamada reklam yoktur; reklam ya da izleme amaçlı hiçbir yazılım kullanmayız. Verilerini satmayız, reklam için kimseyle paylaşmayız. </p>
+<p> Yalnızca uygulamanın çalışması için gerekeni toplarız: hesabın için e-posta adresin, kaldığın yerden devam edebilmen için ilerlemen, notların ve kayıtların, aboneliğinin durumu. Uygulamada reklam yoktur; reklam ya da izleme amaçlı hiçbir yazılım kullanmayız. Verilerini satmayız, reklam için kimseyle paylaşmayız. </p>
 <h2>Hangi verileri topluyoruz?</h2>
 <table class="tbl"> <thead>
 <tr> <th>Veri</th> <th>Ne için</th> </tr> </thead>
 <tr> <td> <strong>Hesap:</strong> e-posta adresin (Apple ile girişte Apple’ın verdiği gizlenmiş adres olabilir), adın, giriş yöntemin (Apple, Google ya da e-postana gelen 6 haneli kod). Şifre tutmayız. </td> <td>Hesabını açmak ve seni tanımak</td> </tr>
-<tr> <td> <strong>Öğrenme kayıtların:</strong> bitirdiğin bölümler, altını çizdiğin satırlar, notların, tekrar kartların ve listen. </td> <td>Kaldığın yerden sürdürmek, kayıtlarını cihazların arasında taşımak</td> </tr>
+<tr> <td> <strong>Öğrenme kayıtların:</strong> bitirdiğin bölümler, altını çizdiğin satırlar, notların, tekrar kartların ve listen. </td> <td>Kaldığın yerden devam etmek, kayıtlarını cihazların arasında taşımak</td> </tr>
 <tr> <td> <strong>Abonelik durumu:</strong> aboneliğin etkin olup olmadığı, planın, bitiş ve yenileme bilgisi, denemenin başladığı tarih. Kart ve ödeme bilgilerin Apple’da kalır, bize gelmez. </td> <td>Aboneliğini doğrulamak ve kursları açmak</td> </tr>
 <tr> <td><strong>Bülten tercihi:</strong> yalnızca sen istediysen.</td> <td>Sana e-posta bülteni göndermek</td> </tr>
 <tr> <td> <strong>Geri bildirim:</strong> uygulamadan gönderdiğin not, bulunduğun ekranın bilgisi ve görüntüsü, cihaz modelin ve iOS sürümün. </td> <td>Bildirdiğin hatayı bulup düzeltmek</td> </tr>

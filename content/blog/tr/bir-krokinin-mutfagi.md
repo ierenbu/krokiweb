@@ -1,54 +1,55 @@
 ---
 key: mutfak
 order: 3
-title: Bir krokinin mutfağı
-description: Bir kroki kursu tek bir soruyla başlar ve her ekranı tek tek oynatılmadan bitmiş sayılmaz. Algı kursundaki kör nokta testinin nasıl ortaya çıktığını adım adım anlatıyoruz.
+title: Bir kroki kursunun mutfağı
+description: Her kroki kursu tek bir soruyla başlar ve her ekranı uygulamada tek tek denenmeden yayına girmez. Algı kursundaki kör nokta ekranının arkasındaki altı aşama.
 date: 2026-12-05
+photo: algi
 thumb: kitchen
 ---
 
-Ana sayfadaki ilk canlı derste senden bir gözünü kapatıp ekrana yaklaşmanı istiyoruz. Belli bir uzaklıkta sağdaki nokta kayboluyor. O ekran bir dakikadan kısa sürüyor. Arkasındaki iş biraz daha uzun sürdü.
+Algı kursunun ilk dakikasında tek gözünü kapatıp ekrana yavaşça yaklaşırsın. Belli bir mesafede sağdaki siyah nokta bir anda kaybolur. Ekranı geçmek bir dakikadan kısa sürer; o ekranın son hâlini alması ise çok daha uzun sürdü.
 
 Her kurs aynı altı duraktan geçer.
 
-[[figure kitchen | Bir kursun geçtiği altı durak. Sıra hiç değişmez: çizim metinden önce başlamaz, kontrol bitmeden kurs yayına girmez.]]
+[[figure kitchen | Bir kursun geçtiği altı durak. Sıra sabit kalır: çizim metinden önce başlamaz, kontroller bitmeden kurs yayına girmez.]]
 
 ## 1. Soru
 
-Bir kurs bir konu başlığıyla başlamaz, bir soruyla başlar. Algı kursunun sorusu şu: gördüğün şeyin ne kadarını gerçekten görüyorsun?
+Her kursun çıkış noktası bir konu başlığı yerine tek bir sorudur. Algı kursunun sorusu şu: gördüğün dünyanın ne kadarını gerçekten gözünle görüyorsun?
 
-Soru iki işe yarar. Kursun nerede biteceğini belirler, çünkü soru cevaplanınca kurs biter. Bir de katalogda iki kursun aynı işi yapmasını engeller. Aynı soruya iki kurs cevap veriyorsa biri fazladır.
+Bu soru iki işi birden yapar. Önce kursun nerede biteceğini belirler; soru karşılığını bulduğunda kurs tamamlanır. Aynı zamanda katalogdaki iki kursun birbirinin tekrarına düşmesini önler. İki kurs aynı soruya cevap veriyorsa biri fazladır.
 
 ## 2. Plan
 
-Yazmaya başlamadan önce üç liste çıkarılır: okur bu kurstan neyi öğrenmeli, kurs hangi sorulara cevap vermeli, hangi isimleri anmalı. Listenin ölçüsü basit. Konuyu bilen biri kursa baktığında “bu neden yok?” dememeli.
+Tek satır yazılmadan önce üç liste çıkarılır: konuyu ilk kez gören biri bu kurstan hangi temel kavramlarla ayrılmalı, kurs hangi sorulara cevap vermeli ve alanın hangi önemli isimlerini anmalı. Ölçü basittir; o alanı iyi bilen biri kursa baktığında “şu neden eksik?” dememelidir.
 
-Sonra bölümler sıralanır. Sıra, konuyu ilk kez gören birinin sorularını izler: bu ne, nereden çıktı, nasıl işliyor, bozulunca ne oluyor. Algı kursu kör noktayla başlar, çünkü soyut bir tanımdan önce okurun kendi gözüyle bir şey görmesi gerekir.
+Ardından bölümler sıralanır. Akış, konuya sıfırdan giren birinin aklına gelecek doğal sırayı izler. Algı kursu tanım vermek yerine kör nokta deneyiyle açılır; çünkü okur soyut açıklamadan önce kendi gözüyle o boşluğu yaşadığında bir sonraki adımı merak eder.
 
 ## 3. Kaynak
 
-Plandaki her iddia için kaynak aranır: ders kitapları, hakemli makaleler, kurumların kendi verileri. Kör nokta ekranındaki bilgiler bir sinirbilim ders kitabından ve tıp kaynaklarından geliyor. Kaynağı bulunamayan cümle kursa girmez.
+Plandaki her bilgi için birincil kaynaklara, ders kitaplarına, hakemli makalelere ve kurum verilerine inilir. Kör nokta ekranındaki ölçüler sinirbilim ders kitaplarından ve klinik göz kaynaklarından gelir. Kaynağı doğrulanmayan hiçbir iddia kursa girmez.
 
-Sayılar da bu aşamada ortaya çıkar. Kör nokta, baktığın yerin yaklaşık 15 derece dış yanındadır. Yani artı ile nokta arasındaki mesafe, ekrana uzaklığının dörtte birinden biraz fazla olduğunda nokta kaybolur. “Bir kol boyu uzaktan bak, sonra yavaşça yaklaş” tarifi bu hesaptan çıktı: yaklaşırken o uzaklıktan mutlaka geçersin.
+Ekrandaki mesafe hesabı da bu aşamada çıkar. Kör nokta, baktığın noktanın yaklaşık 15 derece dış tarafına düşer. Yani artı ile nokta arasındaki aralık, ekrana olan uzaklığının dörtte birini biraz geçtiğinde nokta kaybolur. “Bir kol boyu uzaktan bakıp yavaşça yaklaş” tarifi bu geometriden gelir; yaklaşırken o açıdan mutlaka geçersin.
 
 ## 4. Metin
 
-Kaynakların çoğu İngilizce olduğu için metin önce İngilizce yazılır, sonra Türkçesi yazılır. Türkçe metin çeviri gibi okunmamalı. Ölçümüz şu: bunu bir arkadaşına çay içerken böyle mi anlatırdın?
+Bilimsel literatürün büyük bölümü İngilizce olduğu için kurs önce İngilizce kurulur, ardından konuyu iyi anlamış birinin kendi dilinde baştan anlatmasıyla Türkçeye aktarılır. Hedef nettir: cümleler çeviri kokmamalı, bir arkadaşına çay içerken nasıl anlatacaksan öyle akmalıdır.
 
-Her ekran tek bir fikir taşır. Yeni bir kavram kullanılmadan önce tanıtılır. Bir soru sorulduysa cevabı kursun içindedir.
+Her ekran tek bir düşünce taşır. Yeni bir kavram kullanılmadan önce tanıtılır; başta sorulan hiçbir soru havada bırakılmaz.
 
 ## 5. Çizim
 
-Çizim metin bittikten sonra başlar, çünkü neyin çizileceğine metin karar verir. Kör nokta ekranında çizgili bir zemin var. O çizgiler süs değil. Nokta kaybolduğunda yerinde boşluk görmezsin, çizgiler oradan kesintisiz geçiyormuş gibi görünür. Beynin boşluğu doldurduğunu çizgiler sayesinde fark edersin.
+Çizim, metin son hâlini aldıktan sonra başlar; neyin gösterileceğine metin karar verir. Kör nokta ekranındaki çizgili zemin tam bu yüzden oradadır. Nokta kaybolduğunda yerinde siyah bir delik görmezsin; çizgiler sanki hiç kesilmemiş gibi devam eder. Beynin boşluğu çevredeki desenle yamayıp kapattığını o çizgiler görünür kılar.
 
-Her çizimde tek bir fikir ve tek bir hareket olur. Bir ekranda iki şey birden kıpırdıyorsa göz ikisini de kaçırır.
+Her ekranda tek bir görsel fikir ve tek bir hareket bulunur. Aynı anda iki farklı yer kıpırdarsa dikkat ikisini de kaçırır.
 
 ## 6. Kontrol
 
-Bitmiş kurs birkaç kez okunur. Bir okumada yalnızca bilgilere bakılır, her cümle kaynağıyla karşılaştırılır. Bir başka okumada Türkçesine bakılır. Son okumada kurs, parasını ödemiş bir abonenin gözüyle baştan sona okunur.
+Tamamlanan kurs birbirinden ayrı okumalarla denetlenir. İlk okumada her cümle ve rakam kaynağıyla tek tek karşılaştırılır. İkinci okumada dilin doğallığına bakılır. Son okumada ise kurs, konuyu ilk kez açan bir abonenin gözüyle baştan sona değerlendirilir.
 
-En sonda her ekran uygulamanın içinde tek tek oynatılır. Bir çizim taşıyorsa, bir etiket başka bir etiketin üstüne biniyorsa, bir soru cevabını bir önceki ekranda ele veriyorsa kurs geri döner.
+En sonda bütün ekranlar uygulamanın içinde, gerçek telefon ekranında tek tek denenir. Taşan bir çizim, üst üste binen bir etiket ya da cevabı bir önceki ekranda ele veren bir soru varsa kurs düzeltmeye döner.
 
-## Bir dakikanın arkasındaki iş
+## Bir dakikanın arkasındaki eleme
 
-Kör nokta ekranı bu altı duraktan geçtikten sonra üç adım, bir artı ve bir noktadan ibaret kaldı. Sade görünmesi tesadüf değil. Kısa bir dersin arkasındaki emeğin büyük kısmı, okurun görmeyeceği şeyleri ayıklamaya gider.
+Kör nokta ekranı bu altı aşamadan geçtikten sonra üç kısa cümle, bir artı ve bir noktaya indi. Kısa bir derste harcanan emeğin büyük kısmı, okurun hiç karşılaşmayacağı fazlalıkları ayıklamaya gider.

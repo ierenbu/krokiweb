@@ -1,54 +1,55 @@
 ---
 key: mutfak
 order: 3
-title: How a kroki lesson gets made
-description: A kroki course starts from one question and is not finished until every screen has been played. Here is how the blind-spot test in our Perception course came about, step by step.
+title: How a kroki course gets made
+description: Every kroki course starts from one question and is played screen by screen before it ships. Inside the six stages behind the blind-spot test in Perception.
 date: 2026-12-05
+photo: algi
 thumb: kitchen
 ---
 
-The first live lesson on our home page asks you to close one eye and move towards the screen. At one distance the dot on the right is gone. That screen takes less than a minute. The work behind it takes a little longer.
+In the opening minute of the Perception course, you close one eye and move slowly towards the screen. At a certain distance, the dot on the right vanishes. Playing that screen takes less than a minute; getting it there took considerably longer.
 
-Every course goes through the same six stops.
+Every course passes through the same six stops.
 
-[[figure kitchen | The six stops a course goes through. The order never changes: drawing does not start before the text, and a course is not published before the checks are done.]]
+[[figure kitchen | The six stops every course passes through. The order stays fixed: drawing waits for finished text, and publication waits for every check.]]
 
 ## 1. The question
 
-A course does not start from a topic heading. It starts from a question. The question of the Perception course is: how much of what you see do you really see?
+Each course grows out of a single question rather than a broad textbook heading. In Perception, that question is simple: how much of what you see comes from your eyes, and how much from your brain?
 
-The question does two jobs. It decides where the course ends, because the course is over when the question is answered. And it stops two courses in the catalog from doing the same work. If two courses answer one question, one of them is extra.
+A good question does two jobs at once. It tells the course where to stop, because once the question has a thorough answer the course is complete. And it keeps two courses in the catalog from overlapping: if two courses answer the same question, only one of them belongs.
 
 ## 2. The plan
 
-Before any writing, three lists are made: what this course must know, which questions it must answer, and which names it must mention. The test is simple. Someone who knows the field should not look at the course and ask “why is this missing?”
+Before a single screen is drafted, three lists are set down: the core ideas a newcomer must leave with, the questions the course has to answer along the way, and the key figures or studies it should name. Someone who knows the field well should be able to read the outline without asking why an essential piece is missing.
 
-Then the chapters are put in order. The order follows the questions of someone who is meeting the topic for the first time: what is it, where did it come from, how does it work, what happens when it breaks. The Perception course opens with the blind spot because the reader should see something with their own eye before any abstract definition.
+Next comes the sequence of chapters, arranged in the order a first-time reader naturally asks questions. Perception opens with the blind-spot test before offering any formal definition, so you experience the gap with your own eye before learning why it happens.
 
 ## 3. The sources
 
-Every claim in the plan needs a source: textbooks, peer-reviewed papers, institutions' own data. The facts on the blind-spot screen come from a neuroscience textbook and from medical references. A sentence with no source does not go in.
+Every claim in the outline is traced to textbooks, peer-reviewed papers or primary institutional data. The anatomy and geometry behind the blind-spot screen come straight from neuroscience textbooks and clinical ophthalmology references. Claims without solid backing stay out.
 
-The numbers come out at this stage too. The blind spot sits about 15 degrees to the outer side of where you are looking. So the dot disappears when the gap between the cross and the dot is a little over a quarter of your distance from the screen. The instruction to look from arm's length and then move slowly closer comes from that sum: on the way in, you are certain to pass through the right distance.
+The viewing instructions come from those numbers too. Your blind spot sits roughly 15 degrees to the outer side of your gaze, which means the dot disappears when the distance between the cross and the dot is just over a quarter of your distance from the screen. Starting at arm’s length and moving slowly closer guarantees you cross that exact angle.
 
 ## 4. The text
 
-Most of the sources are in English, so the text is written in English first and then in Turkish. The Turkish must not read like a translation. Our test: is this how you would tell it to a friend over tea?
+Because most academic literature is published in English, each course is written in English first and then retold in Turkish from the ground up rather than translated line by line. Both versions aim for the clarity of someone who understands a hard idea well enough to explain it to a friend over tea.
 
-Each screen carries one idea. A new concept is introduced before it is used. If a question is asked, its answer is inside the course.
+Each screen carries one idea. New terms are introduced before they carry weight in a sentence, and every question raised early on is answered before the end.
 
 ## 5. The drawing
 
-Drawing starts after the text is finished, because the text decides what gets drawn. The blind-spot screen has a striped ground. The stripes are not decoration. When the dot disappears you do not see a gap where it was. The stripes seem to run straight through. They are how you notice that your brain has filled the hole.
+Visuals begin only after the text settles, so the writing dictates what belongs on screen. In the blind-spot test, the dot sits over bold parallel stripes for a specific reason: when the dot disappears, you see continuous stripes running right across its place rather than a blank hole, catching your brain in the act of filling the gap.
 
-Each drawing holds one idea and one movement. When two things move on a screen at once, the eye misses both.
+Every screen sticks to one visual idea and one motion at a time. When two separate elements compete for movement, the eye catches neither.
 
 ## 6. The checks
 
-A finished course is read several times. One read looks only at the facts and holds each sentence against its source. One read looks at the language. In the last one the course is read from start to end the way a paying subscriber would read it.
+A completed draft goes through separate editorial passes. Fact-checking holds every statement and figure against its cited source. Language review checks rhythm and clarity. A final full read judges the course end to end through the eyes of a paying subscriber meeting the subject for the first time.
 
-At the very end every screen is played inside the app, one by one. If a drawing runs off the edge, if one label sits on another, if a question gives away its answer on the screen before, the course goes back.
+Finally, every single screen is run inside the real app runtime. If a label clips, two elements overlap, or an earlier drawing accidentally gives away the answer to a question, the course goes back for revision.
 
 ## The work behind one minute
 
-After those six stops, the blind-spot screen came down to three steps, a cross and a dot. It does not look plain by accident. Most of the work behind a short lesson goes into clearing away what the reader will never see.
+After all six stages, the blind-spot screen came down to three short prompts, a cross and a dot. Most of the craft in a short course goes into clearing away the clutter the reader never has to see.

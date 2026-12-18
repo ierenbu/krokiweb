@@ -1,34 +1,34 @@
 ---
 key: explanation
 order: 2
-title: How can you tell if you understand what you read?
-description: Try self-explanation with a common discount puzzle. Putting the reason for each step into words can show you exactly where you lost the thread.
+title: How do you know you really understood something?
+description: Every step can look obvious on the page until you close it and try to explain why it works. Try a quick discount puzzle to see where gaps hide.
 date: 2026-12-13
-photo: ozgur-irade
+photo: ogrenme
 course: ogrenme
 ---
 
-A shop raises a price by 20 per cent, then offers a 20 per cent discount. Are you back at the original price?
+A shop raises a price by 20 per cent, then puts the same item on a 20 per cent sale a week later. Is it back at the original price?
 
-Write down an answer. On the next line, give your reason. That second line is the one you’ll want when you check your work.
+Write down your guess. Right underneath it, write one sentence explaining why. When you check the answer, that second line is the one that does the real work.
 
-## Where to pause in a worked example
+## Why doesn’t it return to 100?
 
-Start with a £100 coat. After the increase, the price tag reads £120. The discount is 20 per cent of £120, or £24. You pay £96.
+Start with a 100-dollar jacket. After a 20 per cent increase, the tag reads 120. Taking 20 per cent off 120 removes 24, leaving the final price at 96.
 
-Now cover the calculation. If both percentages were the same, why did one come to £20 and the other to £24? To answer, you have to name the thing that changed between the two steps. Each percentage was applied to a different amount.
+Now cover the numbers. Both steps used 20 per cent, so why did one add 20 while the other took away 24? Answering in your own words forces you to name what changed between the two lines: each percentage was taken from a different base.
 
-## Why explain each step to yourself?
+## Putting the reason into words
 
-Michelene Chi and colleagues recorded students thinking aloud as they studied worked examples in physics. Students who went on to solve new problems more successfully were more likely to connect individual steps to principles they already knew. They were also better at noticing gaps in their understanding.
+In 1989 the cognitive scientist Michelene Chi and her colleagues recorded students thinking aloud as they studied worked physics examples. The students who went on to solve unfamiliar problems had a clear habit: instead of nodding past each line, they tied individual steps back to an underlying rule, which also made any gap in their understanding show up right away.
 
-You can try this without stopping at every line. Find a transition that looks obvious and ask yourself, “What did I have to know to make that move?”
+You do not need to stop at every sentence to use this. Pick one transition that looks almost too obvious and ask yourself: “What had to be true for that step to work?”
 
-## What happens if you reverse the order?
+## What if you flip the order?
 
-Take 20 per cent off first, then put the price up by 20 per cent. The discount brings the coat to £80. The increase adds £16. You end up at £96 again.
+Take 20 per cent off the 100-dollar jacket first, then raise the price by 20 per cent. The sale drops it to 80, and adding 20 per cent of 80 puts 16 back on. You land on 96 again.
 
-Try talking a friend through both calculations. The point where you hesitate tells you which line to read again. To revisit the puzzle tomorrow, try this [spaced repetition schedule](/en/blog/spaced-repetition/).
+Try walking a friend through why both orders reach the same number. Wherever you hesitate is the exact line worth reading again. And if you want to see whether the reasoning still holds a few days from now, read [when to return to something you learned](/en/blog/spaced-repetition/).
 
 ## Sources
 

@@ -8,7 +8,7 @@ updated: 2026-12-13
 
 <p class="draft">Draft · Legal name, address and registration pending.</p>
 <h2>What kroki is</h2>
-<p> kroki is a learning app made of short visual courses. The app is provided by <span class="ph" lang="en">[To confirm: legal name of the company or sole trader]</span>. By downloading and using the app you accept these terms. </p>
+<p> kroki is a learning app with interactive visual courses across many fields. The app is provided by <span class="ph" lang="en">[To confirm: legal name of the company or sole trader]</span>. By downloading and using the app you accept these terms. </p>
 <p> The <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" >Apple Standard End User License Agreement (EULA)</a > governs the app license. These terms cover the kroki service. </p>
 <h2>Your account</h2>
 <p> Your account is yours; do not share it with anyone else. You can delete it at any time from Profile in the app (<a href="/en/support/#hesap-silme-en">how to</a>). </p>

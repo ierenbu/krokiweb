@@ -1,56 +1,57 @@
 ---
 key: yedi-dakika
 order: 2
-title: How to keep a short lesson meaningful
-description: A short lesson and a shallow lesson are different things. Here is how we decide what can go and what has to stay when a topic is cut down to a few minutes.
+title: How a short lesson keeps its depth
+description: Cutting a subject down to a few minutes without flattening it comes down to separating extra examples from the mechanism that carries the weight.
 date: 2026-12-05
+photo: dikkat
 thumb: segments
 ---
 
-There are two ways to make a topic short. The first is the easy one: drop the hard parts and keep a few lines that sound good. The reader feels they learned something. The next day someone asks “but why?” and they have no answer.
+There are two ways to make a hard topic short. The easy route is to trim away the difficult parts and leave a handful of memorable lines. The reader feels informed in the moment, until someone asks “why does that happen?” the next morning and nothing comes to mind.
 
-The second takes more work. You find the part of the topic that carries the weight, leave it where it is, and clear away everything around it. That is what we try to do when a kroki course is written.
+The harder route is to find the mechanism that holds the whole subject up, give it all the room it needs, and clear away the surrounding clutter. Every kroki course is built around that trade.
 
-## The mind has a small desk
+## Working memory has a small desk
 
-We keep things short for a reason other than impatience. When we learn something new, the number of pieces we can hold in mind at once is small. In 1956 the psychologist George Miller summed it up as about seven. In 2001 Nelson Cowan went back over the evidence and arrived at a tighter limit: three to five chunks, about four on average.
+When you meet an unfamiliar subject, the number of new pieces your mind can juggle at once is surprisingly tight. In 1956 psychologist George Miller famously placed that limit around seven items. When Nelson Cowan re-examined the experimental record in 2001, the realistic working limit came out narrower still: three to five chunks, averaging roughly four.
 
-Four chunks is a very small desk. If one screen carries a new concept, a number, an exception and a date, the desk is full. When a fifth thing arrives, one falls off, and it is often the one that mattered most.
+Four chunks fill a desk quickly. Load a single screen with a new term, a percentage, an exception and a historical date, and the desk is at capacity. Bring in a fifth piece and something slips off the edge, usually the main point.
 
-So we put one idea on a screen. And we introduce a new term before we use it, so the reader is not still decoding a word while the rest of the sentence goes by.
+That is why each screen carries one idea, and why every unfamiliar term is introduced before a sentence leans on it. You never have to decode jargon while trying to follow the argument at the same time.
 
-## Stop, take it in, go on
+## Pause, absorb, continue
 
-Richard Mayer's segmenting principle says the same thing from another side: people learn better when a lesson comes in segments they move through at their own pace than when it runs as one continuous unit.
+Richard Mayer’s segmenting principle approaches the same limit from the learner’s side: people grasp a complex process far better when it arrives in user-paced steps than when the exact same explanation plays straight through without a break.
 
 [[figure segments | Above, a lesson that runs from start to end without a break. Below, the same road with stops. At each stop the reader decides when to go on.]]
 
-That is the job of the Continue button under every kroki screen. The lesson does not set the pace. You do. You can look at a drawing for ten seconds or for a minute.
+The Continue button beneath every kroki screen protects that pacing. You set the tempo yourself, whether a diagram takes ten seconds to read or a quiet minute.
 
-## What goes
+## What gets cut from a draft
 
-These are what most often leave a course draft:
+Most cuts in an early draft come from four places:
 
-- The second and third example of the same point.
-- The detail that pleases someone who knows the field and does nothing for someone new to it.
-- The long story of a study that fits in one clause.
-- Anything added “just to have mentioned it”.
+- Second and third examples illustrating a point that is already clear.
+- Insider nuances that delight specialists while distracting a newcomer.
+- Long backstories around an experiment whose finding fits cleanly in one clause.
+- Detours included merely so nobody can say a subtopic went unmentioned.
 
 ## What has to stay
 
-Three things we do not touch when we cut.
+Three pillars stay intact no matter how tight the course gets:
 
-**The core concepts.** A course on inflation cannot say “prices go up” and move on. It has to explain what the basket is and what the rate measures.
+**Core concepts.** A course on inflation cannot stop at “prices rise”. It has to show what goes into the consumer basket and what the headline rate actually measures.
 
-**How it works.** The difference between knowing a name and understanding the thing is in the mechanism. The step that shows why interest compounds, or how an arch carries its load, is never cut.
+**The mechanism.** Knowing a label is very different from seeing how the gears turn. The step showing why compound interest accelerates, or how a stone arch channels weight into its piers, never gets trimmed.
 
-**Why.** The answer to the first “but why?” that will cross the reader's mind has to be inside the course.
+**The first “but why?”.** Whenever an explanation naturally sparks an immediate follow-up question in the reader’s head, the answer belongs inside the course.
 
-## When it does not fit, we split
+## When a subject outgrows one course, it splits
 
-A lesson on how a vaccine works leaves a separate question for another course. How do we know it works safely?
+One course explains how a vaccine trains the immune system. How clinical trials prove that a vaccine works safely is a distinct question, so it gets a course of its own.
 
-Two short courses that are split well teach more than one long course squeezed tight. And each of them has an end, which is a good thing to reach.
+Two focused courses with clear boundaries teach far more than a single overstuffed survey. Each one also gives you a real finish line, and finishing a hard topic cleanly makes you want to open the next.
 
 ## Sources
 

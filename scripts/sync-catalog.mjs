@@ -3,7 +3,7 @@
 // Kullanım: node scripts/sync-catalog.mjs [kroki-reposunun-yolu]   (varsayılan: ../kroki)
 // Ders metni, soru, kaynak ve çizim ALINMAZ. Alınanlar: alan/kategori adları ve satırları, kursun başlığı, kart sorusu,
 // giriş cümlesi (hook), vaadi (promise), bölüm başlıkları, süre (uygulamanın saydığı gibi) ve kaynak sayısı.
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, copyFileSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -75,6 +75,24 @@ const categories = cats.categories.map(c => {
     color: c.color, partner: c.partner, disclaimer: c.disclaimer || null, courses: [...listed, ...rest] };
 }).filter(c => c.courses.length);
 
+// Gerçek sürreal kart ve madalyon görsellerini eşitle (yalnızca canlı alanlar ve kurslar)
+const cardsDest = join(ROOT, 'src/assets/cards');
+const imgRoot = join(KROKI, 'app/server/images');
+if (existsSync(imgRoot)) {
+  rmSync(cardsDest, { recursive: true, force: true });
+  for (const sub of ['areas', 'wide', 'square', 'medallions']) mkdirSync(join(cardsDest, sub), { recursive: true });
+  const copyImg = (from, to) => {
+    if (!existsSync(from)) throw new Error(`eksik görsel varlığı: ${from}`);
+    copyFileSync(from, to);
+  };
+  for (const a of areas) copyImg(join(imgRoot, 'cards', `alan-${a.id}.webp`), join(cardsDest, 'areas', `${a.id}.webp`));
+  for (const c of courses) {
+    copyImg(join(imgRoot, 'cards', `kurs-${c.id}-genis.webp`), join(cardsDest, 'wide', `${c.id}.webp`));
+    copyImg(join(imgRoot, 'cards', `kurs-${c.id}-kare.webp`), join(cardsDest, 'square', `${c.id}.webp`));
+    copyImg(join(imgRoot, 'medallions', `${c.id}.webp`), join(cardsDest, 'medallions', `${c.id}.webp`));
+  }
+}
+
 let commit = '', date = '';
 try {
   commit = execSync('git rev-parse --short HEAD', { cwd: KROKI }).toString().trim();
@@ -83,4 +101,4 @@ try {
 
 const out = { source: { repo: 'ierenbu/kroki', commit, date }, areas, categories, courses };
 writeFileSync(join(ROOT, 'data/catalog.json'), JSON.stringify(out, null, 1) + '\n');
-console.log(`catalog.json: ${areas.length} alan, ${categories.length} kategori, ${courses.length} kurs (kroki@${commit}, ${date})`);
+console.log(`catalog.json: ${areas.length} alan, ${categories.length} kategori, ${courses.length} kurs + kart görselleri (kroki@${commit}, ${date})`);
