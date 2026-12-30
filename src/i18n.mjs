@@ -60,7 +60,7 @@ export const T = {
         ['{sources} doğrulanmış kaynak.', 'Ders kitapları, kurum yayınları ve makaleler ders menüsünde açıkça listelenir.'],
         ['Türkçe ve İngilizce, reklamsız.', 'İstediğin an dil değiştirebilir, önemli satırların altını çizip not alabilirsin.'],
       ],
-      trialNote: 'Yıllık planda yeni aboneler için 7 gün ücretsiz deneme vardır; aylık plan denemesiz başlar.',
+      trialNote: 'Apple’ın uygun bulduğu kullanıcılar yıllık planı 7 gün ücretsiz deneyebilir. Aylık planda deneme yoktur.',
     },
     blog: {
       title: 'Yazılar · kroki', h1: 'Yazılar', desc: 'Nasıl öğrendiğimiz, neden unuttuğumuz ve zor bir konunun nasıl sadeleştirildiği üzerine kroki yazıları.',
@@ -136,7 +136,7 @@ export const T = {
         ['{sources} verified sources.', 'Textbooks, institutional data and peer-reviewed papers are listed right in the lesson menu.'],
         ['English and Turkish, ad-free.', 'Switch languages at any point, highlight lines and keep your own notes as you go.'],
       ],
-      trialNote: 'Eligible subscribers start the yearly plan with a 7-day free trial; the monthly plan starts without a trial.',
+      trialNote: 'Eligible subscribers can try the yearly plan free for 7 days. The monthly plan has no trial.',
     },
     blog: {
       title: 'Blog · kroki', h1: 'Blog', desc: 'Essays from kroki on how memory works, why diagrams clarify hard ideas and how each course is built.',

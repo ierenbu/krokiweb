@@ -463,7 +463,7 @@ function endBand(lang) {
   <h2>${tr ? 'kroki’yi indir' : 'Get kroki'}</h2>
   <p>${tr ? 'Tüm kurslar Türkçe ve İngilizce, reklamsız.' : 'All courses in English and Turkish, without ads.'}</p>
   ${cta(lang)}
-  <small>${tr ? 'Kurslar abonelikle açılır. Yıllık planda yeni aboneler için ilk 7 gün ücretsizdir; aylık plan doğrudan başlar.' : 'Courses require a subscription. New yearly subscribers start with a 7-day free trial; the monthly plan starts right away.'} <a href="${R.terms[lang]}">${T[lang].footer.terms}</a></small></div></section>`;
+  <small>${tr ? 'Kurslar abonelikle açılır.' : 'Courses require a subscription.'} ${T[lang].course.trialNote} <a href="${R.terms[lang]}">${T[lang].footer.terms}</a></small></div></section>`;
 }
 
 const postCard = (lang, p) => `<a class="post-card reveal" href="${R.post(lang, p.slug)}"><div class="post-fig" aria-hidden="true">${p.photo ? `<img src="/assets/cards/square/${p.photo}.webp" width="480" height="480" alt="" loading="lazy" decoding="async">` : p.thumb || ''}</div><div class="post-card-txt"><p class="eyebrow">${date(p.date, lang)} · ${fill(T[lang].blog.read, { m: p.minutes })}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`;
