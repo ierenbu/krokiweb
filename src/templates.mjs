@@ -112,6 +112,7 @@ export function layout(ctx, { lang, path, alt = {}, title, desc, body, og, type 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
+${path === R.kvkk.tr || path === R.kvkk.en ? '<meta name="robots" content="noindex,follow">' : ''}
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${abs(path)}">`}
 ${noindex ? '' : Object.entries({ [lang]: path, ...alt }).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${abs(u)}">`).join('\n')}
 ${noindex ? '' : `<link rel="alternate" hreflang="x-default" href="${abs(lang === 'en' ? path : alt.en || path)}">`}

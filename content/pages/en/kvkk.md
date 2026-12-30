@@ -5,7 +5,7 @@ description: How kroki processes and shares personal data, why we do so and how 
 updated: 2026-12-30
 ---
 
-The independent developer based in Türkiye who offers kroki on the App Store is the data controller for the kroki iPhone app and learnwithkroki.com. Send questions and requests about your data to [{email}](mailto:{email}). You can also use **Profile › Contact us** in the app.
+Ismail Eren Buyukyabat, an independent developer based in Türkiye, is the data controller for the kroki iPhone app and learnwithkroki.com. Send questions and requests about your data to [{email}](mailto:{email}). You can also use **Profile › Contact us** in the app.
 
 This notice explains how we process personal data under Article 10 of Türkiye’s Personal Data Protection Law No. 6698 (KVKK). It does not ask for consent.
 

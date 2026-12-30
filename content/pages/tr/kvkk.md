@@ -5,7 +5,7 @@ description: kroki’nin kişisel verilerini hangi amaçlarla ve hukuki sebepler
 updated: 2026-12-30
 ---
 
-kroki iPhone uygulaması ve learnwithkroki.com için veri sorumlusu, kroki’yi App Store’da sunan Türkiye’deki bağımsız geliştiricidir. Kişisel verilerinle ilgili sorularını ve başvurularını [{email}](mailto:{email}) adresine iletebilirsin. Uygulamada **Profil › Bize yaz** seçeneğini de kullanabilirsin.
+kroki iPhone uygulaması ve learnwithkroki.com için veri sorumlusu, Türkiye’deki bağımsız geliştirici Ismail Eren Buyukyabat’tır. Kişisel verilerinle ilgili sorularını ve başvurularını [{email}](mailto:{email}) adresine iletebilirsin. Uygulamada **Profil › Bize yaz** seçeneğini de kullanabilirsin.
 
 Bu metin, kişisel verilerinin nasıl işlendiğini 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 10. maddesi kapsamında açıklar. Senden onay istemez.
 
