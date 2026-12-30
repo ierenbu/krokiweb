@@ -1,57 +1,81 @@
 ---
 key: privacy
 title: Gizlilik Politikası
-description: kroki uygulamasının ve learnwithkroki.com sitesinin hangi verileri topladığı, ne için kullandığı, ne kadar sakladığı ve haklarının neler olduğu.
-updated: 2026-12-13
+description: kroki’de hangi bilgilerin iPhone’unda kaldığını, hangilerinin eşitlendiğini, hesabını nasıl sileceğini ve verilerinle ilgili haklarını öğren.
+updated: 2026-12-30
 ---
 
+**kroki - learn wisely**, Türkiye’deki bağımsız bir geliştiricinin sunduğu bir eğitim uygulamasıdır. Bu politika iPhone uygulamasını ve learnwithkroki.com’u kapsar. Gizlilikle ilgili soruların için [{email}](mailto:{email}) adresine yazabilirsin. Hesabını kapatmak istiyorsan [hesap silme adımlarına](/destek/#hesap-silme) bakabilirsin.
 
-<p class="draft">Taslak · Unvan, adres ve sicil bilgileri teyit edilecek.</p>
-<p> Bu metin kroki iPhone uygulaması (App Store adı: kroki - learn wisely) ve bu web sitesi için geçerlidir. </p>
-<h2>Kısaca</h2>
-<p> Yalnızca uygulamanın çalışması için gerekeni toplarız: hesabın için e-posta adresin, kaldığın yerden devam edebilmen için ilerlemen, notların ve kayıtların, aboneliğinin durumu. Uygulamada reklam yoktur; reklam ya da izleme amaçlı hiçbir yazılım kullanmayız. Verilerini satmayız, reklam için kimseyle paylaşmayız. </p>
-<h2>Hangi verileri topluyoruz?</h2>
-<table class="tbl"> <thead>
-<tr> <th>Veri</th> <th>Ne için</th> </tr> </thead>
-<tr> <td> <strong>Hesap:</strong> e-posta adresin (Apple ile girişte Apple’ın verdiği gizlenmiş adres olabilir), adın, giriş yöntemin (Apple, Google ya da e-postana gelen 6 haneli kod). Şifre tutmayız. </td> <td>Hesabını açmak ve seni tanımak</td> </tr>
-<tr> <td> <strong>Öğrenme kayıtların:</strong> bitirdiğin bölümler, altını çizdiğin satırlar, notların, tekrar kartların ve listen. </td> <td>Kaldığın yerden devam etmek, kayıtlarını cihazların arasında taşımak</td> </tr>
-<tr> <td> <strong>Abonelik durumu:</strong> aboneliğin etkin olup olmadığı, planın, bitiş ve yenileme bilgisi, denemenin başladığı tarih. Kart ve ödeme bilgilerin Apple’da kalır, bize gelmez. </td> <td>Aboneliğini doğrulamak ve kursları açmak</td> </tr>
-<tr> <td><strong>Bülten tercihi:</strong> yalnızca sen istediysen.</td> <td>Sana e-posta bülteni göndermek</td> </tr>
-<tr> <td> <strong>Geri bildirim:</strong> uygulamadan gönderdiğin not, bulunduğun ekranın bilgisi ve görüntüsü, cihaz modelin ve iOS sürümün. </td> <td>Bildirdiğin hatayı bulup düzeltmek</td> </tr>
-<tr> <td> <strong>Çökme ve hız kayıtları:</strong> hatanın teknik ayrıntısı, cihaz modeli, iOS ve uygulama sürümü. Bu kayıtlara adın, e-postan, hesap kimliğin, ekran görüntün ya da yazdıkların eklenmez. </td> <td>Uygulamayı düzeltmek</td> </tr>
-<tr> <td> <strong>Güvenlik sayaçları:</strong> kötüye kullanımı önlemek için istek sayıları ve e-posta kodunun özeti. </td> <td>Hesapları ve sunucuyu korumak</td> </tr> </table>
-<p> Uygulamayı ilk açtığında sorduğumuz ilgi alanların, seviyen, günlük hedefin ve hatırlatma saatin yalnızca telefonunda saklanır. Hatırlatmalar telefonunun kendi bildirimleridir; bunun için bize bir bildirim adresi gönderilmez. </p>
-<p> Hesap açmadan önce uygulama sana adı ve e-postası olmayan anonim bir kimlik verir; hesap açtığında kayıtların bu kimlikten hesabına geçer. </p>
-<h2>Verileri nasıl ve hangi hukuki sebeple topluyoruz?</h2>
-<p> Verileri uygulama, site, e-posta ve abonelik sağlayıcıları üzerinden elektronik ortamda toplarız. Hesap, öğrenme ve abonelik kayıtlarını sözleşmenin kurulması ve yerine getirilmesi, zorunlu kayıtları yasal yükümlülüklerimiz, güvenlik ve hata kayıtlarını temel haklarına zarar vermemek kaydıyla meşru menfaatimiz kapsamında işleriz. Bülten için açık rızanı alırız. Rızanı istediğin zaman geri çekebilirsin. </p>
-<p class="ph">[KVKK m. 9 kapsamında yurt dışı aktarım dayanağı ve güvenceler teyit edilecek.]</p>
-<h2>Kimlerle paylaşılır?</h2>
-<p> Yalnızca uygulamayı çalıştıran hizmet sağlayıcılarla, görevleri kadar. Her biri verini bizim adımıza işler. </p>
-<table class="tbl tbl--svc">
-<tr> <th>Hizmet</th> <th>Görevi</th> </tr>
-<tr> <td>Apple</td> <td>Ödeme, abonelik ve Apple ile giriş</td> </tr>
-<tr> <td>Google (Firebase)</td> <td>Giriş, veri tabanı ve sunucu; Google ile giriş</td> </tr>
-<tr> <td>RevenueCat</td> <td>Aboneliğin doğrulanması (hesap kimliğin ve satın alma kaydın)</td> </tr>
-<tr> <td>Sentry</td> <td>Kişisel veri içermeyen çökme ve hız kayıtları</td> </tr>
-<tr> <td>Resend</td> <td>Giriş kodunun e-postana gönderilmesi</td> </tr>
-<tr> <td>Cloudflare</td> <td>Kurs görsellerinin sunulması</td> </tr>
-<tr> <td>GitHub</td> <td>Gönderdiğin geri bildirimlerin özel bir depoda saklanması</td> </tr> </table>
-<p> Bu sağlayıcıların sunucuları Avrupa Birliği’nde ve Amerika Birleşik Devletleri’nde bulunur; verilerin bu ülkelerde işlenebilir. </p>
-<h2>Ne kadar saklanır?</h2>
-<p> Hesabın açık olduğu sürece. Hesabını sildiğinde hesabın, ilerlemen, notların ve kayıtların silinir; silme işlemi onayladığın anda başlar ve en geç 30 gün içinde tamamlanır. Yasanın saklamamızı istediği kayıtlar (fatura gibi) süresi kadar tutulur. Daha önce gönderdiğin geri bildirimler hesabınla birlikte silinmez; silinmesini istersen bize yazman yeterli. </p>
-<p>Hesabını nasıl sileceğin adım adım <a href="/destek/#hesap-silme">Destek</a> sayfasında.</p>
-<h2>Bu web sitesi</h2>
-<p> Reklam veya takip çerezi kullanmayız. Tarayıcın tema tercihini saklar. Cloudflare siteyi sunarken IP adresini ve istediğin sayfanın adresini işler. [Kayıt süresi teyit edilecek.] </p>
-<h2>Hakların</h2>
-<p> Verilerinin bir kopyasını isteyebilir, düzeltilmesini ya da silinmesini talep edebilir, işlenmesine itiraz edebilir, bültenden çıkabilirsin. Türkiye’de 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 11. maddesindeki, Avrupa Birliği’nde GDPR’daki hakların geçerlidir. Uygulamada Profil › Bize yaz üzerinden ya da <a href="mailto:info@learnwithkroki.com">info@learnwithkroki.com</a> adresinden ulaşman yeterli. </p>
-<p> Verilerinin işlenip işlenmediğini, amacına uygun kullanılıp kullanılmadığını ve kimlere aktarıldığını öğrenebilir, düzeltme ve silme işlemlerinin alıcılara bildirilmesini isteyebilirsin. Yalnızca otomatik analizle aleyhine çıkan sonuca itiraz edebilir ve hukuka aykırı işleme nedeniyle uğradığın zararın giderilmesini talep edebilirsin. KVKK başvurunu aşağıdaki adrese yazılı olarak veya sistemde kayıtlı e-postandan iletebilirsin. En geç 30 gün içinde yanıtlarız. </p>
-<h2>Çocuklar</h2>
-<p>kroki 13 yaşından küçükler için tasarlanmamıştır; bilerek onlardan veri toplamayız.</p>
-<h2>Değişiklikler</h2>
-<p> Bu metni güncellediğimizde sayfanın başındaki tarihi değiştiririz. Önemli bir değişiklikte seni uygulama içinden haberdar ederiz. </p>
-<h2>İletişim</h2>
-<div class="contact">
-<p> <strong>Veri sorumlusu:</strong> <span class="ph" lang="tr">[Teyit edilecek: şirket ya da şahıs unvanı]</span > </p>
-<p> <strong>Adres:</strong> <span class="ph" lang="tr">[Teyit edilecek: açık adres]</span > </p>
-<p> <strong>Vergi / sicil:</strong> <span class="ph" lang="tr">[Teyit edilecek: vergi no / MERSİS no]</span > </p>
-<p> <strong>E-posta:</strong> <a href="mailto:info@learnwithkroki.com">info@learnwithkroki.com</a> </p> </div>
+## Giriş yapmadan önce
+
+Uygulama, sunucudan içerik isterken veya satın alma işlemi sırasında Firebase üzerinden bir misafir kimliği oluşturabilir. Adını ve e-posta adresini vermesen de içerik isteklerin, güvenlik kontrolleri ve satın alımların bu kimlikle ilişkilendirilebilir.
+
+Misafirken ilerlemen, derslerde verdiğin yanıtlar, notların, işaretlediğin satırlar, tekrar kayıtların ve listen iPhone’unda kalır. Uygulamayı kaldırırsan veya telefonunu değiştirirsen bu kayıtları kaybedebilirsin.
+
+## Giriş ve eşitleme
+
+- **Hesabın.** Apple ile, bu seçenek sunulduğunda Google ile veya e-postana gelen tek kullanımlık kodla giriş yapabilirsin. Hesap kimliğini, giriş yöntemini, e-posta adresini, varsa adını ve oturum bilgilerini kullanırız. Apple gerçek adresini gizleyen bir e-posta adresi verebilir. Hesabını silerken Apple ile giriş bağlantısını kaldırabilmek için Apple’ın verdiği yetki anahtarını saklayabiliriz.
+- **Giriş kodu.** Resend kodu e-posta adresine gönderir. Altı haneli kod 10 dakika geçerlidir. Sunucumuzda kodu doğrulamak için kodun kendisi yerine matematiksel özetini, geçerlilik süresini ve deneme sayılarını tutarız.
+- **Öğrenme kayıtların.** Giriş yaptığında kaldığın yer, bölüm tamamlama tarihlerin, derslerde verdiğin yanıtlar, kaydettiğin ekranlar, notların, işaretlerin, tekrar kartlarındaki ilerlemen ve listen hesabınla eşitlenebilir. Böylece aynı hesapla başka bir cihazda devam edebilirsin. Mevcut bir hesaba geçersen o hesaptaki kayıtlar cihazdaki misafir kayıtlarının yerini alabilir. Notlarına hassas bilgiler veya başkasına ait kişisel bilgiler yazmaktan kaçın.
+- **Öneriler ve hatırlatmalar.** Uygulama, seçtiğin ve okuduğun kurslara göre önerileri cihazında sıralar. Dil, görünüm ve hatırlatma tercihlerini cihazında kullanır. İzin verirsen günlük hatırlatmaları ve deneme süresiyle ilgili bildirimi iPhone’un gösterir. Bunlar için bir sunucuya bildirim adresi göndermeyiz. Bildirimleri iPhone ayarlarından kapatabilirsin.
+
+## Ödeme ve abonelik
+
+Apple, App Store üzerinden ödemeyi alır. Kart numaranı görmeyiz. Apple’ın StoreKit sistemi, RevenueCat ve Google Firebase aracılığıyla kullanıcı ve işlem kimliklerini, satın alma geçmişini, planını, deneme durumunu, yenileme ve bitiş tarihlerini işleriz. Böylece aboneliğini doğrular, erişimini açar ve satın alımlarını geri yükleriz.
+
+RevenueCat bu verilerle abonelik raporları da oluşturur. İşlemin yapıldığı ülke bilinmiyorsa ülkeyi belirlemek için IP adresini kullanabilir. Misafirken yaptığın satın alma daha sonra giriş yaptığın hesapla eşleşebilir.
+
+## E-posta ve destek
+
+Uygulamada e-postayla kayıt olurken yeni kurslarla ilgili duyuruları almak istersen e-posta adresini, tercihini ve izin verdiğin zamanı kaydederiz. Bu izin isteğe bağlıdır. İstediğin zaman [{email}](mailto:{email}) adresine “Duyurulardan çık” yazabilirsin. Vazgeçmen aboneliğini veya giriş kodlarını etkilemez.
+
+**Profil › Bize yaz** seçeneği, e-posta uygulamanda seçtiğin konuyu, yazdığın mesajı, uygulama ve iOS sürümünü içeren yeni bir ileti açar. Göndermeyi seçersen e-posta sağlayıcımız aracılığıyla aldığımız mesajı, adresini ve eklerini talebini yanıtlamak için kullanırız. Parolanı, doğrulama kodunu veya ödeme bilgilerini gönderme.
+
+## Web sitesi ve kurs görselleri
+
+Cloudflare siteyi ve kurs görsellerini sunarken IP adresini, istenen sayfa veya dosyanın adresini, istek zamanını ve tarayıcı bilgilerini işleyebilir. Site görünüm tercihini tarayıcında saklar. Site verilerini temizlediğinde bu tercih de silinir. Reklam ve analiz çerezleri kullanmayız.
+
+Daha önce siteden uygulama çıktığında e-posta almak istediysen Cloudflare’da adresin, seçtiğin dil ve talep tarihi kayıtlı olabilir. Bu talep yalnızca çıkış duyurusu içindir. Kaydının silinmesini aynı adresten bize yazarak isteyebilirsin.
+
+## Güvenlik ve hata kayıtları
+
+- Google Firebase App Check, isteğin gerçek uygulamadan gelip gelmediğini denetlemek için Apple’ın App Attest veya DeviceCheck hizmetinden doğrulama alır. Cihaz ve uygulama doğrulama bilgileri ile geçici belirteçler bu amaçla kullanılır.
+- Google Cloud ve Firebase, içeriği sunmak ve olağan dışı kullanımı saptamak için IP adresi, hesapla ilişkili kimlikler, istenen kurs ve bölüm, dil, zaman ve istek sayıları gibi verileri işler. Bazı sınırları aşan istekler otomatik olarak durdurulabilir. Yanlışlık olduğunu düşünüyorsan bize yazabilirsin.
+- Hata bildirimi etkin olan sürümlerde Sentry, çökmeleri ve oturum hatalarını incelemek için kurulum ve oturum kimliklerini, cihaz modelini, iOS ve uygulama sürümünü ve hatanın teknik ayrıntılarını işleyebilir. Hata raporlarına otomatik olarak ekran görüntüsü eklemeyiz.
+- iPhone’da öğrenme kayıtlarını ve çevrimdışı ders dosyalarını şifreli saklarız. Anahtarları iOS Anahtar Zinciri’nde tutarız. Cihazını korumak için ekran kilidi kullanmanı öneririz.
+
+## Verilerin nerede işleniyor?
+
+Uygulama, telefonunun saat diline ve gerekirse bölge ayarına göre Frankfurt’taki (Almanya) veya Iowa’daki (ABD) sunucuya bağlanır. Bu seçim için GPS konumunu kullanmaz. Eşitlenen öğrenme kayıtların Frankfurt’taki veritabanında tutulur. Abonelik bilgileri ve duyuru izni iki bölgede de saklanabilir.
+
+[Firebase Authentication](https://firebase.google.com/support/privacy) kimlik doğrulama verilerini ABD’de işler. [Resend](https://resend.com/security) e-posta verilerini ABD’de saklar. Cloudflare’ın dağıtım ağı ve diğer sağlayıcıların hizmetleri başka ülkelerde de işlem yapabilir. Apple ve Google kendi hesap ve mağaza hizmetlerinde kendi gizlilik politikalarını uygular.
+
+Kanun gerektiriyorsa yetkili makamlara gerekli bilgileri veririz. Veri işleme amaçları, hukuki sebepler, alıcılar ve yurt dışına aktarım hakkında [KVKK Aydınlatma Metni](/kvkk/) ayrıntılı bilgi verir.
+
+## Reklam ve izleme
+
+Kişisel verilerini satmayız ve başka şirketlerin site ve uygulamalarındaki davranışlarına göre reklam göstermek için paylaşmayız. Üçüncü tarafların bu amaçla seni farklı sitelerde izlemesine izin vermeyiz. Site böyle bir izleme yapmadığından tarayıcının “Do Not Track” sinyali sitenin işleyişini değiştirmez. Kanunun tanıdığı diğer gizlilik tercihlerin saklıdır.
+
+## Hesabını silince ne olur?
+
+**Profil** sekmesinde **Hesabı sil** veya **Misafir hesabını ve verilerini sil** seçeneğine dokunup işlemi onayla. Sunucuda hesabın varsa silme için internet bağlantısı gerekir. İşlem geri alınamaz. Uygulamaya giremiyorsan [Destek](/destek/#hesap-silme) sayfasında nasıl başvuracağını bulabilirsin.
+
+İşlem başarıyla tamamlandığında ilgili hesabın, iki bölgedeki bağlantılı kullanım ve abonelik kayıtların, eşitlenen öğrenme kayıtların ve bu cihazdaki yerel kayıtların kaldırılır. Varsa RevenueCat’teki abonelik profilinin silinmesi ve saklanan Apple yetkisinin iptali için de istek gönderilir. Apple bağlantısını ayrıca kaldırman gerekirse uygulamadaki yönergeleri izleyebilirsin.
+
+**Hesabını silmek Apple aboneliğini iptal etmez.** Yeni bir ücret alınmasını önlemek için [Apple abonelik ayarlarından](https://apps.apple.com/account/subscriptions) yenilemeyi ayrıca kapat. Apple’ın kendi işlem geçmişi ve ayrı olarak gönderdiğin destek yazışmaları hesap silme işleminden bağımsızdır.
+
+## Saklama süreleri
+
+- Hesap ve eşitleme kayıtlarını hizmeti sunmak için gerektiği sürece saklarız. Yeni Firestore yedeklerinin saklama süresi her iki bölgede 7 gündür. Frankfurt’taki eski haftalık yedeklerde oluşturulma tarihinden itibaren 98 güne kadar kalan kopyalar olabilir.
+- [Google’ın açıkladığı sürelere göre](https://firebase.google.com/support/privacy) Firebase Authentication, IP kayıtlarını birkaç hafta tutar. Diğer kimlik doğrulama verilerini silme talimatından itibaren 180 gün içinde aktif sistemlerinden ve yedeklerinden kaldırır.
+- Kodun geçerlilik süresi e-postanın saklama süresinden farklıdır. [Resend](https://resend.com/security), Free, Pro ve Scale planlarında e-postaları ve işlem günlüklerini 30 gün sakladığını belirtir.
+- Destek ve güvenlik kayıtları, hata raporları ve ileti izinleri için saklama süresini talebin çözümü, güvenlik incelemesi ve yasal ispat ihtiyacı belirler. Yasal yükümlülükler ve uyuşmazlıklar için yalnızca gerekli kayıtlar ilgili süre boyunca tutulur. Türkiye’de silme, yok etme ve anonimleştirme işlemlerini gösteren kayıtların en az üç yıl saklanması gerekir.
+
+## Hakların ve değişiklikler
+
+Verilerin hakkında bilgi ve bir kopya isteyebilir, düzeltilmesini ya da silinmesini talep edebilir ve kanunun tanıdığı durumlarda işlemeye veya talebinle ilgili karara itiraz edebilirsin. [{email}](mailto:{email}) adresine yazabilirsin. Talebini doğrulamak için yalnızca gerekli bilgileri isteriz. Türkiye’deki [başvuru ve şikâyet yollarını](/kvkk/#basvuru-ve-sikayet) ayrıca açıkladık. ABD’de ikamet ettiğin eyalete göre ek hakların olabilir.
+
+kroki 13 yaşından küçüklere yönelik değildir. Bir çocuğun kişisel bilgilerini paylaştığını düşünüyorsan incelememiz için bize yaz.
+
+Değişiklikleri bu sayfada yeni tarihle yayımlarız. Önemli değişiklikleri uygulamada da duyurur, gerekiyorsa yeniden izin isteriz.
