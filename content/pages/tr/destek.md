@@ -23,14 +23,15 @@ updated: 2026-12-30
 <p><a href="mailto:info@learnwithkroki.com">info@learnwithkroki.com</a> adresine “Hesabımı sil” başlığıyla yaz. Hesabına bir e-posta adresi bağladıysan o adresten yaz. Misafirsen bunu iletinde belirt. Parola veya doğrulama kodu gönderme.</p>
 <h2 id="iptal">Aboneliğimi nasıl iptal ederim?</h2>
 <ol class="steps"> <li>iPhone’da <strong>Ayarlar</strong>’ı aç ve en üstte adına dokun.</li> <li><strong>Abonelikler</strong>’e gir ve kroki’yi seç.</li> <li><strong>Aboneliği İptal Et</strong>’e dokun.</li> </ol>
-<p> Aynı sayfaya <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a> adresinden de ulaşırsın. İptal ettiğinde ödediğin dönemin sonuna kadar kursları kullanmaya devam edersin. </p>
+<p><a href="https://apps.apple.com/account/subscriptions">Apple aboneliklerini yönet</a> sayfasından da yenilemeyi kapatabilirsin. Bu durumda ödediğin dönemin sonuna kadar kurslara erişebilirsin.</p>
+<p>Türkiye’de aboneliğini hemen sonlandırıp kalan süreye karşılık gelen tutarı geri alma hakkın da var. Bunun için <a href="https://getsupport.apple.com/">Apple Destek</a> ile görüş. <a href="https://support.apple.com/tr-tr/108098">Apple’ın Türkiye için iptal koşullarını oku.</a></p>
 <h2>Sık sorulanlar</h2>
 <details> <summary>kroki ücretli mi?</summary>
 <p> kroki abonelikle çalışır. Apple’ın uygun bulduğu kullanıcılara yıllık planda 7 günlük ücretsiz deneme sunulur. Ücret alınmasını istemiyorsan denemeyi bitişinden en az 24 saat önce iptal et. Aylık planda deneme yoktur, doğrudan başlar. Güncel fiyatları uygulamada ve App Store sayfasında görürsün. </p> </details>
 <details> <summary>İade alabilir miyim?</summary>
-<p> Ödemeyi Apple aldığı için iadeye de Apple karar verir. <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresinden iade talebinde bulunabilirsin. </p> </details>
+<p>Diğer iade taleplerini <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> üzerinden Apple’a iletebilirsin. Apple satın almanı ve talebini değerlendirir.</p> </details>
 <details> <summary>Satın aldım ama kurslar açılmadı. Ne yapmalıyım?</summary>
-<p> Satın alırken kullandığın Apple hesabıyla giriş yaptığından emin ol, sonra abonelik ekranındaki <strong>Satın Alımları Geri Yükle</strong>’ye dokun. Düzelmezse bize yaz. </p> </details>
+<p>App Store’da satın alırken kullandığın Apple hesabıyla giriş yaptığından emin ol. Abonelik ekranında <strong>Satın alımları geri yükle</strong>’ye dokun. Düzelmezse bize yaz.</p> </details>
 <details> <summary>kroki hangi cihazlarda çalışıyor?</summary>
 <p>İlk olarak iPhone için yayımlanıyor; Android sürümü de ardından gelecek.</p> </details>
 <details> <summary>Kurslar hangi dillerde?</summary>
