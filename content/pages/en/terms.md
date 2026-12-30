@@ -1,37 +1,70 @@
 ---
 key: terms
-title: Terms of Use
-description: The terms of use for the kroki app and learnwithkroki.com: your account, the subscription and free trial, lesson content and governing law.
-updated: 2026-12-13
+title: Terms of Use and Subscription
+description: How kroki’s monthly and yearly plans, trial, renewal, cancellation, withdrawal, refunds, offline access and account deletion work.
+updated: 2026-12-30
 ---
 
+**kroki - learn wisely** is an educational app offered by an independent developer based in Türkiye. These terms cover the iPhone app and the service provided through learnwithkroki.com. For support, notices and complaints, email [{email}](mailto:{email}).
 
-<p class="draft">Draft · Legal name, address and registration pending.</p>
-<h2>What kroki is</h2>
-<p> kroki is a learning app with interactive visual courses across many fields. The app is provided by <span class="ph" lang="en">[To confirm: legal name of the company or sole trader]</span>. By downloading and using the app you accept these terms. </p>
-<p> The <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" >Apple Standard End User License Agreement (EULA)</a > governs the app license. These terms cover the kroki service. </p>
-<h2>Your account</h2>
-<p> Your account is yours; do not share it with anyone else. You can delete it at any time from Profile in the app (<a href="/en/support/#hesap-silme-en">how to</a>). </p>
-<h2>Subscription and free trial</h2>
-<ul> <li> Courses in kroki require a subscription. There are two plans: <strong>yearly</strong> and <strong>monthly</strong>. The plan’s name, length and price are shown in the app and on the App Store before you buy. </li> <li> <strong >Eligible subscribers start the yearly plan with a 7-day free trial; the monthly plan has no trial and begins immediately.</strong > Cancel at least 24 hours before the trial ends and you won’t be charged. If you don’t cancel, the yearly price is charged to your Apple account when the trial ends. </li> <li>Without a trial, payment is charged to your Apple account when you confirm the purchase.</li> <li> Subscriptions <strong>renew automatically</strong> unless cancelled at least 24 hours before the end of the current period; the renewal is charged within 24 hours before the period ends. </li> <li> Manage or cancel your subscription in your App Store account settings (on iPhone: Settings › your name › Subscriptions). After you cancel, you keep access until the end of the period you paid for. </li> <li>Deleting the app or deleting your account does not cancel the subscription.</li> <li> Apple takes the payment, so Apple decides on refund requests (<a href="https://reportaproblem.apple.com" >reportaproblem.apple.com</a >). Your statutory consumer rights are not affected. </li> <li>If we change the price, we will tell you in advance as Apple’s rules require.</li> </ul>
-<h2>Course content</h2>
-<p> The text, drawings and animations in the courses belong to kroki. You may use them for your own learning; you may not copy, reproduce, sell or publish them elsewhere. </p>
-<p> Courses are for information and are not financial, legal or medical advice. Finance courses are not investment advice; health courses do not replace your doctor. </p>
-<h2>Your notes and saved items</h2>
-<p> The notes you write are yours. We store them only to show them to you and to carry them across your devices. </p>
-<h2>Acceptable use</h2>
-<p> Do not try to disrupt the app or its servers, download content in bulk, or access someone else’s account. If the app is used against these terms, we may suspend or close the account. </p>
-<h2>Liability</h2>
-<p> We build the app with care and fix errors, but we cannot guarantee it will run without interruption or error. To the extent the law allows, we are not liable for indirect damages arising from use of the app. Nothing here limits consumer rights that cannot be limited by law. </p>
-<h2>Privacy</h2>
-<p>What we collect and why is set out in the <a href="/en/privacy/">Privacy Policy</a>.</p>
-<h2>Changes</h2>
-<p> We may improve the app and these terms. For an important change we will let you know inside the app. </p>
-<h2>Governing law</h2>
-<p> These terms are governed by the laws of the Republic of Türkiye. The courts and enforcement offices of Istanbul have jurisdiction; consumers keep the right to apply to the consumer bodies and courts of their own place of residence. </p>
-<h2>Contact</h2>
-<div class="contact">
-<p> <strong ><span class="ph" lang="en" >[To confirm: legal name of the company or sole trader]</span ></strong > </p>
-<p> <span class="ph" lang="en">[To confirm: postal address]</span> </p>
-<p> <span class="ph" lang="en">[To confirm: tax or registry number]</span> </p>
-<p><a href="mailto:info@learnwithkroki.com">info@learnwithkroki.com</a></p> </div>
+[Apple’s standard end user licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) governs your licence to use the app.
+
+## What does a subscription include?
+
+You can browse the catalog and available previews. Full lessons in English and Turkish and review cards require an active subscription or trial. Both plans unlock the same courses. **There is no free membership tier.** Creating an account alone doesn’t start a subscription.
+
+## Plans and first payment
+
+- **Monthly** starts immediately with no free trial. Apple charges your account for one month when you confirm the purchase.
+- **Yearly** starts with a **7-day free trial** if Apple confirms your eligibility and the offer appears at checkout. Without a trial, Apple charges the full yearly price when you confirm the purchase.
+- **To avoid a charge after the trial, cancel at least 24 hours before it ends.** Otherwise, Apple charges the full yearly price at the end of the trial. Check the end date in your Apple Account even if you’ve enabled reminders.
+
+Apple processes payments through the App Store using StoreKit. Check the billing period, currency, total price and any applicable taxes at checkout before confirming. Prices may differ between the US and Turkish storefronts. The monthly equivalent of a yearly price is for comparison only. Apple bills the full year in a single payment.
+
+## Renewal and price changes
+
+Your subscription **renews automatically** each month or year until you turn off renewal. Apple may charge for the next period within the last 24 hours of the current period. To avoid another payment, turn off renewal more than 24 hours before the period ends.
+
+Changes in production and licensing costs, infrastructure expenses, taxes or exchange rates may affect future prices. Apple notifies you of increases in advance and asks for your consent when required. In the [Turkish storefront](https://www.apple.com/legal/internet-services/itunes/tr/terms.html), Apple emails you at least 30 days before an increase. In the [US storefront](https://www.apple.com/legal/internet-services/itunes/us/terms.html), Apple’s US notice and consent process applies. You can cancel before the new price takes effect.
+
+## Cancellation and refunds
+
+On iPhone, go to **Settings › your name › Subscriptions › kroki** or open [Apple’s subscription settings](https://apps.apple.com/account/subscriptions). Select the cancellation option. When you turn off renewal, you keep access through the period you paid for. If you cancel during a trial, access may end sooner.
+
+**Deleting the app or your kroki account doesn’t cancel your subscription.** For payments through Apple, you can [request a refund](https://reportaproblem.apple.com). Apple reviews the request. Your statutory rights still apply.
+
+**In Türkiye**, you can contact [Apple Support](https://getsupport.apple.com/) at any time to [cancel immediately and receive a prorated refund for the remaining period](https://support.apple.com/en-us/108098).
+
+## Access and offline use
+
+Access starts once your purchase is verified. If a payment fails, lessons may lock once your entitlement ends. Apple may retry the charge when you update your payment method. Using the Apple Account you purchased with, choose **Profile › Restore Purchases** to verify access again.
+
+You need an internet connection for initial downloads, purchases, syncing and periodic access checks. You can open downloaded chapters offline for **up to 30 days** after the last successful check. If a nonrenewing plan or trial has a known earlier end date, access stops on that date. Once you reconnect, your current subscription status applies.
+
+To prevent bulk downloads, we limit chapter requests to 30 per hour and 120 per calendar day in UTC per account. The free trial has a total limit of 150 chapter requests. We count checks on up-to-date copies already on your device separately. If you think a limit was applied by mistake, [contact us](/en/support/).
+
+## Your account and notes
+
+Keep sign-in details and one-time codes private. If the law requires a parent’s or guardian’s permission, get it before using the service or making a purchase.
+
+You retain the rights to your notes. We process them to store them, show them to you and sync them across devices. As a guest, your learning records stay on your device. Your account and records remain when a subscription ends. To delete your account, use the [deletion option that applies to you](/en/support/#hesap-silme-en) in **Profile**. Restoring a purchase won’t recover deleted notes.
+
+## Content and acceptable use
+
+Text, artwork and animations belong to their respective rights holders. You may use the lessons for personal learning. Unless the law or the relevant license permits it, do not copy, extract in bulk, sell or republish content. Do not bypass access controls, access someone else’s account or interfere with the service.
+
+Lessons are for general education. Seek advice suited to your circumstances when making medical, legal, financial or investment decisions.
+
+## Consumer rights in Türkiye
+
+**Withdrawal.** For [service contracts concluded remotely](https://tuketici.ticaret.gov.tr/yayinlar/tuketici-bilgi-rehberi/mesafeli-sozlesmeler-hakkinda-bilgilendirme), you generally have 14 days from the date of the contract to withdraw without giving a reason or paying a penalty. Statutory exceptions may apply to services performed instantly online, digital content delivered immediately or services that begin with your consent before the withdrawal period ends. Payments are refunded within 14 days of receipt of a valid withdrawal notice, using a method consistent with the original payment and at no cost to you.
+
+**Termination.** You may send written notice of withdrawal or termination by mail or by email to [{email}](mailto:{email}). Identify the transaction and state what you want to do. Emailing us does not automatically change your App Store renewal settings. You can turn off renewal in [Apple’s subscription settings](https://apps.apple.com/account/subscriptions). Using those settings is not a condition for exercising your statutory rights.
+
+Under [Türkiye’s Regulation on Subscription Agreements](https://tuketici.ticaret.gov.tr/data/5e819a8e13b876a1b04c7a4a/Abonelik%20S%C3%B6zle%C5%9Fmeleri%20Y%C3%B6netmeli%C4%9Fi.pdf), a valid termination request must be carried out within 7 days of receipt unless a shorter deadline applies. You receive confirmation in writing or in a message you can keep. Any prepaid balance for the remaining period must be refunded without deductions within 15 days of the effective termination date.
+
+**If the service is defective**, applicable law may entitle you to have it performed again, have any resulting work repaired free of charge, obtain a price reduction or rescind the contract. You retain the right to seek damages. Depending on the nature and value of the dispute, you may apply to a [consumer arbitration committee](https://tuketici.ticaret.gov.tr/yayinlar/tuketici-bilgi-rehberi/tuketici-hakem-heyetleri-hakkinda-bilgilendirme) or to a consumer court after mediation where required.
+
+## Privacy and changes
+
+Our [Privacy Policy](/en/privacy/) and [Data Protection Notice](/en/kvkk/) explain how we use your data. We announce material changes to these terms before they take effect and seek consent when required. These terms do not limit mandatory consumer protections or your right to contact the appropriate authorities where you live.

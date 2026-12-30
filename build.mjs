@@ -85,6 +85,19 @@ for (const lang of ['tr', 'en']) for (const pg of pages[lang]) {
   pg.alt = pages[other].some(x => x.key === pg.key) ? tpl.R[pg.key][other] : null;
 }
 
+// Uygulamadaki bağlantılar iki dilde de aynı belgeyi açmalı.
+for (const key of ['privacy', 'terms', 'kvkk', 'support']) {
+  for (const lang of ['tr', 'en']) {
+    const matches = pages[lang].filter(pg => pg.key === key);
+    if (matches.length !== 1 || !matches[0].alt) throw new Error(`${key} için Türkçe ve İngilizce sayfa gerekli`);
+    const pg = matches[0];
+    if (/class=["'](?:draft|ph)["']|\{\{|\b(?:draft|taslak)\s*·|teyit edilecek|legal name and address pending/i.test(pg.html)) {
+      throw new Error(`${pg.path} içinde yayımlanmaması gereken çalışma notu var`);
+    }
+    if (!pg.html.includes(`href="mailto:${cfg.contactEmail}"`)) throw new Error(`${pg.path} iletişim bağlantısı eksik`);
+  }
+}
+
 const logo = read('src/assets/logo/kroki-wordmark-current.svg').replace(/<title>.*?<\/title>/, '').replace(' role="img" aria-label="kroki"', ' aria-hidden="true"');
 const ctx = { cat, byArea, posts, assets, logo, vars, year: new Date().getUTCFullYear(),
   courseById: index(cat.courses), catById: index(cat.categories), areaById: index(cat.areas) };
